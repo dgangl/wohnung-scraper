@@ -1,5 +1,17 @@
 import { guessRepositoryFromLocation, SYNC_STATUS } from "./sync.js";
 
+// Fine-grained tokens are "github_pat_" plus 82 characters, classic ones "ghp_" plus 36.
+const TOKEN_PATTERN = /^(github_pat_[A-Za-z0-9_]{82}|ghp_[A-Za-z0-9]{36})$/;
+const FINE_GRAINED_TOKEN_LENGTH = 93;
+
+function tokenProblem(token) {
+  if (TOKEN_PATTERN.test(token)) return "";
+  if (!token.startsWith("github_pat_") && !token.startsWith("ghp_")) {
+    return "Das ist kein GitHub-Token: er beginnt mit „github_pat_“. Bitte den Token von GitHub erneut kopieren.";
+  }
+  return `Der Token ist unvollständig (${token.length} statt ${FINE_GRAINED_TOKEN_LENGTH} Zeichen). Bitte erneut kopieren und einfügen.`;
+}
+
 const STATUS_LABELS = {
   [SYNC_STATUS.OFF]: "Sync aus",
   [SYNC_STATUS.IDLE]: "Synchronisiert",
@@ -38,6 +50,12 @@ export class SyncDialog {
   async #connect(event) {
     event.preventDefault();
     const fields = this.form.elements;
+    const enteredToken = fields.token.value.trim();
+    const problem = enteredToken ? tokenProblem(enteredToken) : "";
+    if (problem) {
+      this.errorElement.textContent = problem;
+      return;
+    }
     this.sync.configure({
       owner: fields.owner.value,
       repo: fields.repo.value,

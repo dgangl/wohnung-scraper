@@ -1,5 +1,6 @@
 const GITHUB_API = "https://api.github.com";
 const MAX_WRITE_ATTEMPTS = 3;
+const HTTP_UNAUTHORIZED = 401;
 const HTTP_FORBIDDEN = 403;
 const HTTP_NOT_FOUND = 404;
 const HTTP_CONFLICT = 409;
@@ -28,6 +29,9 @@ export class GitHubFile {
   async read() {
     const response = await fetch(this.#url({ withRef: true }), { headers: this.#headers(), cache: "no-store" });
     if (response.status === HTTP_NOT_FOUND) return { content: {}, sha: undefined };
+    if (response.status === HTTP_UNAUTHORIZED) {
+      throw new Error("GitHub lehnt den Token ab: ungültig, gelöscht oder nicht vollständig eingefügt.");
+    }
     if (!response.ok) throw new Error(`GitHub: ${this.path} lesen fehlgeschlagen (HTTP ${response.status}).`);
     const file = await response.json();
     return { content: JSON.parse(decodeBase64Utf8(file.content) || "{}"), sha: file.sha };
