@@ -108,7 +108,7 @@ function inCollection(flat, collection, markStore) {
     case COLLECTION.DISMISSED:
       return state === MARK.NOPE;
     default:
-      return flat.active && state !== MARK.NOPE;
+      return flat.active && state === null;
   }
 }
 

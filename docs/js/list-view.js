@@ -10,7 +10,7 @@ import { DURATION, animate } from "./motion.js";
 const EAGER_IMAGE_ROWS = 3;
 
 const EMPTY_STATE_TEXT = {
-  [COLLECTION.OPEN]: ["Keine Wohnung passt gerade", "Lockere die Filter, z. B. die Warmmiete oder die Entfernung."],
+  [COLLECTION.OPEN]: ["Nichts mehr offen", "Alle passenden Wohnungen sind schon markiert. Für mehr Treffer lockere die Filter, z. B. die Warmmiete oder die Entfernung."],
   [COLLECTION.NEW]: ["Alles gesehen", "Neue Wohnungen erscheinen hier nach dem nächsten Suchlauf (7, 13 und 19 Uhr)."],
   [COLLECTION.FAVOURITES]: ["Noch keine Favoriten", "Merke dir Wohnungen mit dem Herz oder wische sie nach rechts."],
   [COLLECTION.LATER]: ["Nichts für später", "„Später“ parkt Wohnungen, über die du noch nachdenken willst."],
