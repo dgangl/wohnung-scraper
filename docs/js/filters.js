@@ -1,0 +1,104 @@
+import { MARK } from "./marks.js";
+
+const FILTER_STORAGE_KEY = "wohnung.filters.v1";
+
+export const COLLECTION = Object.freeze({
+  OPEN: "open",
+  NEW: "new",
+  FAVOURITES: "fav",
+  LATER: "later",
+  DISMISSED: "nope",
+});
+
+export const FEATURES = [
+  { field: "has_kitchen", label: "Küche" },
+  { field: "has_storage", label: "Abstellraum" },
+  { field: "has_parking", label: "Parkplatz" },
+  { field: "has_ev_charging", label: "E-Laden" },
+  { field: "has_outdoor", label: "Balkon/Garten" },
+];
+
+export const SORTS = {
+  newest: { label: "Neueste zuerst", compare: (a, b) => b.firstSeen.localeCompare(a.firstSeen) },
+  rent: { label: "Warmmiete", compare: byNumber((flat) => flat.primary.warm_rent) },
+  pricePerSquareMeter: { label: "€/m²", compare: byNumber((flat) => flat.primary.price_per_m2) },
+  distance: { label: "Entfernung zum Büro", compare: byNumber((flat) => flat.primary.distance_km) },
+  upfront: { label: "Erstkosten", compare: byNumber((flat) => flat.primary.upfront_cost) },
+};
+
+export const DEFAULT_FILTERS = Object.freeze({
+  collection: COLLECTION.OPEN,
+  maxRent: 800,
+  maxDistanceKm: 25,
+  roomOptions: ["2", "2.5", "3", "unknown"],
+  requiredFeatures: [],
+  sort: "newest",
+});
+
+function byNumber(select) {
+  return (first, second) => (select(first) ?? Infinity) - (select(second) ?? Infinity);
+}
+
+export function loadFilters() {
+  try {
+    return { ...DEFAULT_FILTERS, ...JSON.parse(localStorage.getItem(FILTER_STORAGE_KEY) || "{}") };
+  } catch {
+    return { ...DEFAULT_FILTERS };
+  }
+}
+
+export function saveFilters(filters) {
+  localStorage.setItem(FILTER_STORAGE_KEY, JSON.stringify(filters));
+}
+
+function roomOptionOf(rooms) {
+  if (rooms == null) return "unknown";
+  return String(rooms);
+}
+
+function inCollection(flat, collection, markStore) {
+  const state = markStore.stateOf(flat);
+  switch (collection) {
+    case COLLECTION.NEW:
+      return markStore.isNew(flat);
+    case COLLECTION.FAVOURITES:
+      return state === MARK.FAVOURITE;
+    case COLLECTION.LATER:
+      return state === MARK.LATER;
+    case COLLECTION.DISMISSED:
+      return state === MARK.NOPE;
+    default:
+      return flat.active && state !== MARK.NOPE;
+  }
+}
+
+function matchesCriteria(flat, filters) {
+  const listing = flat.primary;
+  if (listing.warm_rent != null && listing.warm_rent > filters.maxRent) return false;
+  if (listing.distance_km != null && listing.distance_km > filters.maxDistanceKm) return false;
+  if (!filters.roomOptions.includes(roomOptionOf(listing.rooms))) return false;
+  return filters.requiredFeatures.every((field) => listing[field] === true);
+}
+
+export function applyFilters(flats, filters, markStore) {
+  const keepsMarkedRegardless = filters.collection !== COLLECTION.OPEN && filters.collection !== COLLECTION.NEW;
+  return flats
+    .filter((flat) => inCollection(flat, filters.collection, markStore))
+    .filter((flat) => keepsMarkedRegardless || matchesCriteria(flat, filters))
+    .sort(SORTS[filters.sort]?.compare ?? SORTS.newest.compare);
+}
+
+export function swipeQueue(flats, filters, markStore) {
+  return flats
+    .filter((flat) => flat.active && markStore.stateOf(flat) === null)
+    .filter((flat) => matchesCriteria(flat, filters))
+    .sort(SORTS.newest.compare);
+}
+
+export function countByCollection(flats, filters, markStore) {
+  const counts = {};
+  for (const collection of Object.values(COLLECTION)) {
+    counts[collection] = applyFilters(flats, { ...filters, collection }, markStore).length;
+  }
+  return counts;
+}

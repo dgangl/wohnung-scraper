@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wohnungen Wels</title>
+  <meta name="description" content="Mietwohnungen in Wels und Wels-Land aus allen Portalen, mit Warmmiete und Weg zum Büro.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Wohnungen">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+        integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-view="list">
+  <section class="map-pane" aria-label="Karte">
+    <div class="map" id="map"></div>
+  </section>
+
+  <section class="panel" aria-label="Wohnungen" id="panel">
+    <header class="panel-head">
+      <div class="panel-top">
+        <div class="brand">
+          <h1>Wohnungen Wels</h1>
+          <p class="updated" id="updated" aria-live="polite">Lädt …</p>
+        </div>
+        <button type="button" class="glass-button" id="mark-all-seen" title="Alle als gesehen markieren">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l4 4L18 6.5M10 16.5l1.5 1.5L21 8.5"/></svg>
+          <span class="sr-only">Alle gesehen</span>
+        </button>
+        <button type="button" class="glass-button sync-button" id="open-sync" aria-describedby="sync-label">
+          <span class="sync-dot" id="sync-dot" aria-hidden="true"></span>
+          <span id="sync-label">Sync aus</span>
+        </button>
+      </div>
+      <div class="view-switch" role="tablist" aria-label="Ansicht">
+        <button type="button" role="tab" data-view="list" aria-selected="true">Liste</button>
+        <button type="button" role="tab" data-view="swipe" aria-selected="false">Durchgehen</button>
+      </div>
+      <nav class="collections" aria-label="Sammlung" id="collections"></nav>
+      <details class="filters" id="filters">
+        <summary>Filter <span class="filter-summary" id="filter-summary"></span></summary>
+        <form class="filter-form" id="filter-form"></form>
+      </details>
+    </header>
+    <div class="list-scroll" id="list"></div>
+    <div class="swipe-area" id="swipe"></div>
+  </section>
+
+  <nav class="tabbar" aria-label="Hauptnavigation">
+    <button type="button" data-view="swipe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="16" rx="3"/><path d="M3 7v10M21 7v10"/></svg><span>Durchgehen</span></button>
+    <button type="button" data-view="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg><span>Liste</span></button>
+    <button type="button" data-view="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg><span>Karte</span></button>
+  </nav>
+
+  <dialog class="sync-dialog" id="sync-dialog" aria-labelledby="sync-title">
+    <form method="dialog" id="sync-form">
+      <h2 id="sync-title">Favoriten synchronisieren</h2>
+      <p>Damit iPhone und Desktop dieselben Markierungen sehen, speichert die App sie in deinem GitHub-Repo unter <code>state/marks.json</code>.</p>
+      <ol class="sync-steps">
+        <li>Auf GitHub einen <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">fein-granularen Token</a> erstellen: nur dieses Repo, Berechtigung „Contents: Read and write“.</li>
+        <li>Token unten einfügen. Er bleibt nur auf diesem Gerät gespeichert.</li>
+      </ol>
+      <div class="field-row">
+        <label>Besitzer<input name="owner" autocomplete="off" required spellcheck="false"></label>
+        <label>Repo<input name="repo" autocomplete="off" required spellcheck="false"></label>
+        <label>Branch<input name="branch" autocomplete="off" value="main" spellcheck="false"></label>
+      </div>
+      <label>Token<input name="token" type="password" autocomplete="off" required spellcheck="false" placeholder="github_pat_…"></label>
+      <p class="sync-error" id="sync-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" class="button button-quiet" id="sync-disconnect">Trennen</button>
+        <span class="spacer"></span>
+        <button type="button" class="button button-quiet" value="cancel" id="sync-cancel">Abbrechen</button>
+        <button type="submit" class="button button-primary" value="save">Verbinden</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="viewer" id="viewer" aria-label="Fotos und Grundrisse">
+    <div class="viewer-track"></div>
+    <button type="button" class="viewer-nav viewer-prev" data-viewer-prev aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="viewer-nav viewer-next" data-viewer-next aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+    <div class="viewer-bar">
+      <span class="viewer-count" aria-live="polite"></span>
+      <button type="button" class="viewer-chip" data-viewer-plan><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M4 12h7v8M11 4v4M15 12h5M15 12v3"/></svg>Grundriss</button>
+      <button type="button" class="viewer-close" data-viewer-close aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </dialog>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+          integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

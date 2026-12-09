@@ -1,0 +1,53 @@
+# Wohnungen Wels
+
+Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24** und **immowelt** und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
+
+- **Kriterien:** 2–3 Zimmer, 30–65 m², gesammelt bis 900 € warm (in der App filterbar, Standard 800 €).
+- **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.
+- **Ehrliche Daten:** `~` vor der Miete heißt, dass die Heizkosten geschätzt sind (1,10 €/m²). `?` heißt, dass das Inserat dazu nichts sagt.
+- **App:** am Desktop Liste und Karte nebeneinander, am Handy „Durchgehen“ zum Swipen (rechts = merken, links = kein Interesse, hoch = später), dazu Liste, Karte und Merkliste. Neue Funde sind mit „Neu“ markiert.
+- **Sync:** Favoriten, „Später“ und „Kein Interesse“ werden über eine Datei im Repo (`state/marks.json`) zwischen iPhone und Desktop abgeglichen.
+
+## Einrichten (einmalig, ca. 10 Minuten)
+
+1. **Repo anlegen und hochladen**
+
+   ```bash
+   cd ~/Desktop/wohnung-scraper
+   git init -b main
+   git add .
+   git commit -m "Wohnungs-Scraper"
+   gh repo create wohnung-scraper --public --source . --push
+   ```
+
+   GitHub Pages ist im Gratis-Konto nur für öffentliche Repos verfügbar. Öffentlich sind dann die (ohnehin öffentlichen) Inserate, die Büro-Adresse in `scraper/config.py` und deine Markierungen in `state/marks.json`. Mit GitHub Pro geht auch `--private`.
+
+2. **GitHub Pages einschalten:** Repo → Settings → Pages → Source „Deploy from a branch“, Branch `main`, Ordner `/docs`. Die App ist dann unter `https://<dein-name>.github.io/wohnung-scraper/` erreichbar.
+
+3. **Ersten Lauf starten:** Repo → Actions → „Wohnungen suchen“ → „Run workflow“. Danach läuft er automatisch um 6, 12 und 18 Uhr UTC (7, 13, 19 Uhr Winterzeit). GitHub startet geplante Läufe manchmal ein paar Minuten später.
+
+4. **Aufs iPhone:** die Pages-Adresse in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
+
+5. **Sync einschalten (auf jedem Gerät):** in der App oben „Sync aus“ antippen. Einen [fein-granularen Token](https://github.com/settings/personal-access-tokens/new) erstellen: nur dieses Repo, Berechtigung „Contents: Read and write“, und einfügen. Der Token bleibt nur auf dem jeweiligen Gerät.
+
+## Lokal ausführen
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m unittest discover -s tests
+.venv/bin/python -m scraper.main
+```
+
+Die App liegt in `docs/` und braucht nur einen statischen Webserver.
+
+## Kriterien anpassen
+
+Alles in [`scraper/config.py`](scraper/config.py): Zimmer, Fläche, Höchstmiete, geschätzte Heizkosten pro m², Suchregionen und Büro-Koordinaten.
+
+## Grenzen
+
+- **derStandard Immobilien** sperrt automatisierte Abfragen (HTTP 403) und ist deshalb nicht dabei. Viele dieser Inserate stehen aber auch auf immowelt oder ImmoScout24.
+- **immowelt**-Detailseiten sind gegen Bots geschützt. Von immowelt kommen deshalb nur die Daten aus der Trefferliste; die Warmmiete ist dort als geschätzt (`~`) markiert.
+- Ausstattung (Küche, Parkplatz, …) wird aus den Inseratstexten erkannt. Steht dort nichts, zeigt die App `?` statt „nein“.
+- Dieselbe Wohnung auf mehreren Portalen wird über PLZ, Fläche und Titel zusammengefasst; die Links zu allen Portalen stehen in den Details.
