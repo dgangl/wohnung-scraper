@@ -470,12 +470,13 @@
     "unknown"
    ],
    "requiredFeatures": [],
-   "districts": [],
-   "places": [
-    "Bad Schallerbach"
+   "districts": [
+    "Wels",
+    "Wels-Land"
    ],
+   "places": [],
    "sort": "newest"
   },
-  "at": "2026-12-09T13:45:47.168Z"
+  "at": "2026-12-09T13:45:52.823Z"
  }
 }
