@@ -454,7 +454,7 @@
  "filters": {
   "values": {
    "maxRent": 800,
-   "maxDistanceKm": 25,
+   "maxDistanceKm": 30,
    "roomOptions": [
     "2",
     "2.5",
@@ -464,6 +464,6 @@
    "requiredFeatures": [],
    "sort": "newest"
   },
-  "at": ""
+  "at": "2026-12-09T12:58:33.269Z"
  }
 }
