@@ -486,9 +486,11 @@
     "Wels",
     "Wels-Land"
    ],
-   "places": [],
+   "places": [
+    "Bad Schallerbach"
+   ],
    "sort": "newest"
   },
-  "at": "2026-12-09T13:50:44.554Z"
+  "at": "2026-12-09T13:51:06.955Z"
  }
 }
