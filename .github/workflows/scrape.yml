@@ -2,8 +2,9 @@ name: Wohnungen suchen
 
 on:
   schedule:
-    # Every 15 minutes from 6/7 to 23 Uhr Austrian time (cron runs in UTC).
-    - cron: "*/15 5-21 * * *"
+    # Every 15 minutes from 6/7 to 23 Uhr Austrian time (cron runs in UTC). Off the full quarter
+    # hours, because GitHub delays or drops scheduled runs when its scheduler is busiest.
+    - cron: "7,22,37,52 5-21 * * *"
   workflow_dispatch:
     inputs:
       test_push:
