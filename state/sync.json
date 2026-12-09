@@ -649,7 +649,7 @@
  "seenUntil": "2026-12-09T10:15:50+00:00",
  "filters": {
   "values": {
-   "maxRent": 900,
+   "maxRent": 850,
    "maxDistanceKm": 30,
    "roomOptions": [
     "2",
@@ -667,6 +667,6 @@
    ],
    "sort": "newest"
   },
-  "at": "2026-12-09T14:02:31.887Z"
+  "at": "2026-12-09T14:14:59.500Z"
  }
 }
