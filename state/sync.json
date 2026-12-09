@@ -452,6 +452,10 @@
   "willhaben:1501024980": {
    "state": "nope",
    "at": "2026-12-09T12:58:52.136Z"
+  },
+  "willhaben:1045393880": {
+   "state": "nope",
+   "at": "2026-12-09T13:45:11.099Z"
   }
  },
  "seenUntil": "2026-12-09T10:15:50+00:00",
@@ -466,6 +470,8 @@
     "unknown"
    ],
    "requiredFeatures": [],
+   "districts": [],
+   "places": [],
    "sort": "newest"
   },
   "at": "2026-12-09T12:58:33.269Z"
