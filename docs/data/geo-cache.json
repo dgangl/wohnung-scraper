@@ -3,6 +3,10 @@
 "lat": 48.1096439,
 "lon": 13.7921628
 },
+"geo:Bad Schallerbach, 4701": {
+"lat": 48.2303903,
+"lon": 13.9194253
+},
 "geo:Bad Wimsbach-Neydharting, 4654": {
 "lat": 48.0633093,
 "lon": 13.901416
@@ -15,12 +19,24 @@
 "lat": 48.2193357,
 "lon": 14.0345461
 },
+"geo:Dirisamerstraße, 4675 Weibern, 4675 Weibern": {
+"lat": 48.1939739,
+"lon": 13.7064604
+},
 "geo:Dr.-Karl-Renner-Straße 11/24+25, 4651 Stadl-Paura, 4651 Stadl-Paura": {},
 "geo:Edt bei Lambach, 4650": {
 "lat": 48.096852,
 "lon": 13.8951529
 },
 "geo:Florianigasse 5/1, 4616 Weißkirchen, 4616 Weißkirchen": {},
+"geo:Gferedtstraße 2, 4084 St.": {
+"lat": 48.3892118,
+"lon": 13.8840261
+},
+"geo:Grieskirchen, 4710": {
+"lat": 48.235011,
+"lon": 13.826192
+},
 "geo:Grieskirchnerstraße 31, 4600 Wels": {
 "lat": 48.1709337,
 "lon": 14.0237196
@@ -47,16 +63,36 @@
 "lat": 48.0910316,
 "lon": 13.8955369
 },
+"geo:Neukirchen am Walde, 4724": {
+"lat": 48.4049416,
+"lon": 13.7802153
+},
+"geo:Neumarkt im Hausruckkreis, 4720": {
+"lat": 48.2737131,
+"lon": 13.7268069
+},
 "geo:Pichl bei Wels, 4632": {
 "lat": 48.1851073,
 "lon": 13.9007289
+},
+"geo:Pollham 26, 4710 Pollham": {
+"lat": 48.0783895,
+"lon": 14.0518082
 },
 "geo:Sattledt, 4642": {
 "lat": 48.0702992,
 "lon": 14.0581292
 },
 "geo:Schilcherberg 15/12, 4651 Stadl-Paura, 4651 Stadl-Paura": {},
+"geo:Schlüßlberg, 4707": {
+"lat": 48.2181486,
+"lon": 13.8721178
+},
 "geo:Siebenbürgerstr.13/8, 4600 Wels, 4600 Wels": {},
+"geo:St. Agatha, 4084": {
+"lat": 48.3845902,
+"lon": 13.87668
+},
 "geo:Stadl-Paura, 4651": {
 "lat": 48.0838623,
 "lon": 13.8694007
@@ -67,6 +103,10 @@
 },
 "geo:Voglhub Nr.2/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
 "geo:Voglhub Nr.4/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
+"geo:Waizenkirchen, 4730": {
+"lat": 48.329977,
+"lon": 13.8570723
+},
 "geo:Weißkirchen an der Traun, 4616": {
 "lat": 48.1642098,
 "lon": 14.1271488
@@ -115,6 +155,9 @@
 },
 "route:bike:48.0729,14.0598": {
 "min": 45
+},
+"route:bike:48.0784,14.0518": {
+"min": 43
 },
 "route:bike:48.0839,13.8694": {
 "min": 51
@@ -347,11 +390,20 @@
 "route:bike:48.1769,14.0218": {
 "min": 7
 },
+"route:bike:48.1772,13.8598": {
+"min": 46
+},
 "route:bike:48.1779,14.0260": {
 "min": 7
 },
 "route:bike:48.1795,14.0151": {
 "min": 8
+},
+"route:bike:48.1803,13.8513": {
+"min": 50
+},
+"route:bike:48.1813,13.6461": {
+"min": 113
 },
 "route:bike:48.1826,13.8967": {
 "min": 35
@@ -362,8 +414,17 @@
 "route:bike:48.1851,13.9007": {
 "min": 33
 },
+"route:bike:48.1852,13.7026": {
+"min": 93
+},
+"route:bike:48.1863,13.7398": {
+"min": 83
+},
 "route:bike:48.1911,14.1071": {
 "min": 19
+},
+"route:bike:48.1940,13.7065": {
+"min": 97
 },
 "route:bike:48.2030,13.9560": {
 "min": 21
@@ -374,14 +435,107 @@
 "route:bike:48.2052,13.9557": {
 "min": 23
 },
+"route:bike:48.2065,13.8108": {
+"min": 62
+},
+"route:bike:48.2074,13.8120": {
+"min": 62
+},
+"route:bike:48.2082,13.8104": {
+"min": 63
+},
+"route:bike:48.2169,13.7379": {
+"min": 83
+},
+"route:bike:48.2181,13.8721": {
+"min": 48
+},
 "route:bike:48.2193,14.0345": {
 "min": 24
 },
 "route:bike:48.2233,14.0205": {
 "min": 29
 },
+"route:bike:48.2235,13.8681": {
+"min": 49
+},
+"route:bike:48.2288,13.9241": {
+"min": 41
+},
+"route:bike:48.2292,13.9164": {
+"min": 41
+},
+"route:bike:48.2304,13.9194": {
+"min": 43
+},
+"route:bike:48.2315,13.9213": {
+"min": 43
+},
+"route:bike:48.2329,13.8366": {
+"min": 53
+},
+"route:bike:48.2350,13.8262": {
+"min": 55
+},
+"route:bike:48.2353,13.9493": {
+"min": 40
+},
+"route:bike:48.2359,13.8262": {
+"min": 56
+},
+"route:bike:48.2376,13.8344": {
+"min": 56
+},
+"route:bike:48.2590,13.8509": {
+"min": 68
+},
+"route:bike:48.2729,13.7296": {
+"min": 90
+},
+"route:bike:48.2737,13.7268": {
+"min": 89
+},
+"route:bike:48.2874,13.7267": {
+"min": 98
+},
+"route:bike:48.2881,13.8307": {
+"min": 82
+},
 "route:bike:48.2916,14.3030": {
 "min": 57
+},
+"route:bike:48.3261,13.8555": {
+"min": 91
+},
+"route:bike:48.3286,13.8542": {
+"min": 92
+},
+"route:bike:48.3300,13.8571": {
+"min": 92
+},
+"route:bike:48.3352,13.8505": {
+"min": 95
+},
+"route:bike:48.3354,13.8502": {
+"min": 95
+},
+"route:bike:48.3846,13.8767": {
+"min": 119
+},
+"route:bike:48.3871,13.8801": {
+"min": 120
+},
+"route:bike:48.3872,13.8804": {
+"min": 121
+},
+"route:bike:48.3892,13.8840": {
+"min": 121
+},
+"route:bike:48.4049,13.7802": {
+"min": 136
+},
+"route:bike:48.4187,13.8087": {
+"min": 143
 },
 "route:car:48.0278,14.0141": {
 "min": 23
@@ -402,6 +556,9 @@
 "min": 14
 },
 "route:car:48.0729,14.0598": {
+"min": 14
+},
+"route:car:48.0784,14.0518": {
 "min": 14
 },
 "route:car:48.0839,13.8694": {
@@ -635,11 +792,20 @@
 "route:car:48.1769,14.0218": {
 "min": 4
 },
+"route:car:48.1772,13.8598": {
+"min": 19
+},
 "route:car:48.1779,14.0260": {
 "min": 5
 },
 "route:car:48.1795,14.0151": {
 "min": 6
+},
+"route:car:48.1803,13.8513": {
+"min": 21
+},
+"route:car:48.1813,13.6461": {
+"min": 28
 },
 "route:car:48.1826,13.8967": {
 "min": 15
@@ -650,8 +816,17 @@
 "route:car:48.1851,13.9007": {
 "min": 15
 },
+"route:car:48.1852,13.7026": {
+"min": 24
+},
+"route:car:48.1863,13.7398": {
+"min": 21
+},
 "route:car:48.1911,14.1071": {
 "min": 10
+},
+"route:car:48.1940,13.7065": {
+"min": 26
 },
 "route:car:48.2030,13.9560": {
 "min": 13
@@ -662,13 +837,106 @@
 "route:car:48.2052,13.9557": {
 "min": 13
 },
+"route:car:48.2065,13.8108": {
+"min": 21
+},
+"route:car:48.2074,13.8120": {
+"min": 21
+},
+"route:car:48.2082,13.8104": {
+"min": 21
+},
+"route:car:48.2169,13.7379": {
+"min": 25
+},
+"route:car:48.2181,13.8721": {
+"min": 19
+},
 "route:car:48.2193,14.0345": {
 "min": 11
 },
 "route:car:48.2233,14.0205": {
 "min": 13
 },
+"route:car:48.2235,13.8681": {
+"min": 20
+},
+"route:car:48.2288,13.9241": {
+"min": 16
+},
+"route:car:48.2292,13.9164": {
+"min": 17
+},
+"route:car:48.2304,13.9194": {
+"min": 17
+},
+"route:car:48.2315,13.9213": {
+"min": 17
+},
+"route:car:48.2329,13.8366": {
+"min": 22
+},
+"route:car:48.2350,13.8262": {
+"min": 23
+},
+"route:car:48.2353,13.9493": {
+"min": 16
+},
+"route:car:48.2359,13.8262": {
+"min": 23
+},
+"route:car:48.2376,13.8344": {
+"min": 24
+},
+"route:car:48.2590,13.8509": {
+"min": 26
+},
+"route:car:48.2729,13.7296": {
+"min": 32
+},
+"route:car:48.2737,13.7268": {
+"min": 32
+},
+"route:car:48.2874,13.7267": {
+"min": 35
+},
+"route:car:48.2881,13.8307": {
+"min": 31
+},
 "route:car:48.2916,14.3030": {
 "min": 29
+},
+"route:car:48.3261,13.8555": {
+"min": 32
+},
+"route:car:48.3286,13.8542": {
+"min": 32
+},
+"route:car:48.3300,13.8571": {
+"min": 31
+},
+"route:car:48.3352,13.8505": {
+"min": 33
+},
+"route:car:48.3354,13.8502": {
+"min": 33
+},
+"route:car:48.3846,13.8767": {
+"min": 42
+},
+"route:car:48.3871,13.8801": {
+"min": 42
+},
+"route:car:48.3872,13.8804": {
+"min": 42
+},
+"route:car:48.3892,13.8840": {
+"min": 42
+},
+"route:car:48.4049,13.7802": {
+"min": 46
+},
+"route:car:48.4187,13.8087": {
+"min": 48
 }
 }
