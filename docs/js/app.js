@@ -19,6 +19,9 @@ const VIEW_STORAGE_KEY = "wohnung.view.v1";
 const PHONE_QUERY = window.matchMedia("(max-width: 899px)");
 const RELOAD_AFTER_MS = 10 * 60_000;
 const TOAST_MS = 2600;
+// A new version that arrives this soon after opening the app is applied right away;
+// later it waits for the next start so it never interrupts browsing.
+const UPDATE_RELOAD_WINDOW_MS = 10_000;
 
 const LINK_TO_FLAT = "flat=";
 const LINK_TO_NEW = "neu";
@@ -46,6 +49,8 @@ class App {
     this.flats = [];
     this.loadedAt = 0;
     this.toastTimer = null;
+    this.activeSince = Date.now();
+    this.serviceWorker = null;
   }
 
   async start() {
@@ -292,6 +297,8 @@ class App {
 
   async #reloadWhenStale() {
     if (document.visibilityState !== "visible") return;
+    this.activeSince = Date.now();
+    this.serviceWorker?.update().catch((error) => this.#toast(`Update-Prüfung fehlgeschlagen: ${error.message}`));
     this.sync.pull();
     if (Date.now() - this.loadedAt < RELOAD_AFTER_MS) return;
     try {
@@ -311,7 +318,17 @@ class App {
 
   #registerServiceWorker() {
     if (!("serviceWorker" in navigator)) return;
-    navigator.serviceWorker.register("sw.js").catch((error) => this.#toast(`Offline-Modus nicht verfügbar: ${error.message}`));
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController && Date.now() - this.activeSince < UPDATE_RELOAD_WINDOW_MS) window.location.reload();
+    });
+    navigator.serviceWorker
+      .register("sw.js", { updateViaCache: "none" })
+      .then((registration) => {
+        this.serviceWorker = registration;
+        return registration.update();
+      })
+      .catch((error) => this.#toast(`Offline-Modus nicht verfügbar: ${error.message}`));
   }
 }
 
