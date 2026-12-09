@@ -47,6 +47,7 @@ export class MarkStore extends EventTarget {
   }
 
   replaceAll(marks) {
+    if (JSON.stringify(marks) === JSON.stringify(this.marks)) return;
     this.marks = marks;
     this.#persist();
     this.dispatchEvent(new CustomEvent("change", { detail: { local: false } }));

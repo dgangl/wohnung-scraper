@@ -10,14 +10,14 @@ export function firstPlanIndex(listing) {
   return galleryImages(listing).findIndex((image) => image.plan);
 }
 
-export function galleryStrip(listing, flatId) {
+export function galleryStrip(listing, flatId, { eager = false } = {}) {
   const images = galleryImages(listing);
   if (!images.length) return html`<div class="gallery photo-missing" aria-hidden="true"></div>`;
   const hasPlan = images.some((image) => image.plan);
   return html`<div class="gallery" data-gallery="${flatId}">
     <div class="gallery-track">
       ${images.map((image, index) => html`<img class="gallery-img ${image.plan ? "is-plan" : ""}" src="${safeUrl(image.url)}" alt="${image.plan ? "Grundriss" : `Foto ${index + 1}`}"
-        data-open-gallery="${flatId}" data-index="${index}" loading="${index === 0 ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer" draggable="false">`)}
+        data-open-gallery="${flatId}" data-index="${index}" loading="${eager && index === 0 ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer" draggable="false">`)}
     </div>
     ${images.length > 1 ? html`<span class="gallery-count"><span data-gallery-position>1</span> / ${images.length}</span>` : ""}
     ${hasPlan ? html`<button type="button" class="gallery-plan" data-open-plan="${flatId}">${ICON.plan}Grundriss</button>` : ""}

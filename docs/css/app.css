@@ -545,6 +545,8 @@ body[data-view="swipe"] .swipe-area {
 .row-slot {
   position: relative;
   padding-bottom: var(--space-3);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
 }
 
 .rows.is-entering .row-slot {

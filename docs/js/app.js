@@ -64,9 +64,13 @@ class App {
 
   async #reload() {
     const data = await loadListings();
+    this.loadedAt = Date.now();
+    if (data.updatedAt === this.data?.updatedAt) {
+      this.#showUpdated();
+      return;
+    }
     this.data = data;
     this.flats = data.flats;
-    this.loadedAt = Date.now();
     this.#ensureViews();
     this.#showUpdated();
     this.#refresh();

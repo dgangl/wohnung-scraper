@@ -6,6 +6,9 @@ import { firstPlanIndex, galleryStrip, trackGalleryPosition } from "./gallery.js
 import { MARK } from "./marks.js";
 import { DURATION, animate } from "./motion.js";
 
+// Only the first screenful decodes its photo right away; iOS kills pages that hold too many full-size images.
+const EAGER_IMAGE_ROWS = 3;
+
 const EMPTY_STATE_TEXT = {
   [COLLECTION.OPEN]: ["Keine Wohnung passt gerade", "Lockere die Filter, z. B. die Warmmiete oder die Entfernung."],
   [COLLECTION.NEW]: ["Alles gesehen", "Neue Wohnungen erscheinen hier nach dem nächsten Suchlauf (7, 13 und 19 Uhr)."],
@@ -89,7 +92,7 @@ export class ListView {
       </div>
       <div class="row ${this.selectedId === flat.id ? "is-selected" : ""} ${flat.active ? "" : "is-offline"} ${expanded ? "is-expanded" : ""}" data-flat="${flat.id}">
         <div class="row-media">
-          ${galleryStrip(listing, flat.id)}
+          ${galleryStrip(listing, flat.id, { eager: index < EAGER_IMAGE_ROWS })}
           <span class="row-badges">
             ${isNew ? html`<span class="badge-new">Neu</span>` : ""}
             ${flat.active ? "" : html`<span class="badge-offline">offline</span>`}
