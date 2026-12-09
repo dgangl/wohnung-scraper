@@ -162,23 +162,27 @@ export class SwipeView {
         </span>
       </div>
       <div class="swipe-sheet">
+        <button type="button" class="sheet-grabber" data-expand aria-expanded="false" aria-label="Details ein- und ausklappen"></button>
         <div class="swipe-sheet-head">
           ${parts.rentBlock(listing, this.filters.maxRent)}
           <a href="${safeUrl(listing.url)}" target="_blank" rel="noopener noreferrer" class="swipe-open" aria-label="Inserat öffnen">${parts.ICON.external}</a>
         </div>
         <p class="swipe-title">${format.rooms(listing.rooms)} · ${format.area(listing.area_m2)} · ${format.place(listing)}</p>
-        ${parts.distanceLine(listing)}
-        ${parts.factsLine(listing)}
-        ${parts.featureHighlights(listing)}
-        <button type="button" class="swipe-more" data-expand aria-expanded="false">Details${parts.ICON.chevron}</button>
-        <div class="swipe-details">
-          <p class="details-title">${listing.title}</p>
-          ${parts.featureChips(listing)}
-          ${parts.tags(listing)}
-          ${parts.costBreakdown(listing)}
-          ${listing.description ? html`<p class="description">${listing.description}</p>` : ""}
-          <p class="details-foot">${parts.sourceLinks(flat)}</p>
+        <p class="sheet-summary">${parts.ICON.pin}${this.#summary(listing)}</p>
+        <div class="sheet-more">
+          <div class="sheet-more-inner">
+            ${parts.distanceLine(listing)}
+            ${parts.factsLine(listing)}
+            ${parts.featureHighlights(listing)}
+            <p class="details-title">${listing.title}</p>
+            ${parts.featureChips(listing)}
+            ${parts.tags(listing)}
+            ${parts.costBreakdown(listing)}
+            ${listing.description ? html`<p class="description">${listing.description}</p>` : ""}
+            <p class="details-foot">${parts.sourceLinks(flat)}</p>
+          </div>
         </div>
+        <button type="button" class="swipe-more" data-expand aria-expanded="false"><span>Details</span>${parts.ICON.chevron}</button>
       </div>
     </article>`;
   }
@@ -214,11 +218,17 @@ export class SwipeView {
     else this.openGallery(this.queue[0].primary, this.photoIndex);
   }
 
+  #summary(listing) {
+    const distance = listing.distance_km == null ? "Lage unbekannt" : `${format.decimal(listing.distance_km)} km zum Büro`;
+    return `${distance} · ${format.upfrontCost(listing)}`;
+  }
+
   #toggleDetails(button) {
     const card = button.closest(".swipe-card");
     const expanded = card.classList.toggle("is-expanded");
-    button.setAttribute("aria-expanded", String(expanded));
-    button.firstChild.textContent = expanded ? "Weniger" : "Details";
+    for (const toggle of card.querySelectorAll("[data-expand]")) toggle.setAttribute("aria-expanded", String(expanded));
+    $(".swipe-more span", card).textContent = expanded ? "Weniger" : "Details";
+    if (!expanded) $(".swipe-sheet", card).scrollTop = 0;
   }
 
   #handleClick(event) {
