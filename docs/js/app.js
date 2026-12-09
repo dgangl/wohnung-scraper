@@ -3,7 +3,7 @@ import { $, $$ } from "./dom.js";
 import { loadListings } from "./data.js";
 import { FilterPanel } from "./filter-panel.js";
 import { GalleryViewer } from "./gallery.js";
-import { applyFilters, countByCollection, loadFilters, saveFilters, swipeQueue } from "./filters.js";
+import { FilterStore, applyFilters, countByCollection, swipeQueue } from "./filters.js";
 import * as format from "./format.js";
 import { ListView } from "./list-view.js";
 import { MapView } from "./map-view.js";
@@ -28,8 +28,8 @@ const MARK_MESSAGES = {
 class App {
   constructor() {
     this.markStore = new MarkStore();
-    this.sync = new GitHubSync(this.markStore);
-    this.filters = loadFilters();
+    this.filterStore = new FilterStore();
+    this.sync = new GitHubSync(this.markStore, this.filterStore);
     this.flats = [];
     this.loadedAt = 0;
     this.toastTimer = null;
@@ -46,6 +46,11 @@ class App {
       errorElement: $("#sync-error"),
     });
     this.markStore.addEventListener("change", (event) => this.#handleMarkChange(event));
+    this.filterStore.addEventListener("change", (event) => {
+      if (event.detail.local || !this.filterPanel) return;
+      this.filterPanel.renderForm(this.filters);
+      this.#refresh();
+    });
     try {
       await this.#reload();
     } catch (error) {
@@ -106,9 +111,12 @@ class App {
     this.swipeView.update(swipeQueue(this.flats, this.filters, this.markStore), this.filters);
   }
 
+  get filters() {
+    return this.filterStore.filters;
+  }
+
   #changeFilters(filters) {
-    this.filters = filters;
-    saveFilters(filters);
+    this.filterStore.set(filters);
     this.#refresh();
   }
 

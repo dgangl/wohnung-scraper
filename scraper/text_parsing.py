@@ -58,9 +58,12 @@ def value_after(lines: List[str], label: str, max_lookahead: int = 3) -> Optiona
 
 _FEATURES = {
     "has_kitchen": (
-        r"einbauk[üu]che|k[üu]che\b|k[üu]chenzeile|kochnische|kochbereich|wohnk[üu]che|"
-        r"k[üu]che (ist )?(vorhanden|inkl|m[öo]bliert)",
-        r"(ohne|keine) (einbau)?k[üu]che",
+        r"einbauk[üu]che|k[üu]chenzeile|k[üu]chenblock|k[üu]chenabl[öo]se|"
+        r"(ausgestattete|eingerichtete|(?<!un)m[öo]blierte|komplette|neue) (einbau|wohn)?k[üu]che|"
+        r"k[üu]che (ist |wird )?(vorhanden|inkl|inklusive|m[öo]bliert|eingerichtet|ausgestattet|[üu]bernommen)|"
+        r"k[üu]che mit (allen |s[äa]mtlichen )?(e-?|elektro)?(ger[äa]ten|geschirrsp|k[üu]hlschrank|herd|ceran|backrohr|induktion)|"
+        r"inkl(\.|usive)? (der |einer )?(einbau)?k[üu]che|teilm[öo]bliert|vollm[öo]bliert|(?<!un)m[öo]blierte wohnung",
+        r"(ohne|keine) (einbau)?k[üu]che|k[üu]che (ist |muss )?(nicht vorhanden|selbst|vom mieter|vom nachmieter)",
     ),
     "has_storage": (
         r"abstellraum|abstellkammer|abstellr[äa]ume|kellerabteil|kellerraum|keller\b|speis\b|schrankraum|lagerraum",

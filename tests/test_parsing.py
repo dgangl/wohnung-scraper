@@ -97,6 +97,20 @@ class FeatureTest(unittest.TestCase):
         self.assertEqual(listing.fgee, 0.85)
         self.assertEqual(listing.heating_type, "Fernwärme")
 
+    def test_kitchen_means_fitted_kitchen(self):
+        cases = {
+            "Separate Küche und Wohnküche, Bad mit Wanne": None,
+            "Einbauküche vorhanden": True,
+            "Küche mit allen Elektrogeräten": True,
+            "Die Wohnung ist teilmöbliert": True,
+            "unmöbliert, ohne Küche": False,
+            "Küche muss vom Mieter selbst eingebracht werden": False,
+        }
+        for text, expected in cases.items():
+            listing = make_listing()
+            apply_features(listing, text)
+            self.assertIs(listing.has_kitchen, expected, text)
+
     def test_unknown_stays_unknown(self):
         listing = make_listing()
         apply_features(listing, "Schöne helle Wohnung")

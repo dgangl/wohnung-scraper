@@ -53,9 +53,19 @@ export class MarkStore extends EventTarget {
   }
 
   markAllSeen(untilIsoDate) {
+    this.#storeSeenUntil(untilIsoDate);
+    this.dispatchEvent(new CustomEvent("change", { detail: { local: true } }));
+  }
+
+  applyRemoteSeenUntil(untilIsoDate) {
+    if (!untilIsoDate || untilIsoDate <= this.seenUntil) return;
+    this.#storeSeenUntil(untilIsoDate);
+    this.dispatchEvent(new CustomEvent("change", { detail: { local: false } }));
+  }
+
+  #storeSeenUntil(untilIsoDate) {
     this.seenUntil = untilIsoDate;
     localStorage.setItem(SEEN_UNTIL_STORAGE_KEY, untilIsoDate);
-    this.dispatchEvent(new CustomEvent("change", { detail: { local: false } }));
   }
 
   #persist() {

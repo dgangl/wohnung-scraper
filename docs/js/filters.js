@@ -1,6 +1,8 @@
 import { MARK } from "./marks.js";
 
 const FILTER_STORAGE_KEY = "wohnung.filters.v1";
+const FILTER_UPDATED_STORAGE_KEY = "wohnung.filtersUpdatedAt.v1";
+const SYNCED_FILTER_FIELDS = ["maxRent", "maxDistanceKm", "roomOptions", "requiredFeatures", "sort"];
 
 export const COLLECTION = Object.freeze({
   OPEN: "open",
@@ -11,7 +13,7 @@ export const COLLECTION = Object.freeze({
 });
 
 export const FEATURES = [
-  { field: "has_kitchen", label: "Küche" },
+  { field: "has_kitchen", label: "Einbauküche" },
   { field: "has_storage", label: "Abstellraum" },
   { field: "has_parking", label: "Parkplatz" },
   { field: "has_ev_charging", label: "E-Laden" },
@@ -49,6 +51,44 @@ export function loadFilters() {
 
 export function saveFilters(filters) {
   localStorage.setItem(FILTER_STORAGE_KEY, JSON.stringify(filters));
+}
+
+function pickSyncedCriteria(filters) {
+  return Object.fromEntries(SYNCED_FILTER_FIELDS.filter((field) => field in filters).map((field) => [field, filters[field]]));
+}
+
+export class FilterStore extends EventTarget {
+  constructor() {
+    super();
+    this.filters = loadFilters();
+    this.updatedAt = localStorage.getItem(FILTER_UPDATED_STORAGE_KEY) || "";
+  }
+
+  set(filters) {
+    const criteriaChanged = JSON.stringify(pickSyncedCriteria(filters)) !== JSON.stringify(pickSyncedCriteria(this.filters));
+    this.filters = filters;
+    saveFilters(filters);
+    if (!criteriaChanged) return;
+    this.#touch(new Date().toISOString());
+    this.dispatchEvent(new CustomEvent("change", { detail: { local: true } }));
+  }
+
+  syncedCriteria() {
+    return { values: pickSyncedCriteria(this.filters), at: this.updatedAt };
+  }
+
+  applyRemote(remote) {
+    if (!remote?.at || remote.at <= this.updatedAt) return;
+    this.filters = { ...this.filters, ...pickSyncedCriteria(remote.values || {}) };
+    saveFilters(this.filters);
+    this.#touch(remote.at);
+    this.dispatchEvent(new CustomEvent("change", { detail: { local: false } }));
+  }
+
+  #touch(at) {
+    this.updatedAt = at;
+    localStorage.setItem(FILTER_UPDATED_STORAGE_KEY, at);
+  }
 }
 
 function roomOptionOf(rooms) {

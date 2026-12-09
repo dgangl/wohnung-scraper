@@ -1,7 +1,8 @@
 import { mergeMarks } from "./marks.js";
 
 const SYNC_CONFIG_STORAGE_KEY = "wohnung.sync.v1";
-const MARKS_PATH_IN_REPO = "state/marks.json";
+const STATE_PATH_IN_REPO = "state/sync.json";
+const STATE_VERSION = 2;
 const GITHUB_API = "https://api.github.com";
 const PUSH_DELAY_MS = 1500;
 const MAX_PUSH_ATTEMPTS = 3;
@@ -36,16 +37,19 @@ export function guessRepositoryFromLocation(location = window.location) {
 }
 
 export class GitHubSync extends EventTarget {
-  constructor(markStore) {
+  constructor(markStore, filterStore) {
     super();
     this.markStore = markStore;
+    this.filterStore = filterStore;
     this.config = JSON.parse(localStorage.getItem(SYNC_CONFIG_STORAGE_KEY) || "null");
     this.status = this.isConfigured() ? SYNC_STATUS.IDLE : SYNC_STATUS.OFF;
     this.lastError = "";
     this.pushTimer = null;
-    markStore.addEventListener("change", (event) => {
-      if (event.detail.local) this.schedulePush();
-    });
+    for (const store of [markStore, filterStore]) {
+      store.addEventListener("change", (event) => {
+        if (event.detail.local) this.schedulePush();
+      });
+    }
   }
 
   isConfigured() {
@@ -67,8 +71,8 @@ export class GitHubSync extends EventTarget {
   async pull() {
     if (!this.isConfigured()) return;
     await this.#run(async () => {
-      const remote = await this.#readRemote();
-      this.markStore.replaceAll(mergeMarks(this.markStore.marks, remote.marks));
+      const { state } = await this.#readRemote();
+      this.#applyLocally(this.#merge(state));
     });
   }
 
@@ -82,11 +86,11 @@ export class GitHubSync extends EventTarget {
     if (!this.isConfigured()) return;
     await this.#run(async () => {
       for (let attempt = 1; attempt <= MAX_PUSH_ATTEMPTS; attempt += 1) {
-        const remote = await this.#readRemote();
-        const merged = mergeMarks(this.markStore.marks, remote.marks);
-        const response = await this.#writeRemote(merged, remote.sha);
+        const { state, sha } = await this.#readRemote();
+        const merged = this.#merge(state);
+        const response = await this.#writeRemote(merged, sha);
         if (response.ok) {
-          this.markStore.replaceAll(merged);
+          this.#applyLocally(merged);
           return;
         }
         const isConflict = response.status === HTTP_CONFLICT || response.status === HTTP_UNPROCESSABLE;
@@ -95,6 +99,23 @@ export class GitHubSync extends EventTarget {
         }
       }
     });
+  }
+
+  #merge(remote) {
+    const local = this.filterStore.syncedCriteria();
+    const remoteFilters = remote.filters || {};
+    return {
+      version: STATE_VERSION,
+      marks: mergeMarks(this.markStore.marks, remote.marks),
+      seenUntil: [this.markStore.seenUntil, remote.seenUntil || ""].sort().at(-1),
+      filters: (remoteFilters.at || "") > (local.at || "") ? remoteFilters : local,
+    };
+  }
+
+  #applyLocally(state) {
+    this.markStore.replaceAll(state.marks);
+    this.markStore.applyRemoteSeenUntil(state.seenUntil);
+    this.filterStore.applyRemote(state.filters);
   }
 
   async #run(task) {
@@ -112,7 +133,7 @@ export class GitHubSync extends EventTarget {
   #contentsUrl() {
     const { owner, repo, branch } = this.config;
     const repositoryPath = [owner, repo].map(encodeURIComponent).join("/");
-    const url = new URL(`${GITHUB_API}/repos/${repositoryPath}/contents/${MARKS_PATH_IN_REPO}`);
+    const url = new URL(`${GITHUB_API}/repos/${repositoryPath}/contents/${STATE_PATH_IN_REPO}`);
     url.searchParams.set("ref", branch);
     return url;
   }
@@ -127,18 +148,18 @@ export class GitHubSync extends EventTarget {
 
   async #readRemote() {
     const response = await fetch(this.#contentsUrl(), { headers: this.#headers(), cache: "no-store" });
-    if (response.status === HTTP_NOT_FOUND) return { marks: {}, sha: undefined };
+    if (response.status === HTTP_NOT_FOUND) return { state: {}, sha: undefined };
     if (!response.ok) throw new Error(`GitHub-Sync: Lesen fehlgeschlagen (HTTP ${response.status}).`);
     const file = await response.json();
-    return { marks: JSON.parse(decodeBase64Utf8(file.content) || "{}"), sha: file.sha };
+    return { state: JSON.parse(decodeBase64Utf8(file.content) || "{}"), sha: file.sha };
   }
 
-  #writeRemote(marks, sha) {
+  #writeRemote(state, sha) {
     const url = this.#contentsUrl();
     url.search = "";
     const body = {
-      message: "Markierungen aktualisiert",
-      content: encodeBase64Utf8(JSON.stringify(marks, null, 1)),
+      message: "Markierungen und Filter aktualisiert",
+      content: encodeBase64Utf8(JSON.stringify(state, null, 1)),
       branch: this.config.branch,
       sha,
     };

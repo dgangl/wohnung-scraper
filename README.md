@@ -6,7 +6,7 @@ Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land au
 - **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.
 - **Ehrliche Daten:** `~` vor der Miete heißt, dass die Heizkosten geschätzt sind (1,10 €/m²). `?` heißt, dass das Inserat dazu nichts sagt.
 - **App:** am Desktop Liste und Karte nebeneinander, am Handy „Durchgehen“ zum Swipen (rechts = merken, links = kein Interesse, hoch = später), dazu Liste, Karte und Merkliste. Neue Funde sind mit „Neu“ markiert.
-- **Sync:** Favoriten, „Später“ und „Kein Interesse“ werden über eine Datei im Repo (`state/marks.json`) zwischen iPhone und Desktop abgeglichen.
+- **Sync:** Favoriten, „Später“, „Kein Interesse“, „Alle gesehen“ und die Filter werden über eine Datei im Repo (`state/sync.json`) zwischen allen Geräten abgeglichen; die jeweils neuere Änderung gewinnt.
 
 ## Einrichten (einmalig, ca. 10 Minuten)
 
@@ -20,7 +20,7 @@ Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land au
    gh repo create wohnung-scraper --public --source . --push
    ```
 
-   GitHub Pages ist im Gratis-Konto nur für öffentliche Repos verfügbar. Öffentlich sind dann die (ohnehin öffentlichen) Inserate, die Büro-Adresse in `scraper/config.py` und deine Markierungen in `state/marks.json`. Mit GitHub Pro geht auch `--private`.
+   GitHub Pages ist im Gratis-Konto nur für öffentliche Repos verfügbar. Öffentlich sind dann die (ohnehin öffentlichen) Inserate, die Büro-Adresse in `scraper/config.py` und deine Markierungen in `state/sync.json`. Mit GitHub Pro geht auch `--private`.
 
 2. **GitHub Pages einschalten:** Repo → Settings → Pages → Source „Deploy from a branch“, Branch `main`, Ordner `/docs`. Die App ist dann unter `https://<dein-name>.github.io/wohnung-scraper/` erreichbar.
 

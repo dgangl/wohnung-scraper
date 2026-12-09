@@ -37,11 +37,11 @@ export class FilterPanel {
       <button type="button" data-collection="${collection}" aria-pressed="${filters.collection === collection}">
         ${label}<span class="count">${counts[collection]}</span>
       </button>`)}`);
-    if (!this.formElement.childElementCount) this.#renderForm(filters);
+    if (!this.formElement.childElementCount) this.renderForm(filters);
     this.#renderSummary(filters);
   }
 
-  #renderForm(filters) {
+  renderForm(filters) {
     render(this.formElement, html`
       <label class="range">
         <span>Warmmiete bis <output name="maxRentOut">${format.euro(filters.maxRent)}</output></span>
@@ -95,7 +95,7 @@ export class FilterPanel {
   #handleReset(event) {
     if (!event.target.closest("[data-reset]")) return;
     const filters = { ...DEFAULT_FILTERS, collection: this.filters.collection };
-    this.#renderForm(filters);
+    this.renderForm(filters);
     this.onChange(filters);
   }
 }
