@@ -30,6 +30,7 @@ export class SyncDialog {
     this.statusLabel = statusLabel;
     this.statusDot = statusDot;
     this.errorElement = errorElement;
+    this.isConnecting = false;
     openButton.addEventListener("click", () => this.open());
     this.form.addEventListener("submit", (event) => this.#connect(event));
     dialog.querySelector("#sync-cancel").addEventListener("click", () => dialog.close());
@@ -56,26 +57,51 @@ export class SyncDialog {
 
   async #connect(event) {
     event.preventDefault();
+    if (this.isConnecting) return;
     const fields = this.form.elements;
     const enteredToken = fields.token.value.trim();
-    const problem = enteredToken ? tokenProblem(enteredToken) : "";
+    const token = enteredToken || this.sync.config?.token || "";
+    const problem = this.#formProblem(fields, enteredToken, token);
     if (problem) {
-      this.errorElement.textContent = problem;
+      this.#showError(problem);
       return;
     }
-    this.sync.configure({
-      owner: fields.owner.value,
-      repo: fields.repo.value,
-      branch: fields.branch.value,
-      token: fields.token.value || this.sync.config?.token || "",
-    });
-    await this.sync.pull();
-    if (this.sync.status === SYNC_STATUS.ERROR) {
-      this.errorElement.textContent = `${this.sync.lastError} Prüfe Besitzer, Repo und Token-Berechtigung.`;
-      return;
+    this.#setConnecting(true);
+    try {
+      this.sync.configure({ owner: fields.owner.value, repo: fields.repo.value, branch: fields.branch.value, token });
+      await this.sync.pull();
+      if (this.sync.status !== SYNC_STATUS.ERROR) await this.sync.push();
+      if (this.sync.status === SYNC_STATUS.ERROR) {
+        this.#showError(this.sync.lastError);
+        return;
+      }
+      this.dialog.close();
+    } catch (error) {
+      this.#showError(`Verbinden fehlgeschlagen: ${error.message}`);
+    } finally {
+      this.#setConnecting(false);
     }
-    await this.sync.push();
-    this.dialog.close();
+  }
+
+  #formProblem(fields, enteredToken, token) {
+    if (!fields.owner.value.trim() || !fields.repo.value.trim()) {
+      this.dialog.querySelector("#sync-repository").open = true;
+      return "Bitte Besitzer und Repo angeben.";
+    }
+    if (!token) return "Bitte den Token einfügen.";
+    return enteredToken ? tokenProblem(enteredToken) : "";
+  }
+
+  #showError(message) {
+    this.errorElement.textContent = message;
+    this.errorElement.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+
+  #setConnecting(isConnecting) {
+    this.isConnecting = isConnecting;
+    const submit = this.dialog.querySelector("#sync-submit");
+    submit.disabled = isConnecting;
+    submit.textContent = isConnecting ? "Verbinde …" : "Verbinden";
   }
 
   async #showVersion() {

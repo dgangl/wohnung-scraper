@@ -66,7 +66,7 @@
   </nav>
 
   <dialog class="sync-dialog" id="sync-dialog" aria-labelledby="sync-title">
-    <form method="dialog" id="sync-form">
+    <form method="dialog" id="sync-form" novalidate>
       <h2 id="sync-title">Favoriten synchronisieren</h2>
       <p>Damit iPhone und Desktop denselben Stand haben (Markierungen, „gesehen“ und Filter), speichert die App ihn in deinem GitHub-Repo unter <code>state/sync.json</code>. Pro Gerät einmal einrichten.</p>
       <ol class="sync-steps">
@@ -88,7 +88,7 @@
         <button type="button" class="button button-quiet" id="sync-disconnect">Trennen</button>
         <span class="spacer"></span>
         <button type="button" class="button button-quiet" value="cancel" id="sync-cancel">Abbrechen</button>
-        <button type="submit" class="button button-primary" value="save">Verbinden</button>
+        <button type="submit" class="button button-primary" value="save" id="sync-submit">Verbinden</button>
       </div>
     </form>
   </dialog>
