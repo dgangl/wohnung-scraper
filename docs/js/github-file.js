@@ -1,5 +1,6 @@
 const GITHUB_API = "https://api.github.com";
 const MAX_WRITE_ATTEMPTS = 3;
+const HTTP_FORBIDDEN = 403;
 const HTTP_NOT_FOUND = 404;
 const HTTP_CONFLICT = 409;
 const HTTP_UNPROCESSABLE = 422;
@@ -40,6 +41,9 @@ export class GitHubFile {
       const response = await this.#write(next, sha, message);
       if (response.ok) return next;
       const isConflict = response.status === HTTP_CONFLICT || response.status === HTTP_UNPROCESSABLE;
+      if (response.status === HTTP_FORBIDDEN) {
+        throw new Error("Der Token darf nicht schreiben. Er braucht für dieses Repo die Berechtigung „Contents: Read and write“.");
+      }
       if (!isConflict || attempt === MAX_WRITE_ATTEMPTS) {
         throw new Error(`Speichern auf GitHub fehlgeschlagen (HTTP ${response.status}).`);
       }
