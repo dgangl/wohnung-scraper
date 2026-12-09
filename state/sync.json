@@ -482,13 +482,10 @@
     "unknown"
    ],
    "requiredFeatures": [],
-   "districts": [
-    "Wels",
-    "Wels-Land"
-   ],
+   "districts": [],
    "places": [],
    "sort": "newest"
   },
-  "at": "2026-12-09T13:46:41.449Z"
+  "at": "2026-12-09T13:50:18.761Z"
  }
 }
