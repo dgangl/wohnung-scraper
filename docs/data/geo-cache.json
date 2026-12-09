@@ -1,8 +1,26 @@
 {
+"geo:Aichkirchen, 4671": {
+"lat": 48.1096439,
+"lon": 13.7921628
+},
+"geo:Bad Wimsbach-Neydharting, 4654": {
+"lat": 48.0633093,
+"lon": 13.901416
+},
 "geo:Bahnhofstraße 10, 4650 Lambach": {
 "lat": 48.0905335,
 "lon": 13.8816489
 },
+"geo:Buchkirchen, 4611": {
+"lat": 48.2193357,
+"lon": 14.0345461
+},
+"geo:Dr.-Karl-Renner-Straße 11/24+25, 4651 Stadl-Paura, 4651 Stadl-Paura": {},
+"geo:Edt bei Lambach, 4650": {
+"lat": 48.096852,
+"lon": 13.8951529
+},
+"geo:Florianigasse 5/1, 4616 Weißkirchen, 4616 Weißkirchen": {},
 "geo:Grieskirchnerstraße 31, 4600 Wels": {
 "lat": 48.1709337,
 "lon": 14.0237196
@@ -11,6 +29,12 @@
 "lat": 48.1753484,
 "lon": 14.024913
 },
+"geo:Innbachtalstr.43/8, 4632 Pichl bei Wels, 4632 Pichl": {},
+"geo:Krenglbach, 4631": {
+"lat": 48.2052471,
+"lon": 13.9556822
+},
+"geo:Krenglbacherstr.25/12, 4631 Krenglbach, 4631 Krenglbach": {},
 "geo:Kreuzweg, 4600 Wels, 4600 Wels": {
 "lat": 48.1525001,
 "lon": 14.0026696
@@ -23,9 +47,29 @@
 "lat": 48.0910316,
 "lon": 13.8955369
 },
+"geo:Pichl bei Wels, 4632": {
+"lat": 48.1851073,
+"lon": 13.9007289
+},
+"geo:Sattledt, 4642": {
+"lat": 48.0702992,
+"lon": 14.0581292
+},
+"geo:Schilcherberg 15/12, 4651 Stadl-Paura, 4651 Stadl-Paura": {},
+"geo:Siebenbürgerstr.13/8, 4600 Wels, 4600 Wels": {},
+"geo:Stadl-Paura, 4651": {
+"lat": 48.0838623,
+"lon": 13.8694007
+},
+"geo:Voglhub Nr.2/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
+"geo:Voglhub Nr.4/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
 "geo:Weißkirchen an der Traun, 4616": {
 "lat": 48.1642098,
 "lon": 14.1271488
+},
+"geo:Weißkirchen, 4616": {
+"lat": 48.1577308,
+"lon": 14.1247612
 },
 "geo:Wels Bernardin, 4600": {
 "lat": 48.1584603,
@@ -39,6 +83,14 @@
 "lat": 48.1673099,
 "lon": 14.0409688
 },
+"geo:Wels, 4600": {
+"lat": 48.1565472,
+"lon": 14.0243752
+},
+"geo:Wimsbach, 4654": {
+"lat": 48.0633093,
+"lon": 13.901416
+},
 "route:bike:48.0278,14.0141": {
 "min": 62
 },
@@ -48,11 +100,20 @@
 "route:bike:48.0620,13.9010": {
 "min": 55
 },
+"route:bike:48.0633,13.9014": {
+"min": 57
+},
+"route:bike:48.0703,14.0581": {
+"min": 46
+},
 "route:bike:48.0728,14.0601": {
 "min": 45
 },
 "route:bike:48.0729,14.0598": {
 "min": 45
+},
+"route:bike:48.0839,13.8694": {
+"min": 51
 },
 "route:bike:48.0898,13.8784": {
 "min": 46
@@ -90,11 +151,17 @@
 "route:bike:48.0952,13.8963": {
 "min": 40
 },
+"route:bike:48.0969,13.8952": {
+"min": 38
+},
 "route:bike:48.1086,13.7925": {
 "min": 69
 },
 "route:bike:48.1088,13.7928": {
 "min": 69
+},
+"route:bike:48.1096,13.7922": {
+"min": 68
 },
 "route:bike:48.1329,13.9399": {
 "min": 15
@@ -144,6 +211,9 @@
 "route:bike:48.1564,14.0289": {
 "min": 2
 },
+"route:bike:48.1565,14.0244": {
+"min": 3
+},
 "route:bike:48.1568,14.0262": {
 "min": 3
 },
@@ -161,6 +231,9 @@
 },
 "route:bike:48.1577,14.0247": {
 "min": 2
+},
+"route:bike:48.1577,14.1248": {
+"min": 33
 },
 "route:bike:48.1578,14.0290": {
 "min": 1
@@ -252,6 +325,9 @@
 "route:bike:48.1711,14.0200": {
 "min": 5
 },
+"route:bike:48.1727,14.0304": {
+"min": 5
+},
 "route:bike:48.1753,14.0249": {
 "min": 6
 },
@@ -276,6 +352,9 @@
 "route:bike:48.1839,13.9024": {
 "min": 33
 },
+"route:bike:48.1851,13.9007": {
+"min": 33
+},
 "route:bike:48.1911,14.1071": {
 "min": 19
 },
@@ -284,6 +363,12 @@
 },
 "route:bike:48.2051,14.0575": {
 "min": 19
+},
+"route:bike:48.2052,13.9557": {
+"min": 23
+},
+"route:bike:48.2193,14.0345": {
+"min": 24
 },
 "route:bike:48.2233,14.0205": {
 "min": 29
@@ -300,11 +385,20 @@
 "route:car:48.0620,13.9010": {
 "min": 20
 },
+"route:car:48.0633,13.9014": {
+"min": 19
+},
+"route:car:48.0703,14.0581": {
+"min": 15
+},
 "route:car:48.0728,14.0601": {
 "min": 14
 },
 "route:car:48.0729,14.0598": {
 "min": 14
+},
+"route:car:48.0839,13.8694": {
+"min": 21
 },
 "route:car:48.0898,13.8784": {
 "min": 20
@@ -342,10 +436,16 @@
 "route:car:48.0952,13.8963": {
 "min": 17
 },
+"route:car:48.0969,13.8952": {
+"min": 16
+},
 "route:car:48.1086,13.7925": {
 "min": 27
 },
 "route:car:48.1088,13.7928": {
+"min": 27
+},
+"route:car:48.1096,13.7922": {
 "min": 27
 },
 "route:car:48.1329,13.9399": {
@@ -396,6 +496,9 @@
 "route:car:48.1564,14.0289": {
 "min": 1
 },
+"route:car:48.1565,14.0244": {
+"min": 2
+},
 "route:car:48.1568,14.0262": {
 "min": 2
 },
@@ -413,6 +516,9 @@
 },
 "route:car:48.1577,14.0247": {
 "min": 1
+},
+"route:car:48.1577,14.1248": {
+"min": 14
 },
 "route:car:48.1578,14.0290": {
 "min": 1
@@ -504,6 +610,9 @@
 "route:car:48.1711,14.0200": {
 "min": 4
 },
+"route:car:48.1727,14.0304": {
+"min": 4
+},
 "route:car:48.1753,14.0249": {
 "min": 5
 },
@@ -528,6 +637,9 @@
 "route:car:48.1839,13.9024": {
 "min": 14
 },
+"route:car:48.1851,13.9007": {
+"min": 15
+},
 "route:car:48.1911,14.1071": {
 "min": 10
 },
@@ -535,6 +647,12 @@
 "min": 13
 },
 "route:car:48.2051,14.0575": {
+"min": 11
+},
+"route:car:48.2052,13.9557": {
+"min": 13
+},
+"route:car:48.2193,14.0345": {
 "min": 11
 },
 "route:car:48.2233,14.0205": {
