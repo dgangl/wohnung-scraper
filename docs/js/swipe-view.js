@@ -162,7 +162,6 @@ export class SwipeView {
         </span>
       </div>
       <div class="swipe-sheet">
-        <button type="button" class="sheet-grabber" data-expand aria-expanded="false" aria-label="Details ein- und ausklappen"></button>
         <div class="swipe-sheet-head">
           ${parts.rentBlock(listing, this.filters.maxRent)}
           <a href="${safeUrl(listing.url)}" target="_blank" rel="noopener noreferrer" class="swipe-open" aria-label="Inserat öffnen">${parts.ICON.external}</a>
