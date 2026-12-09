@@ -471,9 +471,11 @@
    ],
    "requiredFeatures": [],
    "districts": [],
-   "places": [],
+   "places": [
+    "Bad Schallerbach"
+   ],
    "sort": "newest"
   },
-  "at": "2026-12-09T13:45:40.821Z"
+  "at": "2026-12-09T13:45:47.168Z"
  }
 }
