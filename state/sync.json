@@ -470,14 +470,10 @@
     "unknown"
    ],
    "requiredFeatures": [],
-   "districts": [
-    "Wels",
-    "Wels-Land",
-    "Grieskirchen"
-   ],
+   "districts": [],
    "places": [],
    "sort": "newest"
   },
-  "at": "2026-12-09T13:45:38.320Z"
+  "at": "2026-12-09T13:45:40.821Z"
  }
 }
