@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:30:17+00:00",
+ "updated_at": "2026-12-09T15:45:26+00:00",
  "office": {
   "name": "Büro Adlerstraße 2, 4600 Wels",
   "lat": 48.1590693,
@@ -24,7 +24,7 @@
   },
   "immowelt": {
    "ok": true,
-   "count": 9
+   "count": 14
   },
   "weekend": {
    "ok": true,
@@ -100,7 +100,7 @@
    "upfront_cost": 1650.0,
    "dedup_key": "4600|40|thalheim bei wels",
    "first_seen": "2026-12-09T14:29:34+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -179,7 +179,7 @@
    "upfront_cost": 1937.43,
    "dedup_key": "4720|42|gemütliche wohnung inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -266,7 +266,7 @@
    "upfront_cost": 2300.0,
    "dedup_key": "4730|55|nachmieter gesucht",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -385,7 +385,7 @@
    "upfront_cost": 2578.5,
    "dedup_key": "4701|55|wunderschönes wohnen der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -476,7 +476,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4730|34|attraktive kleinwohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -599,7 +599,7 @@
    "upfront_cost": 2237.1,
    "dedup_key": "4701|42|wunderschönes wohnen der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -694,7 +694,7 @@
    "upfront_cost": null,
    "dedup_key": "4633|52|keller wohnung zum",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -793,7 +793,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4730|52|helle modernisierte zimmer",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -924,7 +924,7 @@
    "upfront_cost": 1800.0,
    "dedup_key": "4633|49|ideale starter wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1035,7 +1035,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4710|60|zimmerwohnung pollham inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1142,7 +1142,7 @@
    "upfront_cost": 1770.0,
    "dedup_key": "4712|56|tolle zimmer wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1241,7 +1241,7 @@
    "upfront_cost": 2313.0,
    "dedup_key": "4701|45|moderne zimmer wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1360,7 +1360,7 @@
    "upfront_cost": 1600.0,
    "dedup_key": "4084|52|modern möblierte wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1435,7 +1435,7 @@
    "upfront_cost": 2100.0,
    "dedup_key": "4084|64|panoramawohnung zentrum agatha",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1502,7 +1502,7 @@
    "upfront_cost": 1950.0,
    "dedup_key": "4724|65|mietwohnung marktplatz",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1573,7 +1573,7 @@
    "upfront_cost": null,
    "dedup_key": "4730|43|mietwohnung waizenkirchen",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1644,7 +1644,7 @@
    "upfront_cost": null,
    "dedup_key": "4680|55|wohnung vermieten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1723,7 +1723,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4676|45|historischer charme trifft",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1792,7 +1792,7 @@
    "upfront_cost": null,
    "dedup_key": "4701|64|günstige zimmerwohnung bad",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1859,7 +1859,7 @@
    "upfront_cost": 3391.64,
    "dedup_key": "4713|64|geförderte raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -1966,7 +1966,7 @@
    "upfront_cost": 1100.0,
    "dedup_key": "4713|40|zimmer wohnung betriebskosten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2061,7 +2061,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2142,7 +2142,7 @@
    "upfront_cost": 3044.11,
    "dedup_key": "4713|56|neuwertige raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2229,7 +2229,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4710|57|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2296,7 +2296,7 @@
    "upfront_cost": null,
    "dedup_key": "4716|64|hofkirchen trattnach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2371,7 +2371,7 @@
    "upfront_cost": 2624.05,
    "dedup_key": "4707|56|zimmer erdgeschoss wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2448,7 +2448,7 @@
    "upfront_cost": 3384.11,
    "dedup_key": "4713|64|neuwertige raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2523,7 +2523,7 @@
    "upfront_cost": null,
    "dedup_key": "4675|64|weibern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2598,7 +2598,7 @@
    "upfront_cost": null,
    "dedup_key": "4675|64|weibern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2663,7 +2663,7 @@
    "upfront_cost": null,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2746,7 +2746,7 @@
    "upfront_cost": 1651.5,
    "dedup_key": "4713|55|erdgeschoss wohnung gallspach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2833,7 +2833,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4702|60|schöne wohnung wallern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2908,7 +2908,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4702|60|wohnung wallern der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -2991,7 +2991,7 @@
    "upfront_cost": null,
    "dedup_key": "4710|58|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3118,7 +3118,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4720|47|wohnung von grieskirchen",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3177,7 +3177,7 @@
    "upfront_cost": null,
    "dedup_key": "4713|50|wohnungen gallspach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3268,7 +3268,7 @@
    "upfront_cost": null,
    "dedup_key": "4713|50|wohnung zum vermieten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3347,7 +3347,7 @@
    "upfront_cost": 1650.0,
    "dedup_key": "4713|40|aktuell gepfegte kleine",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3428,7 +3428,7 @@
    "upfront_cost": 1937.43,
    "dedup_key": "4720|42|gemütliche wohnung inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3493,7 +3493,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3582,7 +3582,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4710|57|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3679,7 +3679,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -3756,849 +3756,8 @@
    "upfront_cost": null,
    "dedup_key": "4675|64|weibern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 681.48
-    }
-   ],
-   "place": "Weibern",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "weekend",
-   "source_id": "OBGC2024100816232771968d5487e62",
-   "url": "https://www.weekend.at/de/immobilie/gemuetliche-wohnung-inkl-kueche-im-herzen-von-neumarkt/OBGC2024100816232771968d5487e62",
-   "title": "gemütliche Wohnung inkl. Küche im Herzen von Neumarkt",
-   "rooms": 2.0,
-   "area_m2": 41.88,
-   "rent_without_heating": 645.81,
-   "heating_cost": 21.05,
-   "warm_rent": 666.86,
-   "warm_rent_estimated": false,
-   "deposit": 1937.43,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": "Gas, Zentralheizung",
-   "hwb": 38.8,
-   "hwb_class": "B",
-   "fgee": 0.86,
-   "has_kitchen": true,
-   "has_storage": true,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4720",
-   "city": "Neumarkt im Hausruckkreis",
-   "lat": 48.2737131,
-   "lon": 13.7268069,
-   "coords_exact": false,
-   "image": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1MzQyMWIzN2Y1MDE4YjAxNmMwZjk3NDg2MGEwM2EzL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzM2MmRBUkJFSlhZbmNrM2RjVzhhbXcuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a24bce7708eafd224cc3fa346dddf5ee",
-   "images": [
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1MzQyMWIzN2Y1MDE4YjAxNmMwZjk3NDg2MGEwM2EzL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzM2MmRBUkJFSlhZbmNrM2RjVzhhbXcuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a24bce7708eafd224cc3fa346dddf5ee",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzhiZjk5NGI4MzNkOWQzM2M5YTJjZWRkYjQ5OWIyYTQ1L0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzY4NmRGR1hJSEhCTGM5Z1BRNGpJeEYuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e6b5680dbf273d2d55c915d3c5bc74a7",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2QyNDljYTU2N2E0NjU5NjdiOGYwNjY2MTM3NDM3MDU1L0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzV3bDJxd1FJQnRmY3JvSlBYeXoyQWguanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=88fe05d9f3148a0839b179ac1f00f92e",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzU3ZDg3N2Y3MDk0MmRjZDc0MmIzNmE4ZGIyM2E3M2RlL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzRpYVg0WG05OEdlSDRieGppclhGN0QuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=45e74cc15ad2486bb8affe9895487fd7",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NkNzUyYzMwMDkzOTViODQ5YTdlNmVjN2UyZmNiNzgyL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwL1FZaHUxOXhqdWF3SUx6V2p2ZWtlMi5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=af8726a0b71eb6590adf0b243369b1bd",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzc0OGMwYTY5MzRlNDM2M2FmNzVmYmM4YTNjNTQ2ZmZjL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzVQOFFTa3JGRU9FNHlYOHhIWXliWmQuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a503cdab313b38e9861cb2b8a7d3478e",
-     "plan": true
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese charmante sanierte Wohnung befindet sich in der Wurmsiedlung in Neumarkt und bietet auf einer Wohnfläche von 41,8 Quadratmetern alles, was das Herz begehrt. Die Wohnung wurde im Jahr 2017 umfassend saniert, was sich in der Qualität und dem Zustand der Immobilie widerspiegelt. Sie verfügt über eine Küche, Badezimmer und WC. Die Wohnung überzeugt durch zahlreiche Renovierungen, die sie modern und gemütlich machen. Diese gut gepflegte Wohnung eignet sich ideal für Singles oder Paare, die ein behagliches Zuhause in einer ruhigen und gut angebundenen Wohngegend suchen. In der Wurmsiedlung profitieren die Bewohner von einer angenehmen Nachbarschaft und einer guten Infrastruktur, die den Alltag erleichtert. Der Bahnhof ist in wenigen Minuten fußläufig erreichbar. Die Wohnung ist somit ein wunderbarer Rückzugsort , der viel Komfort auf kompakter Fläche bietet. Parkmöglichkeiten befinden sich direkt vor dem Haus zur freien Verfügung. Highlights Zentrale Lage Sehr gute Raumaufteilung 2-Zimmer Wohnung Inklusive Kellerabteil Parkfläche vor dem Haus Küche möbliert Miete Miete Wohnung inkl. Ust. EUR 484,00 Betriebskosten inkl. Ust. EUR 136,55 Heizkosten inkl. Ust EUR 25,26 Gesamtmiete EUR 645,81 (inkl. gesetzl. Ust) Kaution EUR 1.937,43 Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
-   "tags": [],
-   "distance_km": 25.7,
-   "bike_min": 89,
-   "car_min": 32,
-   "key": "weekend:OBGC2024100816232771968d5487e62",
-   "price_per_m2": 15.92,
-   "upfront_cost": 1937.43,
-   "dedup_key": "4720|42|gemütliche wohnung inkl",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 666.86
-    }
-   ],
-   "place": "Neumarkt im Hausruckkreis",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "weekend",
-   "source_id": "OBGC20261111132356225a986560d3f",
-   "url": "https://www.weekend.at/de/immobilie/attraktive-kleinwohnung-mit-balkon-top-22-dg/OBGC20261111132356225a986560d3f",
-   "title": "Attraktive Kleinwohnung mit Balkon (Top 22, DG)",
-   "rooms": 2.0,
-   "area_m2": 34.22,
-   "rent_without_heating": 498.0,
-   "heating_cost": 20.12,
-   "warm_rent": 518.12,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": null,
-   "hwb": 32.2,
-   "hwb_class": "B",
-   "fgee": 0.76,
-   "has_kitchen": true,
-   "has_storage": true,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4730",
-   "city": "Waizenkirchen",
-   "lat": 48.329977,
-   "lon": 13.8570723,
-   "coords_exact": false,
-   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzVhYjVkYmEwZWEyZmQ5YTcwN2NiNjViMGRjMjQ2Y2RlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC85NGhWcUZUd3JLMWZzdzk3Wng5VlVHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=55add9f969e8ed0b9006dd0403feef6b",
-   "images": [
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzVhYjVkYmEwZWEyZmQ5YTcwN2NiNjViMGRjMjQ2Y2RlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC85NGhWcUZUd3JLMWZzdzk3Wng5VlVHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=55add9f969e8ed0b9006dd0403feef6b",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2I3MDc5MTE5YjYwNTAxODFlMjIwYjkyZjkxMjIzYzhiL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9ZVUwzZjE1TTRWakVXdkJwYXFOOGozLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=15c6d5d5c0ea07056051059d5d980dbf",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzQyMTk2YmExYmUxNzg0MzU0NzVjNWQ0ZDk1MWZhZDI3L0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9vZ3c2c2dWeHJXdFp4Tllnem83TWNILmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=04554b000937400f70438f9bc75ff9f5",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NlMGFjNWI5ZmI3YzA1YTM4NWM5ZGE1N2RiOTE3NjgxL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9uMXZqS3F5Yno3ZGVvRVBoNExEQmNRLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e05a70c807c0b584f92d6720cecab30b",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzFmOTY1MDc3ZmZhOTFjYThlYTZkMWY1NTllMDc4ZGViL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9TUDhSMUMyd3NhdmJMODY4dzd4eWdFLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=4bc4b234540a897522d5d315fd328d17",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1OTlhMGQzZGJlYmNkN2YwNzRhODk1MTIxOGM1MjBlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC92ZjREcU13ckpNcHh4YWdmWGZZcWhXLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=3898c435c04ceecd54661cb0ec232ae4",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzZmNDY5NzU2N2I3M2NlNDY2NDgxYTQ3Njc0NmQ0MTNiL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9lempuTFNOR0FRRzRNbzNlYm9heFFHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=f438d3f29ffac4ead04cbe5fd4f6a813",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2RmOGY5YzNjZWZkNDBkOGJlZDNmNjEyMjBlYzZlYzE1L0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9KSmg3MkcyVW1ydnZ1TUNidHN4WXlLLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=627687d6d900b0b14e69b375d1a97ea4",
-     "plan": true
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2YxNjAxZjYzZGM4MWIyOGZkODEzNWUyOTk0NzViYWMzL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9uTGRKZGlaUXBDckdqc0NEWTZ1dHcyLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=ee8d8b47ec7ca199a6d50205b660b649",
-     "plan": true
-    }
-   ],
-   "published": null,
-   "available": "01.01.2027",
-   "description": "( HINWEIS: Entfernungsangaben der Immobilien - Plattformen können massiv abweichen! Diese Daten stammen NICHT von Remax!) Attraktive Kleinwohnung mit Balkon ( Top 16, 35 m², 2.DG ) Diese Top ausgestattete Mietwohnung befindet sich in einer 2019 neu errichteten Wohnanlage im Dachgeschoss - unweit der LILO-Haltestelle Hochscharten in der attraktiven 4000 Einwohner-Gemeinde Waizenkirchen. Diese Wohnung ist auf Grund der Größe, der günstigen Miete und der Barrierefreiheit (Lift) ideal für >> berufstätige Singles >> alleinstehende Senioren >> Studenten und Lehrlinge mit Freiheitsdrang >> und selbstverständlich auch Pärchen, die fürs Wohnen nicht soviel ausgeben möchten Die Wohnung besteht aus aus einem Wohn/Essbereich mit neuer Einbauküche samt Elektrogeräte, einem Bad mit Dusche und WC, einem seperatem Schlafzimmer und einer Terrasse. Zusätzlich verfügt jede Wohneinheit über wertige Parkett- und Fliesenböden, Lampen in allen Räumen, einen Spiegel im Bad/ WC, elektrischen Sonnenschutz, 1 Kellerabteil, 1 fixen Parkplatz und WLAN. Gerne können Sie unverbindlich einen Besichtigungstermin vereinbaren. Nur auf www.remax.at finden Sie neue RE/MAX Immobilien früher und vollständig. BITTE BEACHTEN SIE, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständiger Angabe des Namens, der Wohnadresse sowie der Telefonnummer bearbeiten können. Gerne senden wir Ihnen ein kostenloses Detailangebot mit weiteren Informationen zu. Bitte beachten Sie, dass es sich bei diesem Angebot (Objekt und Kaufpreis) um kein verbindliches Angebot handelt. Eine Einigung über das Objekt und den Kaufpreis kann ausschließlich in schriftlicher Form zwischen dem Auftraggeber und dem Interessenten erzielt werden. Explizit weisen wir darauf hin, dass alle Angaben nach bestem Wissen erstellt wurden. Irrtümer, Druckfehler, Zwischenverkauf und Änderungen vorbehalten. Für Auskünfte u. Angaben, die uns von Seiten der Eigentümer und Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Wir möchten an dieser Stelle auf unsere Doppelmaklertätigkeit Gem. § 5, Abs. 3 Maklergesetz hinweisen. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
-   "tags": [],
-   "distance_km": 22.8,
-   "bike_min": 92,
-   "car_min": 31,
-   "key": "weekend:OBGC20261111132356225a986560d3f",
-   "price_per_m2": 15.14,
-   "upfront_cost": 0.0,
-   "dedup_key": "4730|34|attraktive kleinwohnung mit",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 518.12
-    }
-   ],
-   "place": "Waizenkirchen",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "weekend",
-   "source_id": "OBGC20261020163456517e5b607f96c",
-   "url": "https://www.weekend.at/de/immobilie/2-zimmer-wohnung-mit-perfektem-schnitt-direkt-im-stadtzentrum-von-grieskirchen/OBGC20261020163456517e5b607f96c",
-   "title": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
-   "rooms": 2.0,
-   "area_m2": 58.86,
-   "rent_without_heating": 690.19,
-   "heating_cost": 58.67,
-   "warm_rent": 748.86,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": null,
-   "address": null,
-   "zip_code": "4710",
-   "city": "Grieskirchen",
-   "lat": 48.235011,
-   "lon": 13.826192,
-   "coords_exact": false,
-   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2MxZjc0MTU5NTY3OGJiN2UyOTc0YTVjY2FkN2EwNTRjL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1B1aUc5M3RkRGhnMW5EeGpzZk1tVlEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=744a643e664348d6fdce6de67b448f9f",
-   "images": [
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2MxZjc0MTU5NTY3OGJiN2UyOTc0YTVjY2FkN2EwNTRjL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1B1aUc5M3RkRGhnMW5EeGpzZk1tVlEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=744a643e664348d6fdce6de67b448f9f",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzRlZTNhODk0NWQxZmQ4ZjMyY2RiZGFlZmQyOWRiM2M2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzMzb245bmZBNjRuOFVXWXNGQ2FMTVkuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=2b9e4ccaeeeb29317295249104882aec",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzM5N2ZlN2Q3ZjI0OTdkYzU0NzJkM2VkMmRiZDI1NDE1L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1NuaGtQOHlWRHMzekNjR25iZXRMVDEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a5b93f76d2ca5a6a13824f90eb3568d2",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzUwMDI2NmQ2NGU4NzFkOTMyODBjOWY1YjE3ZWZjMzY1L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzVhMUxGM0xyN3dmOXd3SkJqRzdRVEUuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=fdeebe29f8150edccafb43302b96050d",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NkMGQyODUxNzc1NTI0NDY4ZmI5NTFmYWE2OThiNzI4L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzdmY0dqR2NxMkFtZVNFRUc4bTJpMVAuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=4dae0e0774d385bfffb6e92c185dca62",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzkzNTZiNWJiOTMwOGI2MGY2MzNkNjk5ZDdhNGZmZWM4L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzdYQ0YyVXhDWERYQm1BbVFzcHE3NEcuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=97ace900cc07d72346c1c78f32db6319",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzhjYjUyMTM0NjNiYTg2ZWZkZDRiZGJiOWM5ZDRhOGQ3L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1ZBTEVMcFpXMXhhM0VWNWVtNm5SUlkuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e5c83078a596a6e724a0fb5d218baad4",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2RkODcxOTVlMDBiMmZmM2Y2YzE1MTk5YmQyZTNjMWU2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1hRY3F0Y3pBWEVLdXJWYkxOSkFnM00uanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=7f315ab045487d6d277996e84ace5bd2",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzcxNzA4NzBlNjZiODQxZTQ5NDcxZTA2MDQwNjIxYzlhL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL3o5THhXNjlheEtlemU2SmplMmRmVDcuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=d182017a8e9dd108768b015ad5a62e99",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzJjMzA2MzA4ZWQwY2I1Y2QyZDU1M2Y2N2Q3ZGE5ZmE2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL0wxS0VhamRURzVCVE54SHhWcVVGMU4uanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9163d52d2a98abc7d2cf11542bbb65f9",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": "sofort",
-   "description": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer-Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke Separates Schlafzimmer Separate Küche inklusive Einbauküche und Geräten Badezimmer  mit Badewanne und Waschmaschinenanschluss] Extra-WC für mehr Komfort Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen. Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen-Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19  inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten  Mieter Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer 0676/83 667 782.Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter. Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
-   "tags": [],
-   "distance_km": 17.2,
-   "bike_min": 55,
-   "car_min": 23,
-   "key": "weekend:OBGC20261020163456517e5b607f96c",
-   "price_per_m2": 12.72,
-   "upfront_cost": 0.0,
-   "dedup_key": "4710|59|zimmer wohnung mit",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 748.86
-    }
-   ],
-   "place": "Grieskirchen",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "weekend",
-   "source_id": "OBGC20260717093526120729fafaa89",
-   "url": "https://www.weekend.at/de/immobilie/objekt-656-2-zimmerwohnung-in-4084-sankt-agatha-gferedtstrasse-2-top-2/OBGC20260717093526120729fafaa89",
-   "title": "Objekt 656: 2-Zimmerwohnung in 4084 Sankt Agatha, Gferedtstraße 2, Top 2",
-   "rooms": 2.0,
-   "area_m2": null,
-   "rent_without_heating": 732.69,
-   "heating_cost": 109.96,
-   "warm_rent": 842.65,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": "Zentralheizung",
-   "hwb": 66.8,
-   "hwb_class": "C",
-   "fgee": 2.78,
-   "has_kitchen": null,
-   "has_storage": true,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4084",
-   "city": "St. Agatha",
-   "lat": 48.3845902,
-   "lon": 13.87668,
-   "coords_exact": false,
-   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2EzOTllOTNmNmM3ZGQ5YTYzMTk2MDFkNDRiNGZhMTk2L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvQzA3b0NfUXlZXy5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9dd12aac5421761c392c6c136633b592",
-   "images": [
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2EzOTllOTNmNmM3ZGQ5YTYzMTk2MDFkNDRiNGZhMTk2L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvQzA3b0NfUXlZXy5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9dd12aac5421761c392c6c136633b592",
-     "plan": false
-    },
-    {
-     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzEwNzdlOWM3ODE2ODk4ZDE3MDM1ZTc3NjMzYmFkNTU3L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvdHRrcHFScHh5blpiRzFSZVYxUWVvUS5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=459eedc45f17ac664efd105155ee9e1d",
-     "plan": true
-    }
-   ],
-   "published": null,
-   "available": "1. November 2026",
-   "description": "Einmalige Kosten: ISG Mitgliedschaft 6 Geschäftsanteile à € 36,34 = € 218,04",
-   "tags": [],
-   "distance_km": 27.5,
-   "bike_min": 119,
-   "car_min": 42,
-   "key": "weekend:OBGC20260717093526120729fafaa89",
-   "price_per_m2": null,
-   "upfront_cost": null,
-   "dedup_key": "4084|?|objekt 656 zimmerwohnung",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 842.65
-    }
-   ],
-   "place": "St. Agatha",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "dibeo",
-   "source_id": "2309621",
-   "url": "https://www.dibeo.at/expose/2309621",
-   "title": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
-   "rooms": 2.0,
-   "area_m2": 58.86,
-   "rent_without_heating": 619.79,
-   "heating_cost": 70.4,
-   "warm_rent": 690.19,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4710",
-   "city": "Grieskirchen",
-   "lat": 48.235011,
-   "lon": 13.826192,
-   "coords_exact": false,
-   "image": "https://asset.dibeo.at/894/2daf57d2493d42889305046ce75ed80a/big-webp/2zimmerwohnung-mit.webp",
-   "images": [
-    {
-     "url": "https://asset.dibeo.at/894/2daf57d2493d42889305046ce75ed80a/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/923/41b917b7e95443eba1450a0f7aaa31b7/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/434/a6f6c3256e1f42c6808ffa0157040874/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/571/2b138a428bc44c60b7ad7ac12889eda9/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/452/9eb45bce518d4465863d32619545e8f5/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/833/abbd9322c78c45c6880fb9ffe53172de/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/211/875617d48a4345b78d4ac6c35d180adb/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/232/d599fc5ec3e14d3b834196e505fb4d34/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/419/deb90d94c9504a148e421080dab5cd00/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/967/17fb47e5baac480298bde52527964d18/big-webp/2zimmerwohnung-mit.webp",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer-Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: * Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke * Separates Schlafzimmer * Separate Küche inklusive Einbauküche und Geräten * Badezimmer  mit Badewanne und Waschmaschinenanschluss] * Extra-WC für mehr Komfort * Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen. Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen-Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19  inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten  Mieter _Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. _ [https://storage.justimmo.at/file/4FLCuZHJ7dkAfz0B9OY8PY.docx] Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer 0676/83 667 782.Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter. Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Krankenhaus <1.000m Kinder & Schulen Schule <500m Kindergarten <500m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <500m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Bahnhof <1.000m Autobahnanschluss <6.500m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
-   "tags": [],
-   "distance_km": 17.2,
-   "bike_min": 55,
-   "car_min": 23,
-   "key": "dibeo:2309621",
-   "price_per_m2": 11.73,
-   "upfront_cost": 0.0,
-   "dedup_key": "4710|59|zimmer wohnung mit",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 690.19
-    }
-   ],
-   "place": "Grieskirchen",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "dibeo",
-   "source_id": "2261188",
-   "url": "https://www.dibeo.at/expose/2261188",
-   "title": "Mietwohnung am Marktplatz",
-   "rooms": 2.0,
-   "area_m2": 64.76,
-   "rent_without_heating": 812.89,
-   "heating_cost": 71.24,
-   "warm_rent": 884.13,
-   "warm_rent_estimated": true,
-   "deposit": 1950.0,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": null,
-   "hwb": 86.7,
-   "hwb_class": "c",
-   "fgee": 1.52,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": null,
-   "address": null,
-   "zip_code": "4724",
-   "city": "Neukirchen am Walde",
-   "lat": 48.4049416,
-   "lon": 13.7802153,
-   "coords_exact": false,
-   "image": "https://asset.dibeo.at/849/42618b4bafa14241a2b4dc9dac4bcaa6/big-webp/terrasse.webp",
-   "images": [
-    {
-     "url": "https://asset.dibeo.at/849/42618b4bafa14241a2b4dc9dac4bcaa6/big-webp/terrasse.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/106/b8d28ea2b34e42698669991588d6f408/big-webp/wohnessraum.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/762/0c61b02ed539492e99d2b55cb3bdd43e/big-webp/kueche.webp",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei!",
-   "tags": [],
-   "distance_km": 32.9,
-   "bike_min": 136,
-   "car_min": 46,
-   "key": "dibeo:2261188",
-   "price_per_m2": 13.65,
-   "upfront_cost": 1950.0,
-   "dedup_key": "4724|65|mietwohnung marktplatz",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 884.13
-    }
-   ],
-   "place": "Neukirchen am Walde",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "dibeo",
-   "source_id": "2329793",
-   "url": "https://www.dibeo.at/expose/2329793",
-   "title": "Attraktive Kleinwohnung mit Balkon (Top 22, DG)",
-   "rooms": 2.0,
-   "area_m2": 34.22,
-   "rent_without_heating": 473.86,
-   "heating_cost": 24.14,
-   "warm_rent": 498.0,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": null,
-   "hwb": 32.2,
-   "hwb_class": "B",
-   "fgee": 0.76,
-   "has_kitchen": true,
-   "has_storage": true,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4730",
-   "city": "Waizenkirchen",
-   "lat": 48.329977,
-   "lon": 13.8570723,
-   "coords_exact": false,
-   "image": "https://asset.dibeo.at/889/e6c6b66240ff416aa80bd0b9beae655d/big-webp/attraktive-kleinwohnung.webp",
-   "images": [
-    {
-     "url": "https://asset.dibeo.at/889/e6c6b66240ff416aa80bd0b9beae655d/big-webp/attraktive-kleinwohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/208/833a04c4d437441f914f5e568ef07fbb/big-webp/wohnesskueche-blick-vom-balkon.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/436/a6a8f5bc37e84ddeb5c33c28bee74be9/big-webp/schlafzimmer.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/719/4296c42420d84507a3482cddfbad1648/big-webp/attraktive-kleinwohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/852/28918200c8df46d489c461a0b3e7ed5b/big-webp/bad.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/733/0e09ee576c514bd892f2ef0536f31dce/big-webp/attraktive-kleinwohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/795/2089b084b51e4c9a8979ce804f4bd5c1/big-webp/kellerabteile.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/877/13a9bb6bbe934db5b3541c4592df9552/big-webp/grundrissplan-wohnung.webp",
-     "plan": true
-    },
-    {
-     "url": "https://asset.dibeo.at/615/2de4b461bd09421094c94870bfe91e6e/big-webp/lageplan.webp",
-     "plan": true
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "_( HINWEIS: Entfernungsangaben der Immobilien - Plattformen können massiv abweichen! Diese Daten stammen NICHT von Remax!)_ Attraktive Kleinwohnung mit Balkon ( Top 16, 35 m², 2.DG ) Diese Top ausgestattete Mietwohnung befindet sich in einer 2019 neu errichteten Wohnanlage im Dachgeschoss - unweit der LILO-Haltestelle Hochscharten in der attraktiven 4000 Einwohner-Gemeinde Waizenkirchen. Diese Wohnung ist auf Grund der Größe, der günstigen Miete und der Barrierefreiheit (Lift) ideal für >> berufstätige Singles >> alleinstehende Senioren >> Studenten und Lehrlinge mit Freiheitsdrang >> und selbstverständlich auch Pärchen, die fürs Wohnen nicht soviel ausgeben möchten Die Wohnung besteht aus aus einem Wohn/Essbereich mit neuer Einbauküche samt Elektrogeräte, einem Bad mit Dusche und WC, einem seperatem Schlafzimmer und einer Terrasse. Zusätzlich verfügt jede Wohneinheit über wertige Parkett- und Fliesenböden, Lampen in allen Räumen, einen Spiegel im Bad/ WC, elektrischen Sonnenschutz, 1 Kellerabteil, 1 fixen Parkplatz und WLAN. Gerne können Sie unverbindlich einen Besichtigungstermin vereinbaren. Nur auf www.remax.at finden Sie neue RE/MAX Immobilien früher und vollständig. BITTE BEACHTEN SIE, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständiger Angabe des Namens, der Wohnadresse sowie der Telefonnummer bearbeiten können. Gerne senden wir Ihnen ein kostenloses Detailangebot mit weiteren Informationen zu. Bitte beachten Sie, dass es sich bei diesem Angebot (Objekt und Kaufpreis) um kein verbindliches Angebot handelt. Eine Einigung über das Objekt und den Kaufpreis kann ausschließlich in schriftlicher Form zwischen dem Auftraggeber und dem Interessenten erzielt werden. Explizit weisen wir darauf hin, dass alle Angaben nach bestem Wissen erstellt wurden. Irrtümer, Druckfehler, Zwischenverkauf und Änderungen vorbehalten. Für Auskünfte u. Angaben, die uns von Seiten der Eigentümer und Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Wir möchten an dieser Stelle auf unsere Doppelmaklertätigkeit Gem. § 5, Abs. 3 Maklergesetz hinweisen. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
-   "tags": [],
-   "distance_km": 22.8,
-   "bike_min": 92,
-   "car_min": 31,
-   "key": "dibeo:2329793",
-   "price_per_m2": 14.55,
-   "upfront_cost": 0.0,
-   "dedup_key": "4730|34|attraktive kleinwohnung mit",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 498.0
-    }
-   ],
-   "place": "Waizenkirchen",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "immmo",
-   "source_id": "1596081084",
-   "url": "https://immobilien.nachrichten.at/immobilien/2-zimmer-erdgeschoss-wohnung-inkl-loggia-und-tiefgaragen-parkplatz-H8R8KG",
-   "title": "2 - Zimmer Erdgeschoss- Wohnung inkl. Loggia und Tiefgaragen-Parkplatz",
-   "rooms": 2.0,
-   "area_m2": 56.05,
-   "rent_without_heating": 643.31,
-   "heating_cost": 61.66,
-   "warm_rent": 704.97,
-   "warm_rent_estimated": true,
-   "deposit": null,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": null,
-   "has_storage": true,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4707",
-   "city": "Schlüßlberg",
-   "lat": 48.2181486,
-   "lon": 13.8721178,
-   "coords_exact": false,
-   "image": "https://static.immmo.at/ccf/1600/1200/32ba3838ad2233202635af715ec85b38.jpeg",
-   "images": [
-    {
-     "url": "https://static.immmo.at/ccf/1600/1200/32ba3838ad2233202635af715ec85b38.jpeg",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese 2- Zimmer Erdgeschosswohnung inkl. Parkplatz und einer Loggia liegt im ruhigen Schlüßlberg ! Diese attraktive Wohnung befindet sich im Dachgeschoss des Hauses Hermann Erdpresser Siedlung 8. Zum Wohnungsangebot gehört neben einer Loggia auch ein eigener Abstellplatz für Ihr KFZ. Das Schlüsselberger Zentrum ist in wenigen Minuten erreichbar. Eingebettet zwischen Wiesen und Wälder ergibt sich eine sehr ruhige Wohnlage in einem Siedlungsgebiet. Die ca. 56,05 m² Wohnfläche ist wie folgt aufgeteilt: - Vorraum - separate Küche - Schlafzimmer - Wohnzimmer mit Loggia-Zugang - Badezimmer - WC extra - Abstellraum Ein Kellerabteil ist selbstverständlich vorhanden. Die Kosten für den Stellplatz sind bereits in der Miete inkludiert! Die Heiz- und Stromkosten sind nicht in der Gesamtbelastung enthalten und werden direkt mit dem Versorgungsunternehmen abgerechnet. Für nähere Informationen steht Ihnen Herr Tizian Röckl unter [Tel] jederzeit und unverbindlich zu Verfügung! Unverbindliches, freibleibendes Angebot. Informationen nach bestem Wissen und Gewissen vom Abgeber erhalten - für die Richtigkeit wird keine Haftung übernommen. Mündliche Nebenabreden zum angebotenen Objekt bedürfen zu Ihrer Wirksamkeit der Schriftform. Irrtümer, Druckfehler und Änderungen vorbehalten. Es besteht zwischen dem Vermittler und dem Abgeber ein wirtschaftliches Naheverhältnis. Es wurden Symbolfotos verwendet. ... [ Mehr ]",
-   "tags": [
-    "via immobilien.nachrichten.at"
-   ],
-   "distance_km": 13.3,
-   "bike_min": 48,
-   "car_min": 19,
-   "key": "immmo:1596081084",
-   "price_per_m2": 12.58,
-   "upfront_cost": null,
-   "dedup_key": "4707|56|zimmer erdgeschoss wohnung",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 704.97
-    }
-   ],
-   "place": "Schlüßlberg",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "immmo",
-   "source_id": "1592590201",
-   "url": "https://immobilien.nachrichten.at/immobilien/2-zimmer-wohnung-mit-perfektem-schnitt-direkt-im-stadtzentrum-von-grieskirchen-H72SQG",
-   "title": "2-Zimmer- Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
-   "rooms": 2.0,
-   "area_m2": 58.86,
-   "rent_without_heating": 690.19,
-   "heating_cost": null,
-   "warm_rent": 690.19,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": null,
-   "address": null,
-   "zip_code": "4710",
-   "city": "Grieskirchen",
-   "lat": 48.235011,
-   "lon": 13.826192,
-   "coords_exact": false,
-   "image": "https://static.immmo.at/ccf/1600/1200/8585ffa2cffbf0eb72486832a71c9448.jpeg",
-   "images": [
-    {
-     "url": "https://static.immmo.at/ccf/1600/1200/8585ffa2cffbf0eb72486832a71c9448.jpeg",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "2-Zimmer- Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer- Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke Separates Schlafzimmer Separate Küche inklusive Einbauküche und Geräten Badezimmer mit Badewanne und Waschmaschinenanschluss] Extra-WC für mehr Komfort Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen . Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen -Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19 inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten Mieter Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer [Tel]. Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter . Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er - entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers - einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt Angaben Entfernung Luftlinie / Quelle: Open Street Map ... [ Mehr ]",
-   "tags": [
-    "via immobilien.nachrichten.at"
-   ],
-   "distance_km": 17.2,
-   "bike_min": 55,
-   "car_min": 23,
-   "key": "immmo:1592590201",
-   "price_per_m2": 11.73,
-   "upfront_cost": null,
-   "dedup_key": "4710|59|zimmer wohnung mit",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 690.19
-    }
-   ],
-   "place": "Grieskirchen",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "immmo",
-   "source_id": "1587848164",
-   "url": "https://immobilien.nachrichten.at/immobilien/mietwohnung-am-marktplatz-H6529S",
-   "title": "Mietwohnung am Marktplatz",
-   "rooms": 2.0,
-   "area_m2": 64.76,
-   "rent_without_heating": 812.89,
-   "heating_cost": 71.24,
-   "warm_rent": 884.13,
-   "warm_rent_estimated": true,
-   "deposit": null,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": null,
-   "address": null,
-   "zip_code": "4724",
-   "city": "Neukirchen am Walde",
-   "lat": 48.4049416,
-   "lon": 13.7802153,
-   "coords_exact": false,
-   "image": "https://static.immmo.at/ccf/1600/1200/52f78a204a0706f15d2c33e6e0430f76.jpeg",
-   "images": [
-    {
-     "url": "https://static.immmo.at/ccf/1600/1200/52f78a204a0706f15d2c33e6e0430f76.jpeg",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei! Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei! ... [ Mehr ]",
-   "tags": [
-    "via immobilien.nachrichten.at"
-   ],
-   "distance_km": 32.9,
-   "bike_min": 136,
-   "car_min": 46,
-   "key": "immmo:1587848164",
-   "price_per_m2": 13.65,
-   "upfront_cost": null,
-   "dedup_key": "4724|65|mietwohnung marktplatz",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T13:13:15+00:00",
-     "warm_rent": 884.13
-    }
-   ],
-   "place": "Neukirchen am Walde",
-   "district": "Grieskirchen"
-  },
-  {
-   "source": "immoscout24",
-   "source_id": "6a68c0c58e0cc8276b3b5334",
-   "url": "https://www.immobilienscout24.at/expose/6a68c0c58e0cc8276b3b5334",
-   "title": "Weibern II/1/4",
-   "rooms": 2.0,
-   "area_m2": 63.69,
-   "rent_without_heating": 596.21,
-   "heating_cost": 85.27,
-   "warm_rent": 681.48,
-   "warm_rent_estimated": false,
-   "deposit": null,
-   "commission": null,
-   "commission_text": null,
-   "heating_type": null,
-   "hwb": null,
-   "hwb_class": null,
-   "fgee": null,
-   "has_kitchen": null,
-   "has_storage": null,
-   "has_parking": true,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": "Dirisamerstraße, 4675 Weibern",
-   "zip_code": "4675",
-   "city": "Weibern",
-   "lat": 48.1939739,
-   "lon": 13.7064604,
-   "coords_exact": true,
-   "image": "https://pictures.immobilienscout24.de/dims3/S3/quality/80/legacy_thumbnail/2046x1155.932/format/webp/https://s3-eu-west-1.amazonaws.com/prod.www.immobilienscout24.at/012.0010J00001pXo8M-1795684056-3def7e5e0ab447978c2bd7ec676edeff",
-   "images": [
-    {
-     "url": "https://pictures.immobilienscout24.de/dims3/S3/quality/80/legacy_thumbnail/2046x1155.932/format/webp/https://s3-eu-west-1.amazonaws.com/prod.www.immobilienscout24.at/012.0010J00001pXo8M-1795684056-3def7e5e0ab447978c2bd7ec676edeff",
-     "plan": false
-    },
-    {
-     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-d9b6c855bee04977813a5300eb57e0f3",
-     "plan": false
-    },
-    {
-     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-5460903e30c84341974c8c372c22b57d",
-     "plan": false
-    },
-    {
-     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-a9459867a2974a4d8564f8af46367c7e",
-     "plan": false
-    },
-    {
-     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-fc7a8e07c75a4dd0977eb214ed91a89a",
-     "plan": false
-    }
-   ],
-   "published": "2026-11-25T14:46:29.545Z",
-   "available": null,
-   "description": null,
-   "tags": [
-    "befristet"
-   ],
-   "distance_km": 24.1,
-   "bike_min": 97,
-   "car_min": 26,
-   "key": "immoscout24:6a68c0c58e0cc8276b3b5334",
-   "price_per_m2": 10.7,
-   "upfront_cost": null,
-   "dedup_key": "4675|64|weibern",
-   "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
    "price_history": [
     {
      "at": "2026-12-09T13:13:15+00:00",
@@ -4710,8 +3869,8 @@
    "upfront_cost": null,
    "dedup_key": "4710|60|zimmerwohnung pollham inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
    "price_history": [
     {
      "at": "2026-12-09T13:13:15+00:00",
@@ -4771,8 +3930,8 @@
    "upfront_cost": null,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
    "price_history": [
     {
      "at": "2026-12-09T13:13:15+00:00",
@@ -4832,8 +3991,8 @@
    "upfront_cost": null,
    "dedup_key": "4701|64|günstige zimmerwohnung bad",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
    "price_history": [
     {
      "at": "2026-12-09T13:13:15+00:00",
@@ -4841,6 +4000,847 @@
     }
    ],
    "place": "Bad Schallerbach",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "weekend",
+   "source_id": "OBGC2024100816232771968d5487e62",
+   "url": "https://www.weekend.at/de/immobilie/gemuetliche-wohnung-inkl-kueche-im-herzen-von-neumarkt/OBGC2024100816232771968d5487e62",
+   "title": "gemütliche Wohnung inkl. Küche im Herzen von Neumarkt",
+   "rooms": 2.0,
+   "area_m2": 41.88,
+   "rent_without_heating": 645.81,
+   "heating_cost": 21.05,
+   "warm_rent": 666.86,
+   "warm_rent_estimated": false,
+   "deposit": 1937.43,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": "Gas, Zentralheizung",
+   "hwb": 38.8,
+   "hwb_class": "B",
+   "fgee": 0.86,
+   "has_kitchen": true,
+   "has_storage": true,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4720",
+   "city": "Neumarkt im Hausruckkreis",
+   "lat": 48.2737131,
+   "lon": 13.7268069,
+   "coords_exact": false,
+   "image": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1MzQyMWIzN2Y1MDE4YjAxNmMwZjk3NDg2MGEwM2EzL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzM2MmRBUkJFSlhZbmNrM2RjVzhhbXcuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a24bce7708eafd224cc3fa346dddf5ee",
+   "images": [
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1MzQyMWIzN2Y1MDE4YjAxNmMwZjk3NDg2MGEwM2EzL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzM2MmRBUkJFSlhZbmNrM2RjVzhhbXcuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a24bce7708eafd224cc3fa346dddf5ee",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzhiZjk5NGI4MzNkOWQzM2M5YTJjZWRkYjQ5OWIyYTQ1L0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzY4NmRGR1hJSEhCTGM5Z1BRNGpJeEYuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e6b5680dbf273d2d55c915d3c5bc74a7",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2QyNDljYTU2N2E0NjU5NjdiOGYwNjY2MTM3NDM3MDU1L0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzV3bDJxd1FJQnRmY3JvSlBYeXoyQWguanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=88fe05d9f3148a0839b179ac1f00f92e",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzU3ZDg3N2Y3MDk0MmRjZDc0MmIzNmE4ZGIyM2E3M2RlL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzRpYVg0WG05OEdlSDRieGppclhGN0QuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=45e74cc15ad2486bb8affe9895487fd7",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NkNzUyYzMwMDkzOTViODQ5YTdlNmVjN2UyZmNiNzgyL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwL1FZaHUxOXhqdWF3SUx6V2p2ZWtlMi5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=af8726a0b71eb6590adf0b243369b1bd",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC2024100816232771968d5487e62/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzc0OGMwYTY5MzRlNDM2M2FmNzVmYmM4YTNjNTQ2ZmZjL0ZjX0xiX00zaEdKRTRGUWZ5c1NWd0ZERUt2aTguanBnX2ZtX2gxMDgwX3cxOTIwLzVQOFFTa3JGRU9FNHlYOHhIWXliWmQuanBn/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a503cdab313b38e9861cb2b8a7d3478e",
+     "plan": true
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese charmante sanierte Wohnung befindet sich in der Wurmsiedlung in Neumarkt und bietet auf einer Wohnfläche von 41,8 Quadratmetern alles, was das Herz begehrt. Die Wohnung wurde im Jahr 2017 umfassend saniert, was sich in der Qualität und dem Zustand der Immobilie widerspiegelt. Sie verfügt über eine Küche, Badezimmer und WC. Die Wohnung überzeugt durch zahlreiche Renovierungen, die sie modern und gemütlich machen. Diese gut gepflegte Wohnung eignet sich ideal für Singles oder Paare, die ein behagliches Zuhause in einer ruhigen und gut angebundenen Wohngegend suchen. In der Wurmsiedlung profitieren die Bewohner von einer angenehmen Nachbarschaft und einer guten Infrastruktur, die den Alltag erleichtert. Der Bahnhof ist in wenigen Minuten fußläufig erreichbar. Die Wohnung ist somit ein wunderbarer Rückzugsort , der viel Komfort auf kompakter Fläche bietet. Parkmöglichkeiten befinden sich direkt vor dem Haus zur freien Verfügung. Highlights Zentrale Lage Sehr gute Raumaufteilung 2-Zimmer Wohnung Inklusive Kellerabteil Parkfläche vor dem Haus Küche möbliert Miete Miete Wohnung inkl. Ust. EUR 484,00 Betriebskosten inkl. Ust. EUR 136,55 Heizkosten inkl. Ust EUR 25,26 Gesamtmiete EUR 645,81 (inkl. gesetzl. Ust) Kaution EUR 1.937,43 Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
+   "tags": [],
+   "distance_km": 25.7,
+   "bike_min": 89,
+   "car_min": 32,
+   "key": "weekend:OBGC2024100816232771968d5487e62",
+   "price_per_m2": 15.92,
+   "upfront_cost": 1937.43,
+   "dedup_key": "4720|42|gemütliche wohnung inkl",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 666.86
+    }
+   ],
+   "place": "Neumarkt im Hausruckkreis",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "weekend",
+   "source_id": "OBGC20261111132356225a986560d3f",
+   "url": "https://www.weekend.at/de/immobilie/attraktive-kleinwohnung-mit-balkon-top-22-dg/OBGC20261111132356225a986560d3f",
+   "title": "Attraktive Kleinwohnung mit Balkon (Top 22, DG)",
+   "rooms": 2.0,
+   "area_m2": 34.22,
+   "rent_without_heating": 498.0,
+   "heating_cost": 20.12,
+   "warm_rent": 518.12,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": null,
+   "hwb": 32.2,
+   "hwb_class": "B",
+   "fgee": 0.76,
+   "has_kitchen": true,
+   "has_storage": true,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4730",
+   "city": "Waizenkirchen",
+   "lat": 48.329977,
+   "lon": 13.8570723,
+   "coords_exact": false,
+   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzVhYjVkYmEwZWEyZmQ5YTcwN2NiNjViMGRjMjQ2Y2RlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC85NGhWcUZUd3JLMWZzdzk3Wng5VlVHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=55add9f969e8ed0b9006dd0403feef6b",
+   "images": [
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzVhYjVkYmEwZWEyZmQ5YTcwN2NiNjViMGRjMjQ2Y2RlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC85NGhWcUZUd3JLMWZzdzk3Wng5VlVHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=55add9f969e8ed0b9006dd0403feef6b",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2I3MDc5MTE5YjYwNTAxODFlMjIwYjkyZjkxMjIzYzhiL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9ZVUwzZjE1TTRWakVXdkJwYXFOOGozLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=15c6d5d5c0ea07056051059d5d980dbf",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzQyMTk2YmExYmUxNzg0MzU0NzVjNWQ0ZDk1MWZhZDI3L0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9vZ3c2c2dWeHJXdFp4Tllnem83TWNILmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=04554b000937400f70438f9bc75ff9f5",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NlMGFjNWI5ZmI3YzA1YTM4NWM5ZGE1N2RiOTE3NjgxL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9uMXZqS3F5Yno3ZGVvRVBoNExEQmNRLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e05a70c807c0b584f92d6720cecab30b",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzFmOTY1MDc3ZmZhOTFjYThlYTZkMWY1NTllMDc4ZGViL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9TUDhSMUMyd3NhdmJMODY4dzd4eWdFLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=4bc4b234540a897522d5d315fd328d17",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2U1OTlhMGQzZGJlYmNkN2YwNzRhODk1MTIxOGM1MjBlL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC92ZjREcU13ckpNcHh4YWdmWGZZcWhXLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=3898c435c04ceecd54661cb0ec232ae4",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzZmNDY5NzU2N2I3M2NlNDY2NDgxYTQ3Njc0NmQ0MTNiL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9lempuTFNOR0FRRzRNbzNlYm9heFFHLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=f438d3f29ffac4ead04cbe5fd4f6a813",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2RmOGY5YzNjZWZkNDBkOGJlZDNmNjEyMjBlYzZlYzE1L0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9KSmg3MkcyVW1ydnZ1TUNidHN4WXlLLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=627687d6d900b0b14e69b375d1a97ea4",
+     "plan": true
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261111132356225a986560d3f/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2YxNjAxZjYzZGM4MWIyOGZkODEzNWUyOTk0NzViYWMzL0ZjX0xiX00yN0ZmcHhXOVhDbnRnaU56Wno1b2JILnBuZ19mbV9oMTA4MF93MTkyMC9uTGRKZGlaUXBDckdqc0NEWTZ1dHcyLmpwZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=ee8d8b47ec7ca199a6d50205b660b649",
+     "plan": true
+    }
+   ],
+   "published": null,
+   "available": "01.01.2027",
+   "description": "( HINWEIS: Entfernungsangaben der Immobilien - Plattformen können massiv abweichen! Diese Daten stammen NICHT von Remax!) Attraktive Kleinwohnung mit Balkon ( Top 16, 35 m², 2.DG ) Diese Top ausgestattete Mietwohnung befindet sich in einer 2019 neu errichteten Wohnanlage im Dachgeschoss - unweit der LILO-Haltestelle Hochscharten in der attraktiven 4000 Einwohner-Gemeinde Waizenkirchen. Diese Wohnung ist auf Grund der Größe, der günstigen Miete und der Barrierefreiheit (Lift) ideal für >> berufstätige Singles >> alleinstehende Senioren >> Studenten und Lehrlinge mit Freiheitsdrang >> und selbstverständlich auch Pärchen, die fürs Wohnen nicht soviel ausgeben möchten Die Wohnung besteht aus aus einem Wohn/Essbereich mit neuer Einbauküche samt Elektrogeräte, einem Bad mit Dusche und WC, einem seperatem Schlafzimmer und einer Terrasse. Zusätzlich verfügt jede Wohneinheit über wertige Parkett- und Fliesenböden, Lampen in allen Räumen, einen Spiegel im Bad/ WC, elektrischen Sonnenschutz, 1 Kellerabteil, 1 fixen Parkplatz und WLAN. Gerne können Sie unverbindlich einen Besichtigungstermin vereinbaren. Nur auf www.remax.at finden Sie neue RE/MAX Immobilien früher und vollständig. BITTE BEACHTEN SIE, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständiger Angabe des Namens, der Wohnadresse sowie der Telefonnummer bearbeiten können. Gerne senden wir Ihnen ein kostenloses Detailangebot mit weiteren Informationen zu. Bitte beachten Sie, dass es sich bei diesem Angebot (Objekt und Kaufpreis) um kein verbindliches Angebot handelt. Eine Einigung über das Objekt und den Kaufpreis kann ausschließlich in schriftlicher Form zwischen dem Auftraggeber und dem Interessenten erzielt werden. Explizit weisen wir darauf hin, dass alle Angaben nach bestem Wissen erstellt wurden. Irrtümer, Druckfehler, Zwischenverkauf und Änderungen vorbehalten. Für Auskünfte u. Angaben, die uns von Seiten der Eigentümer und Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Wir möchten an dieser Stelle auf unsere Doppelmaklertätigkeit Gem. § 5, Abs. 3 Maklergesetz hinweisen. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
+   "tags": [],
+   "distance_km": 22.8,
+   "bike_min": 92,
+   "car_min": 31,
+   "key": "weekend:OBGC20261111132356225a986560d3f",
+   "price_per_m2": 15.14,
+   "upfront_cost": 0.0,
+   "dedup_key": "4730|34|attraktive kleinwohnung mit",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 518.12
+    }
+   ],
+   "place": "Waizenkirchen",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "weekend",
+   "source_id": "OBGC20261020163456517e5b607f96c",
+   "url": "https://www.weekend.at/de/immobilie/2-zimmer-wohnung-mit-perfektem-schnitt-direkt-im-stadtzentrum-von-grieskirchen/OBGC20261020163456517e5b607f96c",
+   "title": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
+   "rooms": 2.0,
+   "area_m2": 58.86,
+   "rent_without_heating": 690.19,
+   "heating_cost": 58.67,
+   "warm_rent": 748.86,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": null,
+   "address": null,
+   "zip_code": "4710",
+   "city": "Grieskirchen",
+   "lat": 48.235011,
+   "lon": 13.826192,
+   "coords_exact": false,
+   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2MxZjc0MTU5NTY3OGJiN2UyOTc0YTVjY2FkN2EwNTRjL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1B1aUc5M3RkRGhnMW5EeGpzZk1tVlEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=744a643e664348d6fdce6de67b448f9f",
+   "images": [
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2MxZjc0MTU5NTY3OGJiN2UyOTc0YTVjY2FkN2EwNTRjL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1B1aUc5M3RkRGhnMW5EeGpzZk1tVlEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=744a643e664348d6fdce6de67b448f9f",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzRlZTNhODk0NWQxZmQ4ZjMyY2RiZGFlZmQyOWRiM2M2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzMzb245bmZBNjRuOFVXWXNGQ2FMTVkuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=2b9e4ccaeeeb29317295249104882aec",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzM5N2ZlN2Q3ZjI0OTdkYzU0NzJkM2VkMmRiZDI1NDE1L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1NuaGtQOHlWRHMzekNjR25iZXRMVDEuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=a5b93f76d2ca5a6a13824f90eb3568d2",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzUwMDI2NmQ2NGU4NzFkOTMyODBjOWY1YjE3ZWZjMzY1L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzVhMUxGM0xyN3dmOXd3SkJqRzdRVEUuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=fdeebe29f8150edccafb43302b96050d",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2NkMGQyODUxNzc1NTI0NDY4ZmI5NTFmYWE2OThiNzI4L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzdmY0dqR2NxMkFtZVNFRUc4bTJpMVAuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=4dae0e0774d385bfffb6e92c185dca62",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzkzNTZiNWJiOTMwOGI2MGY2MzNkNjk5ZDdhNGZmZWM4L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwLzdYQ0YyVXhDWERYQm1BbVFzcHE3NEcuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=97ace900cc07d72346c1c78f32db6319",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzhjYjUyMTM0NjNiYTg2ZWZkZDRiZGJiOWM5ZDRhOGQ3L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1ZBTEVMcFpXMXhhM0VWNWVtNm5SUlkuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=e5c83078a596a6e724a0fb5d218baad4",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2RkODcxOTVlMDBiMmZmM2Y2YzE1MTk5YmQyZTNjMWU2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL1hRY3F0Y3pBWEVLdXJWYkxOSkFnM00uanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=7f315ab045487d6d277996e84ace5bd2",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzcxNzA4NzBlNjZiODQxZTQ5NDcxZTA2MDQwNjIxYzlhL0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL3o5THhXNjlheEtlemU2SmplMmRmVDcuanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=d182017a8e9dd108768b015ad5a62e99",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20261020163456517e5b607f96c/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzJjMzA2MzA4ZWQwY2I1Y2QyZDU1M2Y2N2Q3ZGE5ZmE2L0ZjX0x0X01KcW9Ec3NVWUhHNGNmQlJoVm9TdTUucG5nX2ZtX2gxMDgwX3cxOTIwL0wxS0VhamRURzVCVE54SHhWcVVGMU4uanBlZw/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9163d52d2a98abc7d2cf11542bbb65f9",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": "sofort",
+   "description": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer-Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke Separates Schlafzimmer Separate Küche inklusive Einbauküche und Geräten Badezimmer  mit Badewanne und Waschmaschinenanschluss] Extra-WC für mehr Komfort Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen. Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen-Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19  inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten  Mieter Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer 0676/83 667 782.Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter. Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
+   "tags": [],
+   "distance_km": 17.2,
+   "bike_min": 55,
+   "car_min": 23,
+   "key": "weekend:OBGC20261020163456517e5b607f96c",
+   "price_per_m2": 12.72,
+   "upfront_cost": 0.0,
+   "dedup_key": "4710|59|zimmer wohnung mit",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 748.86
+    }
+   ],
+   "place": "Grieskirchen",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "weekend",
+   "source_id": "OBGC20260717093526120729fafaa89",
+   "url": "https://www.weekend.at/de/immobilie/objekt-656-2-zimmerwohnung-in-4084-sankt-agatha-gferedtstrasse-2-top-2/OBGC20260717093526120729fafaa89",
+   "title": "Objekt 656: 2-Zimmerwohnung in 4084 Sankt Agatha, Gferedtstraße 2, Top 2",
+   "rooms": 2.0,
+   "area_m2": null,
+   "rent_without_heating": 732.69,
+   "heating_cost": 109.96,
+   "warm_rent": 842.65,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": "Zentralheizung",
+   "hwb": 66.8,
+   "hwb_class": "C",
+   "fgee": 2.78,
+   "has_kitchen": null,
+   "has_storage": true,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4084",
+   "city": "St. Agatha",
+   "lat": 48.3845902,
+   "lon": 13.87668,
+   "coords_exact": false,
+   "image": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2EzOTllOTNmNmM3ZGQ5YTYzMTk2MDFkNDRiNGZhMTk2L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvQzA3b0NfUXlZXy5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9dd12aac5421761c392c6c136633b592",
+   "images": [
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iL2EzOTllOTNmNmM3ZGQ5YTYzMTk2MDFkNDRiNGZhMTk2L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvQzA3b0NfUXlZXy5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=9dd12aac5421761c392c6c136633b592",
+     "plan": false
+    },
+    {
+     "url": "https://cdn.listing.immobilien/asset/realty/OBGC20260717093526120729fafaa89/aHR0cHM6Ly9zdG9yYWdlLmp1c3RpbW1vLmF0L3RodW1iLzEwNzdlOWM3ODE2ODk4ZDE3MDM1ZTc3NjMzYmFkNTU3L0ZjX0x0bF9NQm5LeGQ3Z2dMVy5wbmdfZm1faDEwODBfdzE5MjAvdHRrcHFScHh5blpiRzFSZVYxUWVvUS5qcGc/eyJmaXQiOiJjb250YWluIiwiZm0iOiJ3ZWJwIiwiaCI6ODAwLCJxIjo4MCwidyI6MTkyMH0.webp?s=459eedc45f17ac664efd105155ee9e1d",
+     "plan": true
+    }
+   ],
+   "published": null,
+   "available": "1. November 2026",
+   "description": "Einmalige Kosten: ISG Mitgliedschaft 6 Geschäftsanteile à € 36,34 = € 218,04",
+   "tags": [],
+   "distance_km": 27.5,
+   "bike_min": 119,
+   "car_min": 42,
+   "key": "weekend:OBGC20260717093526120729fafaa89",
+   "price_per_m2": null,
+   "upfront_cost": null,
+   "dedup_key": "4084|?|objekt 656 zimmerwohnung",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 842.65
+    }
+   ],
+   "place": "St. Agatha",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "dibeo",
+   "source_id": "2309621",
+   "url": "https://www.dibeo.at/expose/2309621",
+   "title": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
+   "rooms": 2.0,
+   "area_m2": 58.86,
+   "rent_without_heating": 619.79,
+   "heating_cost": 70.4,
+   "warm_rent": 690.19,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4710",
+   "city": "Grieskirchen",
+   "lat": 48.235011,
+   "lon": 13.826192,
+   "coords_exact": false,
+   "image": "https://asset.dibeo.at/894/2daf57d2493d42889305046ce75ed80a/big-webp/2zimmerwohnung-mit.webp",
+   "images": [
+    {
+     "url": "https://asset.dibeo.at/894/2daf57d2493d42889305046ce75ed80a/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/923/41b917b7e95443eba1450a0f7aaa31b7/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/434/a6f6c3256e1f42c6808ffa0157040874/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/571/2b138a428bc44c60b7ad7ac12889eda9/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/452/9eb45bce518d4465863d32619545e8f5/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/833/abbd9322c78c45c6880fb9ffe53172de/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/211/875617d48a4345b78d4ac6c35d180adb/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/232/d599fc5ec3e14d3b834196e505fb4d34/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/419/deb90d94c9504a148e421080dab5cd00/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/967/17fb47e5baac480298bde52527964d18/big-webp/2zimmerwohnung-mit.webp",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "2-Zimmer-Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer-Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: * Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke * Separates Schlafzimmer * Separate Küche inklusive Einbauküche und Geräten * Badezimmer  mit Badewanne und Waschmaschinenanschluss] * Extra-WC für mehr Komfort * Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen. Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen-Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19  inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten  Mieter _Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. _ [https://storage.justimmo.at/file/4FLCuZHJ7dkAfz0B9OY8PY.docx] Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer 0676/83 667 782.Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter. Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Krankenhaus <1.000m Kinder & Schulen Schule <500m Kindergarten <500m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <500m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Bahnhof <1.000m Autobahnanschluss <6.500m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
+   "tags": [],
+   "distance_km": 17.2,
+   "bike_min": 55,
+   "car_min": 23,
+   "key": "dibeo:2309621",
+   "price_per_m2": 11.73,
+   "upfront_cost": 0.0,
+   "dedup_key": "4710|59|zimmer wohnung mit",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 690.19
+    }
+   ],
+   "place": "Grieskirchen",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "dibeo",
+   "source_id": "2261188",
+   "url": "https://www.dibeo.at/expose/2261188",
+   "title": "Mietwohnung am Marktplatz",
+   "rooms": 2.0,
+   "area_m2": 64.76,
+   "rent_without_heating": 812.89,
+   "heating_cost": 71.24,
+   "warm_rent": 884.13,
+   "warm_rent_estimated": true,
+   "deposit": 1950.0,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": null,
+   "hwb": 86.7,
+   "hwb_class": "c",
+   "fgee": 1.52,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": null,
+   "address": null,
+   "zip_code": "4724",
+   "city": "Neukirchen am Walde",
+   "lat": 48.4049416,
+   "lon": 13.7802153,
+   "coords_exact": false,
+   "image": "https://asset.dibeo.at/849/42618b4bafa14241a2b4dc9dac4bcaa6/big-webp/terrasse.webp",
+   "images": [
+    {
+     "url": "https://asset.dibeo.at/849/42618b4bafa14241a2b4dc9dac4bcaa6/big-webp/terrasse.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/106/b8d28ea2b34e42698669991588d6f408/big-webp/wohnessraum.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/762/0c61b02ed539492e99d2b55cb3bdd43e/big-webp/kueche.webp",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei!",
+   "tags": [],
+   "distance_km": 32.9,
+   "bike_min": 136,
+   "car_min": 46,
+   "key": "dibeo:2261188",
+   "price_per_m2": 13.65,
+   "upfront_cost": 1950.0,
+   "dedup_key": "4724|65|mietwohnung marktplatz",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 884.13
+    }
+   ],
+   "place": "Neukirchen am Walde",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "dibeo",
+   "source_id": "2329793",
+   "url": "https://www.dibeo.at/expose/2329793",
+   "title": "Attraktive Kleinwohnung mit Balkon (Top 22, DG)",
+   "rooms": 2.0,
+   "area_m2": 34.22,
+   "rent_without_heating": 473.86,
+   "heating_cost": 24.14,
+   "warm_rent": 498.0,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": null,
+   "hwb": 32.2,
+   "hwb_class": "B",
+   "fgee": 0.76,
+   "has_kitchen": true,
+   "has_storage": true,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4730",
+   "city": "Waizenkirchen",
+   "lat": 48.329977,
+   "lon": 13.8570723,
+   "coords_exact": false,
+   "image": "https://asset.dibeo.at/889/e6c6b66240ff416aa80bd0b9beae655d/big-webp/attraktive-kleinwohnung.webp",
+   "images": [
+    {
+     "url": "https://asset.dibeo.at/889/e6c6b66240ff416aa80bd0b9beae655d/big-webp/attraktive-kleinwohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/208/833a04c4d437441f914f5e568ef07fbb/big-webp/wohnesskueche-blick-vom-balkon.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/436/a6a8f5bc37e84ddeb5c33c28bee74be9/big-webp/schlafzimmer.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/719/4296c42420d84507a3482cddfbad1648/big-webp/attraktive-kleinwohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/852/28918200c8df46d489c461a0b3e7ed5b/big-webp/bad.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/733/0e09ee576c514bd892f2ef0536f31dce/big-webp/attraktive-kleinwohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/795/2089b084b51e4c9a8979ce804f4bd5c1/big-webp/kellerabteile.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/877/13a9bb6bbe934db5b3541c4592df9552/big-webp/grundrissplan-wohnung.webp",
+     "plan": true
+    },
+    {
+     "url": "https://asset.dibeo.at/615/2de4b461bd09421094c94870bfe91e6e/big-webp/lageplan.webp",
+     "plan": true
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "_( HINWEIS: Entfernungsangaben der Immobilien - Plattformen können massiv abweichen! Diese Daten stammen NICHT von Remax!)_ Attraktive Kleinwohnung mit Balkon ( Top 16, 35 m², 2.DG ) Diese Top ausgestattete Mietwohnung befindet sich in einer 2019 neu errichteten Wohnanlage im Dachgeschoss - unweit der LILO-Haltestelle Hochscharten in der attraktiven 4000 Einwohner-Gemeinde Waizenkirchen. Diese Wohnung ist auf Grund der Größe, der günstigen Miete und der Barrierefreiheit (Lift) ideal für >> berufstätige Singles >> alleinstehende Senioren >> Studenten und Lehrlinge mit Freiheitsdrang >> und selbstverständlich auch Pärchen, die fürs Wohnen nicht soviel ausgeben möchten Die Wohnung besteht aus aus einem Wohn/Essbereich mit neuer Einbauküche samt Elektrogeräte, einem Bad mit Dusche und WC, einem seperatem Schlafzimmer und einer Terrasse. Zusätzlich verfügt jede Wohneinheit über wertige Parkett- und Fliesenböden, Lampen in allen Räumen, einen Spiegel im Bad/ WC, elektrischen Sonnenschutz, 1 Kellerabteil, 1 fixen Parkplatz und WLAN. Gerne können Sie unverbindlich einen Besichtigungstermin vereinbaren. Nur auf www.remax.at finden Sie neue RE/MAX Immobilien früher und vollständig. BITTE BEACHTEN SIE, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständiger Angabe des Namens, der Wohnadresse sowie der Telefonnummer bearbeiten können. Gerne senden wir Ihnen ein kostenloses Detailangebot mit weiteren Informationen zu. Bitte beachten Sie, dass es sich bei diesem Angebot (Objekt und Kaufpreis) um kein verbindliches Angebot handelt. Eine Einigung über das Objekt und den Kaufpreis kann ausschließlich in schriftlicher Form zwischen dem Auftraggeber und dem Interessenten erzielt werden. Explizit weisen wir darauf hin, dass alle Angaben nach bestem Wissen erstellt wurden. Irrtümer, Druckfehler, Zwischenverkauf und Änderungen vorbehalten. Für Auskünfte u. Angaben, die uns von Seiten der Eigentümer und Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Wir möchten an dieser Stelle auf unsere Doppelmaklertätigkeit Gem. § 5, Abs. 3 Maklergesetz hinweisen. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist.",
+   "tags": [],
+   "distance_km": 22.8,
+   "bike_min": 92,
+   "car_min": 31,
+   "key": "dibeo:2329793",
+   "price_per_m2": 14.55,
+   "upfront_cost": 0.0,
+   "dedup_key": "4730|34|attraktive kleinwohnung mit",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 498.0
+    }
+   ],
+   "place": "Waizenkirchen",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "immmo",
+   "source_id": "1596081084",
+   "url": "https://immobilien.nachrichten.at/immobilien/2-zimmer-erdgeschoss-wohnung-inkl-loggia-und-tiefgaragen-parkplatz-H8R8KG",
+   "title": "2 - Zimmer Erdgeschoss- Wohnung inkl. Loggia und Tiefgaragen-Parkplatz",
+   "rooms": 2.0,
+   "area_m2": 56.05,
+   "rent_without_heating": 643.31,
+   "heating_cost": 61.66,
+   "warm_rent": 704.97,
+   "warm_rent_estimated": true,
+   "deposit": null,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": null,
+   "has_storage": true,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4707",
+   "city": "Schlüßlberg",
+   "lat": 48.2181486,
+   "lon": 13.8721178,
+   "coords_exact": false,
+   "image": "https://static.immmo.at/ccf/1600/1200/32ba3838ad2233202635af715ec85b38.jpeg",
+   "images": [
+    {
+     "url": "https://static.immmo.at/ccf/1600/1200/32ba3838ad2233202635af715ec85b38.jpeg",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese 2- Zimmer Erdgeschosswohnung inkl. Parkplatz und einer Loggia liegt im ruhigen Schlüßlberg ! Diese attraktive Wohnung befindet sich im Dachgeschoss des Hauses Hermann Erdpresser Siedlung 8. Zum Wohnungsangebot gehört neben einer Loggia auch ein eigener Abstellplatz für Ihr KFZ. Das Schlüsselberger Zentrum ist in wenigen Minuten erreichbar. Eingebettet zwischen Wiesen und Wälder ergibt sich eine sehr ruhige Wohnlage in einem Siedlungsgebiet. Die ca. 56,05 m² Wohnfläche ist wie folgt aufgeteilt: - Vorraum - separate Küche - Schlafzimmer - Wohnzimmer mit Loggia-Zugang - Badezimmer - WC extra - Abstellraum Ein Kellerabteil ist selbstverständlich vorhanden. Die Kosten für den Stellplatz sind bereits in der Miete inkludiert! Die Heiz- und Stromkosten sind nicht in der Gesamtbelastung enthalten und werden direkt mit dem Versorgungsunternehmen abgerechnet. Für nähere Informationen steht Ihnen Herr Tizian Röckl unter [Tel] jederzeit und unverbindlich zu Verfügung! Unverbindliches, freibleibendes Angebot. Informationen nach bestem Wissen und Gewissen vom Abgeber erhalten - für die Richtigkeit wird keine Haftung übernommen. Mündliche Nebenabreden zum angebotenen Objekt bedürfen zu Ihrer Wirksamkeit der Schriftform. Irrtümer, Druckfehler und Änderungen vorbehalten. Es besteht zwischen dem Vermittler und dem Abgeber ein wirtschaftliches Naheverhältnis. Es wurden Symbolfotos verwendet. ... [ Mehr ]",
+   "tags": [
+    "via immobilien.nachrichten.at"
+   ],
+   "distance_km": 13.3,
+   "bike_min": 48,
+   "car_min": 19,
+   "key": "immmo:1596081084",
+   "price_per_m2": 12.58,
+   "upfront_cost": null,
+   "dedup_key": "4707|56|zimmer erdgeschoss wohnung",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 704.97
+    }
+   ],
+   "place": "Schlüßlberg",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "immmo",
+   "source_id": "1592590201",
+   "url": "https://immobilien.nachrichten.at/immobilien/2-zimmer-wohnung-mit-perfektem-schnitt-direkt-im-stadtzentrum-von-grieskirchen-H72SQG",
+   "title": "2-Zimmer- Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen",
+   "rooms": 2.0,
+   "area_m2": 58.86,
+   "rent_without_heating": 690.19,
+   "heating_cost": null,
+   "warm_rent": 690.19,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": null,
+   "address": null,
+   "zip_code": "4710",
+   "city": "Grieskirchen",
+   "lat": 48.235011,
+   "lon": 13.826192,
+   "coords_exact": false,
+   "image": "https://static.immmo.at/ccf/1600/1200/8585ffa2cffbf0eb72486832a71c9448.jpeg",
+   "images": [
+    {
+     "url": "https://static.immmo.at/ccf/1600/1200/8585ffa2cffbf0eb72486832a71c9448.jpeg",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "2-Zimmer- Wohnung mit perfektem Schnitt direkt im Stadtzentrum von Grieskirchen Diese perfekt geschnittene 2-Zimmer- Wohnung verbindet urbanes Leben mit hohem Wohnkomfort. Sie befindet sich im absoluten Stadtzentrum von Grieskirchen und eignet sich ideal für Singles, Paare oder Pendler, die Wert auf kurze Wege und eine durchdachte Raumaufteilung legen. AUSSTATTUNG UND HIGHLIGHTS: Geräumiges, helles Wohnzimmer mit Platz für eine gemütliche Couchecke Separates Schlafzimmer Separate Küche inklusive Einbauküche und Geräten Badezimmer mit Badewanne und Waschmaschinenanschluss] Extra-WC für mehr Komfort Gut geschnittener Vorraum mit Platz für eine Garderobe LAGE: Zentraler geht es kaum! Die Wohnung liegt direkt im Herzen von Grieskirchen . Sämtliche Nahversorger, Supermärkte, Bäckereien, Apotheken, Ärzte sowie charmante Cafés und Restaurants befinden sich in unmittelbarer, fußläufiger Umgebung. Auch der Bahnhof Grieskirchen -Gallspach sowie Busverbindungen sind in wenigen Minuten erreichbar, was eine hervorragende Anbindung an Wels und Linz garantiert. Miete inkl. Betriebskosten: Euro 690,19 inkl. Betriebskosten und Heizkosten und MWST Kaution: Euro 3.000,00 Provisionsfrei für den privaten Mieter Wir ersuchen Sie die freiwillige Mieterselbstauskunft ordnungsgemäß auszufüllen. Bei Interesse übermitteln wir Ihnen gerne die Pläne und Detailinformationen der Liegenschaft bzw. laden wir Sie jederzeit gerne zu einer Besichtigung ein. Bitte haben Sie Verständnis, dass wir aufgrund der Nachweispflicht gegenüber dem Eigentümer nur Anfragen mit vollständigen Kontaktdaten beantworten können. Informationsmaterial und Terminvereinbarung unter der Telefonnummer [Tel]. Unverbindliche Unterlage. Die angegebenen Informationen sind nach bestem Wissen erstellt, Druck- bzw. Redaktionsfehler oder Irrtümer vorbehalten. Für Angaben, Auskünfte und Flächen, die uns von Eigentümerseite bzw. Dritten zur Verfügung gestellt wurden, können wir keine Haftung übernehmen. Mit der Einführung des sogenannten »Bestellerprinzips« bei der Vermittlung von Mietwohnungen geht der Gesetzgeber ab 01. 07. 2023 davon aus, dass der Immobilienmakler in der Regel nur mit dem Erstauftraggeber eine Provision vereinbaren kann. Wenn der Immobilienmakler zunächst vom Vermieter oder von einem von diesem dazu Berechtigten beauftragt wird, kann er nur mit diesem eine Provision vereinbaren. Gleichzeitig wird der Makler im Regelfall auf seine Doppelmaklertätigkeit gem. § 5 MaklerG verzichten, vielmehr ausdrücklich gem. § 17 MaklerG erklären, dass er einseitig nur für den Vermieter tätig wird, nicht für den Mieter . Hinweis zum AI-Act: Wir dürfen Sie darauf hinweisen, dass manche Bilder bzw. sämtliche Bilder sowie Textteile bzw. Beschreibungen \"KI-bearbeitet\" sind. Hinweis gemäß Energieausweisvorlagegesetz: Ein Energieausweis wurde vom Eigentümer bzw. Verkäufer, nach unserer Aufklärung über die generell geltende Vorlagepflicht, sowie Aufforderung zu seiner Erstellung noch nicht vorgelegt. Daher gilt zumindest eine dem Alter und der Art des Gebäudes entsprechende Gesamtenergieeffizienz als vereinbart. Wir übernehmen keinerlei Gewähr oder Haftung für die tatsächliche Energieeffizienz der angebotenen Immobilie. Der Immobilienmakler erklärt, dass er - entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers - einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt Angaben Entfernung Luftlinie / Quelle: Open Street Map ... [ Mehr ]",
+   "tags": [
+    "via immobilien.nachrichten.at"
+   ],
+   "distance_km": 17.2,
+   "bike_min": 55,
+   "car_min": 23,
+   "key": "immmo:1592590201",
+   "price_per_m2": 11.73,
+   "upfront_cost": null,
+   "dedup_key": "4710|59|zimmer wohnung mit",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 690.19
+    }
+   ],
+   "place": "Grieskirchen",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "immmo",
+   "source_id": "1587848164",
+   "url": "https://immobilien.nachrichten.at/immobilien/mietwohnung-am-marktplatz-H6529S",
+   "title": "Mietwohnung am Marktplatz",
+   "rooms": 2.0,
+   "area_m2": 64.76,
+   "rent_without_heating": 812.89,
+   "heating_cost": 71.24,
+   "warm_rent": 884.13,
+   "warm_rent_estimated": true,
+   "deposit": null,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": null,
+   "address": null,
+   "zip_code": "4724",
+   "city": "Neukirchen am Walde",
+   "lat": 48.4049416,
+   "lon": 13.7802153,
+   "coords_exact": false,
+   "image": "https://static.immmo.at/ccf/1600/1200/52f78a204a0706f15d2c33e6e0430f76.jpeg",
+   "images": [
+    {
+     "url": "https://static.immmo.at/ccf/1600/1200/52f78a204a0706f15d2c33e6e0430f76.jpeg",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei! Diese helle Dachgeschosswohnung mit ca. 64,76 m² Wohnfläche bietet ideale Voraussetzungen für Singles oder Paare, die zentrales Wohnen mit angenehmem Wohnkomfort verbinden möchten. Die am Marktplatz von Neukirchen am Walde gelegene Mietwohnung überzeugt durch helle, freundliche Wohnräume und eine gut durchdachte Raumaufteilung. Der großzügige Ess-Wohn-Küchenbereich mit integrierter Küchenzeile bildet das Herzstück der Wohnung und schafft einen einladenden Rahmen für Wohnen, Kochen und gemeinsame Stunden. Ergänzt wird das Raumangebot durch ein Schlafzimmer, ein Badezimmer, eine Garderobe sowie einen kleinen Flur. Im Zuge der Renovierung wurden neue Böden verlegt und das Badezimmer erneuert, wodurch sich die Wohnung in einem gepflegten Zustand präsentiert. Die zentrale Lage ermöglicht kurze Wege zu Geschäften und Einrichtungen des täglichen Bedarfs. Ab sofort verfügbar! Nicht barrierefrei! ... [ Mehr ]",
+   "tags": [
+    "via immobilien.nachrichten.at"
+   ],
+   "distance_km": 32.9,
+   "bike_min": 136,
+   "car_min": 46,
+   "key": "immmo:1587848164",
+   "price_per_m2": 13.65,
+   "upfront_cost": null,
+   "dedup_key": "4724|65|mietwohnung marktplatz",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 884.13
+    }
+   ],
+   "place": "Neukirchen am Walde",
+   "district": "Grieskirchen"
+  },
+  {
+   "source": "immoscout24",
+   "source_id": "6a68c0c58e0cc8276b3b5334",
+   "url": "https://www.immobilienscout24.at/expose/6a68c0c58e0cc8276b3b5334",
+   "title": "Weibern II/1/4",
+   "rooms": 2.0,
+   "area_m2": 63.69,
+   "rent_without_heating": 596.21,
+   "heating_cost": 85.27,
+   "warm_rent": 681.48,
+   "warm_rent_estimated": false,
+   "deposit": null,
+   "commission": null,
+   "commission_text": null,
+   "heating_type": null,
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "has_kitchen": null,
+   "has_storage": null,
+   "has_parking": true,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": "Dirisamerstraße, 4675 Weibern",
+   "zip_code": "4675",
+   "city": "Weibern",
+   "lat": 48.1939739,
+   "lon": 13.7064604,
+   "coords_exact": true,
+   "image": "https://pictures.immobilienscout24.de/dims3/S3/quality/80/legacy_thumbnail/2046x1155.932/format/webp/https://s3-eu-west-1.amazonaws.com/prod.www.immobilienscout24.at/012.0010J00001pXo8M-1795684056-3def7e5e0ab447978c2bd7ec676edeff",
+   "images": [
+    {
+     "url": "https://pictures.immobilienscout24.de/dims3/S3/quality/80/legacy_thumbnail/2046x1155.932/format/webp/https://s3-eu-west-1.amazonaws.com/prod.www.immobilienscout24.at/012.0010J00001pXo8M-1795684056-3def7e5e0ab447978c2bd7ec676edeff",
+     "plan": false
+    },
+    {
+     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-d9b6c855bee04977813a5300eb57e0f3",
+     "plan": false
+    },
+    {
+     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-5460903e30c84341974c8c372c22b57d",
+     "plan": false
+    },
+    {
+     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-a9459867a2974a4d8564f8af46367c7e",
+     "plan": false
+    },
+    {
+     "url": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=90&id=012.0010J00001pXo8M-1795684056-fc7a8e07c75a4dd0977eb214ed91a89a",
+     "plan": false
+    }
+   ],
+   "published": "2026-11-25T14:46:29.545Z",
+   "available": null,
+   "description": null,
+   "tags": [
+    "befristet"
+   ],
+   "distance_km": 24.1,
+   "bike_min": 97,
+   "car_min": 26,
+   "key": "immoscout24:6a68c0c58e0cc8276b3b5334",
+   "price_per_m2": 10.7,
+   "upfront_cost": null,
+   "dedup_key": "4675|64|weibern",
+   "first_seen": "2026-12-09T13:13:15+00:00",
+   "last_seen": "2026-12-09T15:15:09+00:00",
+   "active": false,
+   "price_history": [
+    {
+     "at": "2026-12-09T13:13:15+00:00",
+     "warm_rent": 681.48
+    }
+   ],
+   "place": "Weibern",
    "district": "Grieskirchen"
   },
   {
@@ -4915,7 +4915,7 @@
    "upfront_cost": 2009.25,
    "dedup_key": "4600|?|apartment top lage",
    "first_seen": "2026-12-09T12:03:20+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5006,7 +5006,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4600|64|wohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5113,7 +5113,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4600|64|wohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5224,7 +5224,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5331,7 +5331,7 @@
    "upfront_cost": 2203.17,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5422,7 +5422,7 @@
    "upfront_cost": 1962.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5531,7 +5531,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5652,7 +5652,7 @@
    "upfront_cost": 2360.0,
    "dedup_key": "4600|59|helle dachgeschoßwohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5753,7 +5753,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5848,7 +5848,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -5947,7 +5947,7 @@
    "upfront_cost": 1944.12,
    "dedup_key": "4600|49|altbau zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6066,7 +6066,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6145,7 +6145,7 @@
    "upfront_cost": 2064.36,
    "dedup_key": "4600|49|charmante altstadtwohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6272,7 +6272,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6387,7 +6387,7 @@
    "upfront_cost": 2163.0,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6496,7 +6496,7 @@
    "upfront_cost": 2740.0,
    "dedup_key": "4650|63|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6587,7 +6587,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6666,7 +6666,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|49|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6745,7 +6745,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6824,7 +6824,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6903,7 +6903,7 @@
    "upfront_cost": 2206.89,
    "dedup_key": "4650|55|interessante etagenwohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -6913,6 +6913,113 @@
    ],
    "place": "Lambach",
    "district": "Wels-Land"
+  },
+  {
+   "source": "dibeo",
+   "source_id": "2326198",
+   "url": "https://www.dibeo.at/expose/2326198",
+   "title": "Wohnen mit Charme & Moderne – Wohnung mit Lift im Herzen von Wels!",
+   "rooms": null,
+   "area_m2": 45.96,
+   "rent_without_heating": 734.39,
+   "heating_cost": 50.56,
+   "warm_rent": 784.95,
+   "warm_rent_estimated": true,
+   "deposit": null,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": "Gas",
+   "hwb": 234.9,
+   "hwb_class": "F",
+   "fgee": 1.72,
+   "has_kitchen": true,
+   "has_storage": true,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4600",
+   "city": "Wels",
+   "lat": 48.1565472,
+   "lon": 14.0243752,
+   "coords_exact": false,
+   "image": "https://asset.dibeo.at/750/03cff6b991d44c69a95e2c5ffa16ecc6/big-webp/wohnen-mit-charme-amp.webp",
+   "images": [
+    {
+     "url": "https://asset.dibeo.at/750/03cff6b991d44c69a95e2c5ffa16ecc6/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/688/7e0efea1ed534d6c84d4bcb69245908b/big-webp/eingang-ii.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/774/c0bb4ba984d24408bb0a4e00085b0589/big-webp/innenhof.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/948/3ba858a97e5640fc9d09859b8b8d9e2a/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/921/bbe475f399854a13bf7923018ae1c01b/big-webp/lift.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/554/f47e24bcbe784d3293c07e7c43316d1a/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/801/ec83bb5db9644434854a39afe137269a/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/897/28ebb21ed4964afea79826feea8848c2/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/919/d171d43bf805451483ec556203cf4780/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/348/7ce15fce18b74290b96fb68152a6c7a7/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/001/fc781ac18596484bba22cd96e4c319e0/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/154/bc05549e28a4490889b897dfa66a6f0d/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/851/deb3f749b01642b6892dabb207339fb8/big-webp/wohnen-mit-charme-amp.webp",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese charmante und hochwertige Wohnung ... ... befindet sich in einem stilvollen renovierten alten Stadthaus am Stadtplatz von Wels und verbindet historischen Charakter mit modernen und hochwertigen Wohnkomfort. Ein Lift im Haus sorgt zusätzlich für bequemes Wohnen. Auf ca. 46m² Wohnfläche überzeugt die Wohnung durch eine angenehme Raumaufteilung und ein besonderes Wohnambiente. Die hellen Räume, der gepflegte Charakter des Hauses sowie die zentrale Lage schaffen ein einladendes Zuhause für Singles oder Paare, die urbanes Wohnen mit historischem Flair schätzen. Der Wohnbereich bietet ausreichend Platz für gemütliches Wohnen und Entspannen. Die neue und moderne Küche fügt sich praktisch in das Raumkonzept ein und schafft eine wohnliche Atmosphäre. Das Schlafzimmer bietet einen angenehmen Rückzugsort, während das Badezimmer den Wohnkomfort abrundet. Besonders hervorzuheben ist die Lage direkt am Stadtplatz von Wels. Einkaufsmöglichkeiten, Gastronomie, öffentliche Verkehrsmittel sowie sämtliche Einrichtungen des täglichen Bedarfs befinden sich in unmittelbarer Nähe. Die historische Innenstadt mit ihrem besonderen Flair liegt direkt vor der Haustüre und bietet eine ideale Kombination aus urbaner Infrastruktur und charmantem Altstadtambiente. Highlights: * ca. 46m² Wohnfläche * Lift im Haus * Badezimmer mit WC * Küche mit Miele Geräten * ca. 4,50m² Kellerraum * zentrale Lage am Stadtplatz von Wels KONDITIONEN: Hauptmietzins monatl.: € 619,23 inkl. USt Betriebskosten monatl.: €115,16 inkl. USt Wasserkosten monatl.: € 40,45 inkl. USt. Heizkostenakonto monatl.: € 52,64 inkl. USt BK-Akonto Aufzug monatl.: € 17,19 inkl. USt GESAMTMIETE monatl.: € 844,67 inkl. USt (inkl. Küche, Betriebskosten, Warmwasser und Heizung; exkl. Strom) Kaution 3 BMM (Bruttomonatsmieten) Wir freuen uns über Ihre Anfrage! Entdecken Sie dieses und weitere spannende Immobilienangebote auf unserer Homepage unter www.nextimmobilien.at [http://www.nextimmobilien.at]! Unverbindliches, freibleibendes Angebot. Informationen nach bestem Wissen und Gewissen von AbgeberIn erhalten - für die Richtigkeit wird keine Haftung übernommen. Mündliche Nebenabreden zum angebotenen Objekt bedürfen zu Ihrer Wirksamkeit der Schriftform. Irrtümer, Druckfehler und Änderungen vorbehalten. Besichtigungen und Beratungen erfolgen kostenlos. Es besteht zwischen der VermittlerIn und der AbgeberIn ein wirtschaftliches Naheverhältnis. Information zum Datenschutz unter www.nextimmobilien.at/datenschutz Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Klinik <1.000m Krankenhaus <2.000m Kinder & Schulen Schule <500m Kindergarten <1.000m Universität <1.000m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <3.000m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Autobahnanschluss <3.000m Bahnhof <500m Flughafen <3.500m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
+   "tags": [],
+   "distance_km": 0.4,
+   "bike_min": 3,
+   "car_min": 2,
+   "key": "dibeo:2326198",
+   "price_per_m2": 17.08,
+   "upfront_cost": 0.0,
+   "dedup_key": "4600|46|wohnen mit charme",
+   "first_seen": "2026-12-09T10:47:23+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T10:47:23+00:00",
+     "warm_rent": 784.95
+    }
+   ],
+   "place": "Wels",
+   "district": "Wels"
   },
   {
    "source": "dibeo",
@@ -6994,7 +7101,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7101,119 +7208,12 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
      "at": "2026-12-09T10:47:23+00:00",
      "warm_rent": 811.93
-    }
-   ],
-   "place": "Wels",
-   "district": "Wels"
-  },
-  {
-   "source": "dibeo",
-   "source_id": "2326198",
-   "url": "https://www.dibeo.at/expose/2326198",
-   "title": "Wohnen mit Charme & Moderne – Wohnung mit Lift im Herzen von Wels!",
-   "rooms": null,
-   "area_m2": 45.96,
-   "rent_without_heating": 734.39,
-   "heating_cost": 50.56,
-   "warm_rent": 784.95,
-   "warm_rent_estimated": true,
-   "deposit": null,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": "Gas",
-   "hwb": 234.9,
-   "hwb_class": "F",
-   "fgee": 1.72,
-   "has_kitchen": true,
-   "has_storage": true,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4600",
-   "city": "Wels",
-   "lat": 48.1565472,
-   "lon": 14.0243752,
-   "coords_exact": false,
-   "image": "https://asset.dibeo.at/750/03cff6b991d44c69a95e2c5ffa16ecc6/big-webp/wohnen-mit-charme-amp.webp",
-   "images": [
-    {
-     "url": "https://asset.dibeo.at/750/03cff6b991d44c69a95e2c5ffa16ecc6/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/688/7e0efea1ed534d6c84d4bcb69245908b/big-webp/eingang-ii.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/774/c0bb4ba984d24408bb0a4e00085b0589/big-webp/innenhof.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/948/3ba858a97e5640fc9d09859b8b8d9e2a/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/921/bbe475f399854a13bf7923018ae1c01b/big-webp/lift.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/554/f47e24bcbe784d3293c07e7c43316d1a/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/801/ec83bb5db9644434854a39afe137269a/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/897/28ebb21ed4964afea79826feea8848c2/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/919/d171d43bf805451483ec556203cf4780/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/348/7ce15fce18b74290b96fb68152a6c7a7/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/001/fc781ac18596484bba22cd96e4c319e0/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/154/bc05549e28a4490889b897dfa66a6f0d/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/851/deb3f749b01642b6892dabb207339fb8/big-webp/wohnen-mit-charme-amp.webp",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese charmante und hochwertige Wohnung ... ... befindet sich in einem stilvollen renovierten alten Stadthaus am Stadtplatz von Wels und verbindet historischen Charakter mit modernen und hochwertigen Wohnkomfort. Ein Lift im Haus sorgt zusätzlich für bequemes Wohnen. Auf ca. 46m² Wohnfläche überzeugt die Wohnung durch eine angenehme Raumaufteilung und ein besonderes Wohnambiente. Die hellen Räume, der gepflegte Charakter des Hauses sowie die zentrale Lage schaffen ein einladendes Zuhause für Singles oder Paare, die urbanes Wohnen mit historischem Flair schätzen. Der Wohnbereich bietet ausreichend Platz für gemütliches Wohnen und Entspannen. Die neue und moderne Küche fügt sich praktisch in das Raumkonzept ein und schafft eine wohnliche Atmosphäre. Das Schlafzimmer bietet einen angenehmen Rückzugsort, während das Badezimmer den Wohnkomfort abrundet. Besonders hervorzuheben ist die Lage direkt am Stadtplatz von Wels. Einkaufsmöglichkeiten, Gastronomie, öffentliche Verkehrsmittel sowie sämtliche Einrichtungen des täglichen Bedarfs befinden sich in unmittelbarer Nähe. Die historische Innenstadt mit ihrem besonderen Flair liegt direkt vor der Haustüre und bietet eine ideale Kombination aus urbaner Infrastruktur und charmantem Altstadtambiente. Highlights: * ca. 46m² Wohnfläche * Lift im Haus * Badezimmer mit WC * Küche mit Miele Geräten * ca. 4,50m² Kellerraum * zentrale Lage am Stadtplatz von Wels KONDITIONEN: Hauptmietzins monatl.: € 619,23 inkl. USt Betriebskosten monatl.: €115,16 inkl. USt Wasserkosten monatl.: € 40,45 inkl. USt. Heizkostenakonto monatl.: € 52,64 inkl. USt BK-Akonto Aufzug monatl.: € 17,19 inkl. USt GESAMTMIETE monatl.: € 844,67 inkl. USt (inkl. Küche, Betriebskosten, Warmwasser und Heizung; exkl. Strom) Kaution 3 BMM (Bruttomonatsmieten) Wir freuen uns über Ihre Anfrage! Entdecken Sie dieses und weitere spannende Immobilienangebote auf unserer Homepage unter www.nextimmobilien.at [http://www.nextimmobilien.at]! Unverbindliches, freibleibendes Angebot. Informationen nach bestem Wissen und Gewissen von AbgeberIn erhalten - für die Richtigkeit wird keine Haftung übernommen. Mündliche Nebenabreden zum angebotenen Objekt bedürfen zu Ihrer Wirksamkeit der Schriftform. Irrtümer, Druckfehler und Änderungen vorbehalten. Besichtigungen und Beratungen erfolgen kostenlos. Es besteht zwischen der VermittlerIn und der AbgeberIn ein wirtschaftliches Naheverhältnis. Information zum Datenschutz unter www.nextimmobilien.at/datenschutz Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Klinik <1.000m Krankenhaus <2.000m Kinder & Schulen Schule <500m Kindergarten <1.000m Universität <1.000m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <3.000m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Autobahnanschluss <3.000m Bahnhof <500m Flughafen <3.500m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
-   "tags": [],
-   "distance_km": 0.4,
-   "bike_min": 3,
-   "car_min": 2,
-   "key": "dibeo:2326198",
-   "price_per_m2": 17.08,
-   "upfront_cost": 0.0,
-   "dedup_key": "4600|46|wohnen mit charme",
-   "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T10:47:23+00:00",
-     "warm_rent": 784.95
     }
    ],
    "place": "Wels",
@@ -7327,7 +7327,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7428,7 +7428,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7555,7 +7555,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7630,7 +7630,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7729,7 +7729,7 @@
    "upfront_cost": 2336.0,
    "dedup_key": "4650|?|gepflegt modern und",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7804,7 +7804,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7883,7 +7883,7 @@
    "upfront_cost": 2277.0,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -7944,7 +7944,7 @@
    "upfront_cost": 2466.0,
    "dedup_key": "4600|60|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8006,7 +8006,7 @@
    "upfront_cost": 1164.28,
    "dedup_key": "4671|59|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8068,7 +8068,7 @@
    "upfront_cost": 1717.44,
    "dedup_key": "4671|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8129,7 +8129,7 @@
    "upfront_cost": 1499.0,
    "dedup_key": "4631|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8191,7 +8191,7 @@
    "upfront_cost": 1950.08,
    "dedup_key": "4632|58|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8252,7 +8252,7 @@
    "upfront_cost": 2016.0,
    "dedup_key": "4651|63|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8313,7 +8313,7 @@
    "upfront_cost": 1827.0,
    "dedup_key": "4651|63|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8375,7 +8375,7 @@
    "upfront_cost": 1019.07,
    "dedup_key": "4616|62|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8436,7 +8436,7 @@
    "upfront_cost": 1260.0,
    "dedup_key": "4600|55|wohnung vermieten",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8497,7 +8497,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8558,7 +8558,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8619,7 +8619,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8680,7 +8680,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8741,7 +8741,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8802,7 +8802,7 @@
    "upfront_cost": null,
    "dedup_key": "4611|63|leistbare mietwohnung buchkirchen",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8863,7 +8863,7 @@
    "upfront_cost": null,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -8924,7 +8924,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9142,7 +9142,7 @@
    "upfront_cost": 1900.0,
    "dedup_key": "4600|60|megacoole stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9241,7 +9241,7 @@
    "upfront_cost": 1800.0,
    "dedup_key": "4600|50|erstbezug nach sanierung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9320,7 +9320,7 @@
    "upfront_cost": 2064.36,
    "dedup_key": "4600|49|charmante altstadtwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9479,7 +9479,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4600|65|generalsanierte zimmer maisonette",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9566,7 +9566,7 @@
    "upfront_cost": 2100.0,
    "dedup_key": "4600|49|charmante zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9673,7 +9673,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9792,7 +9792,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -9907,7 +9907,7 @@
    "upfront_cost": 2163.0,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10010,7 +10010,7 @@
    "upfront_cost": 2025.0,
    "dedup_key": "4600|41|sonnige neue stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10131,7 +10131,7 @@
    "upfront_cost": 2360.0,
    "dedup_key": "4600|59|helle dachgeschoßwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10226,7 +10226,7 @@
    "upfront_cost": 3400.0,
    "dedup_key": "4600|44|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10313,7 +10313,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wiesenstraße wohnen puls",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [],
    "place": "Wels",
@@ -10409,7 +10409,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10520,7 +10520,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10595,7 +10595,7 @@
    "upfront_cost": 2119.83,
    "dedup_key": "4600|60|5219 geräumige zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10722,7 +10722,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10785,7 +10785,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wels oberfelderhof haus",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10848,7 +10848,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wels oberfelderhof haus",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10911,7 +10911,7 @@
    "upfront_cost": 2471.0,
    "dedup_key": "4600|60|raum lawog wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -10986,7 +10986,7 @@
    "upfront_cost": 2765.0,
    "dedup_key": "4600|46|zentrumsnahe zimmerwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11077,7 +11077,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11176,7 +11176,7 @@
    "upfront_cost": 2400.0,
    "dedup_key": "4600|51|moderne zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11275,7 +11275,7 @@
    "upfront_cost": 2240.0,
    "dedup_key": "4600|50|entzückende kleine raumwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11374,7 +11374,7 @@
    "upfront_cost": 2210.0,
    "dedup_key": "4600|57|gemütliche raumwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11449,7 +11449,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|46|schöne zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11556,7 +11556,7 @@
    "upfront_cost": 2354.85,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11653,7 +11653,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|60|raum wohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11740,7 +11740,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|45|nachmieter gesucht zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11839,7 +11839,7 @@
    "upfront_cost": 3500.0,
    "dedup_key": "4600|51|nachmieter gesucht sofort",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11926,7 +11926,7 @@
    "upfront_cost": 2241.9,
    "dedup_key": "4600|43|wohnung wels noitzmühle",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -11985,7 +11985,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|35|klein wohnung zum",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12080,7 +12080,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12179,7 +12179,7 @@
    "upfront_cost": 2104.47,
    "dedup_key": "4600|49|altbau zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12254,7 +12254,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|42|schöne möblierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12333,7 +12333,7 @@
    "upfront_cost": 2475.0,
    "dedup_key": "4600|58|nähe krankenhaus helle",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12460,7 +12460,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4600|44|neu kernsanierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12567,7 +12567,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4600|55|neue kernsanierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12638,7 +12638,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|55|wunderschöne wohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12731,7 +12731,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|55|wohnung unmittelbare nähe",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12818,7 +12818,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|60|helle wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -12905,7 +12905,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|43|charmante zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13012,7 +13012,7 @@
    "upfront_cost": 2010.0,
    "dedup_key": "4600|45|wohnung mit blick",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13115,7 +13115,7 @@
    "upfront_cost": 2205.0,
    "dedup_key": "4600|46|moderne zimmer altbauwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13218,7 +13218,7 @@
    "upfront_cost": 2340.0,
    "dedup_key": "4600|53|ruhige sonnige stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13317,7 +13317,7 @@
    "upfront_cost": 2046.0,
    "dedup_key": "4600|41|sonnige stadtwohnung schloss",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13408,7 +13408,7 @@
    "upfront_cost": 1950.0,
    "dedup_key": "4600|50|erstbezug nach kernsanierung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13507,7 +13507,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|50|helle balkonwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13590,7 +13590,7 @@
    "upfront_cost": 2277.0,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13649,7 +13649,7 @@
    "upfront_cost": 1019.07,
    "dedup_key": "4616|62|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13708,7 +13708,7 @@
    "upfront_cost": 1164.28,
    "dedup_key": "4671|59|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13797,7 +13797,7 @@
    "upfront_cost": 2250.0,
    "dedup_key": "4650|48|wohnen grünen 48m2",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13892,7 +13892,7 @@
    "upfront_cost": 1500.0,
    "dedup_key": "4632|58|mietwohnung pichl bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -13971,7 +13971,7 @@
    "upfront_cost": null,
    "dedup_key": "4653|46|vermiete altbauwohnung zentrumsnähe",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14050,7 +14050,7 @@
    "upfront_cost": 2206.89,
    "dedup_key": "4650|55|interessante etagenwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14117,7 +14117,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|zentral und naturnah",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14176,7 +14176,7 @@
    "upfront_cost": 1499.0,
    "dedup_key": "4631|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14251,7 +14251,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|52|wohnung thalheim vermieten",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14326,7 +14326,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14401,7 +14401,7 @@
    "upfront_cost": 1515.51,
    "dedup_key": "4653|39|gepflegte wohnung eberstalzell",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14482,7 +14482,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|49|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14563,7 +14563,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14638,7 +14638,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14717,7 +14717,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4614|50|heizung inkludiert marchtrenk",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14808,7 +14808,7 @@
    "upfront_cost": 1930.02,
    "dedup_key": "4600|41|5220 sehr schöne",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14877,7 +14877,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4650|56|raum wohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -14968,7 +14968,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15027,7 +15027,7 @@
    "upfront_cost": 1717.44,
    "dedup_key": "4671|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15162,7 +15162,7 @@
    "upfront_cost": 2040.0,
    "dedup_key": "4623|52|sonnige wohnung direkt",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15223,7 +15223,7 @@
    "upfront_cost": 1950.08,
    "dedup_key": "4632|58|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15322,7 +15322,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15403,7 +15403,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15476,7 +15476,7 @@
    "upfront_cost": 2658.06,
    "dedup_key": "4650|48|helle zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15545,7 +15545,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|57|zentral und naturnah",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15608,7 +15608,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|?|ankommen und wohlfühlen",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15671,7 +15671,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4611|58|altersgerechter wohnbau",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15780,7 +15780,7 @@
    "upfront_cost": 2740.0,
    "dedup_key": "4650|63|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15899,7 +15899,7 @@
    "upfront_cost": 1100.0,
    "dedup_key": "4611|45|zimmer wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -15974,7 +15974,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|50|sattledt wohnung vermieten",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16065,7 +16065,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|35|gemütliche dachgeschosswohnung sehr",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16148,7 +16148,7 @@
    "upfront_cost": 2160.0,
    "dedup_key": "4600|65|wohnung thalheim bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16243,7 +16243,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4614|41|heizung inkludiert marchtrenk",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16336,7 +16336,7 @@
    "upfront_cost": 1962.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16437,7 +16437,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16554,7 +16554,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16647,7 +16647,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|45|nachmieter gesucht zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16757,7 +16757,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -16864,7 +16864,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|?|hochwertige mietwohnungen direkt",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [],
    "place": "Wels",
@@ -16968,7 +16968,7 @@
    "upfront_cost": 2354.85,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17073,7 +17073,7 @@
    "upfront_cost": 3500.0,
    "dedup_key": "4600|51|nachmieter gesucht sofort",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17202,7 +17202,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17367,7 +17367,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4600|65|generalsanierte zimmer maisonette",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17456,7 +17456,7 @@
    "upfront_cost": 2100.0,
    "dedup_key": "4600|49|charmante zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17557,7 +17557,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17658,7 +17658,7 @@
    "upfront_cost": 2210.0,
    "dedup_key": "4600|57|gemütliche raumwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17775,7 +17775,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|65|wohnung stadtplatz wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17880,7 +17880,7 @@
    "upfront_cost": 2336.0,
    "dedup_key": "4650|61|gepflegt modern und",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -17969,7 +17969,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4623|?|naturnahes wohnen gunskirchen",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [],
    "place": "Gunskirchen",
@@ -18057,7 +18057,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18150,7 +18150,7 @@
    "upfront_cost": 1725.0,
    "dedup_key": "4650|55|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18231,7 +18231,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18312,7 +18312,7 @@
    "upfront_cost": 1260.0,
    "dedup_key": "4600|65|wohnung thalheim bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18409,7 +18409,7 @@
    "upfront_cost": 2397.0,
    "dedup_key": "4600|48|sonnige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18506,7 +18506,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18619,7 +18619,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18704,7 +18704,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18809,7 +18809,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -18926,7 +18926,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -19019,7 +19019,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -19148,7 +19148,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -19265,7 +19265,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -19354,7 +19354,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:30:17+00:00",
+   "last_seen": "2026-12-09T15:45:26+00:00",
    "active": true,
    "price_history": [
     {
@@ -19431,8 +19431,8 @@
    "upfront_cost": null,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
    "price_history": [
     {
      "at": "2026-12-09T09:32:50+00:00",
@@ -19532,8 +19532,8 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|gepflegt modern und",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-09T15:15:09+00:00",
-   "active": false,
+   "last_seen": "2026-12-09T15:45:26+00:00",
+   "active": true,
    "price_history": [
     {
      "at": "2026-12-09T09:32:50+00:00",
