@@ -61,6 +61,10 @@
 "lat": 48.0838623,
 "lon": 13.8694007
 },
+"geo:Thalheim bei Wels, 4600": {
+"lat": 48.1522388,
+"lon": 14.030993
+},
 "geo:Voglhub Nr.2/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
 "geo:Voglhub Nr.4/4, 4671 Aichkirchen, 4671 Aichkirchen": {},
 "geo:Weißkirchen an der Traun, 4616": {
@@ -176,6 +180,9 @@
 "min": 4
 },
 "route:bike:48.1519,14.0315": {
+"min": 4
+},
+"route:bike:48.1522,14.0310": {
 "min": 4
 },
 "route:bike:48.1523,14.0284": {
@@ -461,6 +468,9 @@
 "min": 3
 },
 "route:car:48.1519,14.0315": {
+"min": 3
+},
+"route:car:48.1522,14.0310": {
 "min": 3
 },
 "route:car:48.1523,14.0284": {
