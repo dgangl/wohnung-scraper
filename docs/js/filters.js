@@ -116,13 +116,18 @@ function inCollection(flat, collection, markStore) {
   }
 }
 
+// Chosen districts and single places add up; nothing chosen means everywhere.
+function inChosenArea(listing, filters) {
+  if (!filters.districts.length && !filters.places.length) return true;
+  return filters.districts.includes(listing.district || OTHER_DISTRICT) || filters.places.includes(listing.place);
+}
+
 function matchesCriteria(flat, filters) {
   const listing = flat.primary;
   if (listing.warm_rent != null && listing.warm_rent > filters.maxRent) return false;
   if (listing.distance_km != null && listing.distance_km > filters.maxDistanceKm) return false;
   if (!filters.roomOptions.includes(roomOptionOf(listing.rooms))) return false;
-  if (filters.districts.length && !filters.districts.includes(listing.district || OTHER_DISTRICT)) return false;
-  if (filters.places.length && !filters.places.includes(listing.place)) return false;
+  if (!inChosenArea(listing, filters)) return false;
   return filters.requiredFeatures.every((field) => listing[field] === true);
 }
 

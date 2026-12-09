@@ -67,11 +67,16 @@ def matches(record: dict, filters: dict) -> bool:
         return False
     if _room_option(record.get("rooms")) not in filters["roomOptions"]:
         return False
-    if filters["districts"] and record.get("district") not in filters["districts"]:
-        return False
-    if filters["places"] and record.get("place") not in filters["places"]:
+    if not _in_chosen_area(record, filters):
         return False
     return all(record.get(field) is True for field in filters["requiredFeatures"])
+
+
+def _in_chosen_area(record: dict, filters: dict) -> bool:
+    """Chosen districts and single places add up; nothing chosen means everywhere."""
+    if not filters["districts"] and not filters["places"]:
+        return True
+    return record.get("district") in filters["districts"] or record.get("place") in filters["places"]
 
 
 def build_messages(flats: List[dict]) -> List[dict]:

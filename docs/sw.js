@@ -1,4 +1,4 @@
-const CACHE_NAME = "wohnung-shell-v18";
+const CACHE_NAME = "wohnung-shell-v19";
 const DATA_PATH = "data/listings.json";
 const SHELL_FILES = [
   "./",

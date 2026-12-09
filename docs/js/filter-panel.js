@@ -1,4 +1,4 @@
-import { areaOptions, visiblePlaces } from "./area-options.js";
+import { areaOptions } from "./area-options.js";
 import { html, render } from "./dom.js";
 import { COLLECTION, DEFAULT_FILTERS, FEATURES, SORTS } from "./filters.js";
 import * as format from "./format.js";
@@ -20,15 +20,24 @@ const ROOM_OPTIONS = [
 
 const AREA_FIELDS = ["allDistricts", "districts", "allPlaces", "places"];
 const FEW_PLACES = 2;
+const FEW_AREA_NAMES = 3;
 
-function toggle(name, value, label, checked, count) {
-  return html`<label class="toggle"><input type="checkbox" name="${name}" value="${value}" ${checked ? "checked" : ""}><span>${label}${count == null ? "" : html` <small class="toggle-count">${count}</small>`}</span></label>`;
+function toggle(name, value, label, checked, count, disabled = false) {
+  return html`<label class="toggle"><input type="checkbox" name="${name}" value="${value}" ${checked ? "checked" : ""} ${disabled ? "disabled" : ""}><span>${label}${count == null ? "" : html` <small class="toggle-count">${count}</small>`}</span></label>`;
 }
 
-function placeSummary(places) {
-  if (!places.length) return "Alle Orte";
+function placeSummary(filters) {
+  const { districts, places } = filters;
+  if (!places.length) return districts.length ? "nur ganze Bezirke" : "Alle Orte";
   if (places.length <= FEW_PLACES) return places.join(", ");
   return `${places.length} Orte`;
+}
+
+function areaSummary(filters) {
+  const { districts, places } = filters;
+  const names = [...districts, ...places];
+  if (names.length <= FEW_AREA_NAMES) return names.join(", ");
+  return `${districts.length} Bezirke + ${places.length} Orte`;
 }
 
 const RENT_RANGE = { min: 500, max: 900, step: 25 };
@@ -90,9 +99,6 @@ export class FilterPanel {
   #renderArea(filters) {
     const container = this.formElement.querySelector("[data-area]");
     const placesOpen = container.querySelector(".place-picker")?.open ?? false;
-    const shownDistricts = this.areaOptions.filter(
-      (option) => !filters.districts.length || filters.districts.includes(option.district),
-    );
     render(container, html`
       <fieldset class="toggle-group">
         <legend>Bezirk</legend>
@@ -100,22 +106,24 @@ export class FilterPanel {
         ${this.areaOptions.map((option) => toggle("districts", option.district, option.district, filters.districts.includes(option.district), option.count))}
       </fieldset>
       <details class="place-picker" ${placesOpen ? "open" : ""}>
-        <summary>Ort <span class="place-picker-value">${placeSummary(filters.places)}</span></summary>
+        <summary>${filters.districts.length ? "Weitere Orte" : "Ort"} <span class="place-picker-value">${placeSummary(filters)}</span></summary>
         <div class="place-picker-body">
-          ${toggle("allPlaces", "all", "Alle Orte", !filters.places.length)}
-          ${shownDistricts.map((option) => html`
-            <fieldset class="toggle-group place-group">
-              <legend>${option.district}</legend>
-              ${option.places.map((place) => toggle("places", place.name, place.name, filters.places.includes(place.name), place.count))}
-            </fieldset>`)}
+          ${toggle("allPlaces", "all", filters.districts.length ? "Keine weiteren" : "Alle Orte", !filters.places.length)}
+          ${this.areaOptions.map((option) => {
+            const wholeDistrict = filters.districts.includes(option.district);
+            return html`
+              <fieldset class="toggle-group place-group">
+                <legend>${option.district}${wholeDistrict ? html` <span class="place-group-note">ganzer Bezirk gewählt</span>` : ""}</legend>
+                ${option.places.map((place) => toggle("places", place.name, place.name, wholeDistrict || filters.places.includes(place.name), place.count, wholeDistrict))}
+              </fieldset>`;
+          })}
         </div>
       </details>`);
   }
 
   #renderSummary(filters) {
     const parts = [`≤ ${format.euro(filters.maxRent)}`, `≤ ${filters.maxDistanceKm} km`];
-    if (filters.places.length) parts.push(placeSummary(filters.places));
-    else if (filters.districts.length) parts.push(filters.districts.join(", "));
+    if (filters.districts.length || filters.places.length) parts.push(areaSummary(filters));
     if (filters.requiredFeatures.length) parts.push(`${filters.requiredFeatures.length} Muss`);
     this.summaryElement.textContent = parts.join(" · ");
   }
@@ -129,8 +137,7 @@ export class FilterPanel {
     const form = new FormData(this.formElement);
     const changed = event.target.name;
     const districts = changed === "allDistricts" ? [] : form.getAll("districts");
-    const shown = visiblePlaces(this.areaOptions, districts);
-    const places = changed === "allPlaces" ? [] : form.getAll("places").filter((place) => shown.includes(place));
+    const places = changed === "allPlaces" ? [] : [...form.getAll("places"), ...this.#placesCoveredByDistrict()];
     const filters = {
       ...this.filters,
       maxRent: Number(form.get("maxRent")),
@@ -148,6 +155,13 @@ export class FilterPanel {
     this.formElement.elements.maxRentOut.value = format.euro(filters.maxRent);
     this.formElement.elements.maxDistanceOut.value = `${filters.maxDistanceKm} km`;
     this.onChange(filters);
+  }
+
+  // Places inside a chosen district are shown disabled, so the form leaves them out; they stay chosen.
+  #placesCoveredByDistrict() {
+    return this.filters.places.filter(
+      (place) => this.formElement.querySelector(`[name="places"][value="${CSS.escape(place)}"]`)?.disabled,
+    );
   }
 
   #handleReset(event) {

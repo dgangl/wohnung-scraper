@@ -25,9 +25,3 @@ export function areaOptions(flats) {
         .map(([name, count]) => ({ name, count })),
     }));
 }
-
-export function visiblePlaces(options, districts) {
-  return options
-    .filter((option) => !districts.length || districts.includes(option.district))
-    .flatMap((option) => option.places.map((place) => place.name));
-}

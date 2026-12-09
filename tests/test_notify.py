@@ -94,6 +94,10 @@ class MatchingTest(unittest.TestCase):
         self.assertFalse(notify.matches(flat, {**filters, "districts": ["Wels"]}))
         self.assertTrue(notify.matches(flat, {**filters, "places": ["Bad Schallerbach", "Wels"]}))
         self.assertFalse(notify.matches(flat, {**filters, "places": ["Wels"]}))
+        both = {**filters, "districts": ["Wels", "Wels-Land"], "places": ["Bad Schallerbach"]}
+        self.assertTrue(notify.matches(flat, both))
+        self.assertTrue(notify.matches(record(district="Wels-Land", place="Lambach"), both))
+        self.assertFalse(notify.matches(record(district="Grieskirchen", place="Gallspach"), both))
 
     def test_reads_filters_from_sync_state(self):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:

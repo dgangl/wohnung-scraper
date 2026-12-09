@@ -559,6 +559,16 @@ svg {
   background: var(--honey);
 }
 
+.place-group-note {
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.toggle input:disabled + span {
+  cursor: default;
+  opacity: 0.55;
+}
+
 .place-group legend {
   margin-bottom: var(--space-1);
   font-size: var(--text-xs);
