@@ -20,6 +20,10 @@ export const SOURCE_NAMES = {
   willhaben: "willhaben",
   immoscout24: "ImmoScout24",
   immowelt: "immowelt",
+  weekend: "weekend.at",
+  dibeo: "dibeo.at",
+  lawog: "LAWOG",
+  immmo: "immmo",
 };
 
 export function euro(value) {

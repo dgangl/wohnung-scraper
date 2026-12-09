@@ -28,6 +28,24 @@ IMMOWELT_SEARCHES = [
     "https://www.immowelt.at/suche/mieten/wohnung/oberosterreich/wels-land-418/ad06at61",
 ]
 
+WEEKEND_SEARCHES = [
+    "https://www.weekend.at/de/lp-2341/wohnung-miete-wels-oberoesterreich",
+    "https://www.weekend.at/de/lp-15823/wohnung-miete-wels-land-oberoesterreich",
+]
+IMMMO_SEARCHES = [
+    "https://www.immmo.at/immo/Wohnung-mieten/Oberoesterreich/Wels-Stadt",
+    "https://www.immmo.at/immo/Wohnung-mieten/Oberoesterreich/Wels-Land",
+]
+LAWOG_SEARCHES = [
+    "https://www.lawog.at/de/wohnungen/bezirk--WE/",
+    "https://www.lawog.at/de/wohnungen/bezirk--WL/",
+]
+# Postcodes of Wels and Wels-Land; dibeo.at searches by postcode only.
+WELS_POSTCODES = [
+    "4600", "4611", "4613", "4614", "4615", "4616", "4621", "4622", "4623", "4624", "4625",
+    "4631", "4632", "4641", "4642", "4650", "4651", "4652", "4653", "4654", "4671", "4672",
+]
+
 # Listings whose title matches this are rooms or short stays, not flats.
 EXCLUDE_TITLE_PATTERN = r"monteur|wg-zimmer|studentenzimmer|einzelzimmer|doppelzimmer|kurzzeitmiete|ferienwohnung|zimmer zu vermieten"
 

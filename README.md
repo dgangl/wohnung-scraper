@@ -1,6 +1,6 @@
 # Wohnungen Wels
 
-Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24** und **immowelt** und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
+Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
 
 - **Kriterien:** 2–3 Zimmer, 30–65 m², gesammelt bis 900 € warm (in der App filterbar, Standard 800 €).
 - **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.
@@ -48,6 +48,7 @@ Alles in [`scraper/config.py`](scraper/config.py): Zimmer, Fläche, Höchstmiete
 ## Grenzen
 
 - **derStandard Immobilien** sperrt automatisierte Abfragen (HTTP 403) und ist deshalb nicht dabei. Viele dieser Inserate stehen aber auch auf immowelt oder ImmoScout24.
+- **wohnungsboerse.net** leitet auf eine Bot-Sperre um, **bazar.at** ist eine reine JavaScript-App (die Wohnungen dort kommen von dibeo.at), **Welser Heimstätte** (whg.at) war nicht erreichbar. Facebook-Gruppen brauchen einen Login.
 - **immowelt**-Detailseiten sind gegen Bots geschützt. Von immowelt kommen deshalb nur die Daten aus der Trefferliste; die Warmmiete ist dort als geschätzt (`~`) markiert.
 - Ausstattung (Küche, Parkplatz, …) wird aus den Inseratstexten erkannt. Steht dort nichts, zeigt die App `?` statt „nein“.
 - Dieselbe Wohnung auf mehreren Portalen wird über PLZ, Fläche und Titel zusammengefasst; die Links zu allen Portalen stehen in den Details.

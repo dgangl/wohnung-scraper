@@ -92,11 +92,11 @@ def apply_features(listing: Listing, text: str) -> None:
         if re.search(positive, lowered):
             setattr(listing, attribute, True)
     if re.search(r"k[üu]chenabl[öo]se|abl[öo]se f[üu]r (die )?k[üu]che", lowered):
-        _add_tag(listing, "Küchenablöse")
+        add_tag(listing, "Küchenablöse")
     if re.search(r"befristet|befristung", lowered) and not re.search(r"unbefristet", lowered):
-        _add_tag(listing, "befristet")
+        add_tag(listing, "befristet")
     if re.search(r"genossenschaft|finanzierungsbeitrag|eigenmittel", lowered):
-        _add_tag(listing, "Genossenschaft/Finanzierungsbeitrag")
+        add_tag(listing, "Genossenschaft/Finanzierungsbeitrag")
 
 
 _HEATING_TYPES = [
@@ -159,6 +159,24 @@ def months_to_amount(text: Optional[str], monthly: Optional[float]) -> Optional[
     return None
 
 
-def _add_tag(listing: Listing, tag: str) -> None:
+_DEPOSIT_AMOUNT = re.compile(r"kaution[^0-9a-z]{0,20}(?:von\s*|ca\.?\s*|€\s*|eur\s*)*(\d[\d.,]*)", re.I)
+
+
+def apply_deposit_from_text(listing: Listing, text: str) -> None:
+    """'Kaution: € 1.470,00' or 'Kaution 3 Bruttomonatsmieten' in free text."""
+    if listing.deposit is not None or not text:
+        return
+    by_months = months_to_amount(text, listing.warm_rent or listing.rent_without_heating)
+    if by_months:
+        listing.deposit = by_months
+        return
+    match = _DEPOSIT_AMOUNT.search(text)
+    if match:
+        amount = parse_number(match.group(1))
+        if amount and amount >= 100:
+            listing.deposit = amount
+
+
+def add_tag(listing: Listing, tag: str) -> None:
     if tag not in listing.tags:
         listing.tags.append(tag)

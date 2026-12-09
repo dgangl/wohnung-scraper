@@ -9,7 +9,7 @@ from scraper import config, store
 from scraper.geo import GeoService
 from scraper.http_client import HttpClient
 from scraper.models import Listing
-from scraper.sources import immoscout, immowelt, willhaben
+from scraper.sources import dibeo, immmo, immoscout, immowelt, lawog, weekend, willhaben
 from scraper.sources.common import discard_implausible_costs, infer_rooms, passes_final_filter
 
 log = logging.getLogger("scraper")
@@ -18,6 +18,10 @@ SOURCES: Dict[str, Callable[[HttpClient], List[Listing]]] = {
     willhaben.SOURCE: willhaben.scrape,
     immoscout.SOURCE: immoscout.scrape,
     immowelt.SOURCE: immowelt.scrape,
+    weekend.SOURCE: weekend.scrape,
+    dibeo.SOURCE: dibeo.scrape,
+    lawog.SOURCE: lawog.scrape,
+    immmo.SOURCE: immmo.scrape,
 }
 
 

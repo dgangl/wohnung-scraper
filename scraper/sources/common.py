@@ -5,7 +5,8 @@ from scraper import config
 from scraper.models import Listing
 
 _HEATING_INCLUDED = re.compile(
-    r"inkl(\.|usive)?\s*(der\s*)?(heiz|hk\b|warmwasser)|heizkosten\s*(sind\s*)?(inkludiert|enthalten|inklusive)|warmmiete",
+    r"inkl(\.|usive)?\s*(der\s*)?((betriebskosten|bk)\s*(und|&|\+|,)\s*)?(heiz|hk\b|warmwasser)"
+    r"|heizkosten\s*(sind\s*)?(inkludiert|enthalten|inklusive)|warmmiete",
     re.I,
 )
 

@@ -1,5 +1,5 @@
 const DATA_URL = "data/listings.json";
-const SOURCE_PRIORITY = ["willhaben", "immoscout24", "immowelt"];
+const SOURCE_PRIORITY = ["willhaben", "immoscout24", "immowelt", "weekend", "dibeo", "lawog", "immmo"];
 const COMPLETENESS_FIELDS = ["heating_cost", "deposit", "hwb", "heating_type", "rooms", "area_m2", "image"];
 
 export async function loadListings() {
