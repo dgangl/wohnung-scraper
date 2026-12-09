@@ -47,7 +47,9 @@ class GeoService:
             cache_key = f"geo:{query}"
             if cache_key not in self._cache:
                 url = f"{NOMINATIM_URL}?{urlencode({'q': query, 'format': 'json', 'limit': 1, 'countrycodes': 'at'})}"
-                results = self._http.get_json(url, headers=OSM_HEADERS) or []
+                results = self._http.get_json(url, headers=OSM_HEADERS)
+                if results is None:
+                    continue
                 self._cache[cache_key] = (
                     {"lat": float(results[0]["lat"]), "lon": float(results[0]["lon"])} if results else {}
                 )
@@ -63,7 +65,9 @@ class GeoService:
             url = ROUTING_URL.format(
                 profile=profile, lon1=lon, lat1=lat, lon2=config.OFFICE_LON, lat2=config.OFFICE_LAT
             )
-            response = self._http.get_json(url, headers=OSM_HEADERS) or {}
+            response = self._http.get_json(url, headers=OSM_HEADERS)
+            if response is None:
+                return None
             routes = response.get("routes") or []
             self._cache[cache_key] = {"min": round(routes[0]["duration"] / 60)} if routes else {}
         return self._cache[cache_key].get("min")
