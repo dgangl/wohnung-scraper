@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "marks": {
+  "willhaben:1654874726": {
+   "state": "nope",
+   "at": "2026-12-09T10:16:39.724Z"
+  },
+  "willhaben:1303011077": {
+   "state": "nope",
+   "at": "2026-12-09T10:17:20.974Z"
+  },
+  "willhaben:949674271": {
+   "state": "nope",
+   "at": "2026-12-09T10:29:08.152Z"
+  },
+  "immowelt:26EHG5XT6HGV": {
+   "state": "nope",
+   "at": "2026-12-09T10:29:08.152Z"
+  },
+  "willhaben:1788586175": {
+   "state": "nope",
+   "at": "2026-12-09T10:29:17.719Z"
+  },
+  "immowelt:264MCCAPZLWD": {
+   "state": "nope",
+   "at": "2026-12-09T10:29:17.719Z"
+  },
+  "lawog:16857": {
+   "state": "nope",
+   "at": "2026-12-09T10:54:32.297Z"
+  },
+  "lawog:20921": {
+   "state": "nope",
+   "at": "2026-12-09T10:54:37.614Z"
+  },
+  "lawog:3961": {
+   "state": "nope",
+   "at": "2026-12-09T10:54:58.113Z"
+  },
+  "lawog:18069": {
+   "state": "fav",
+   "at": "2026-12-09T10:55:01.098Z"
+  },
+  "lawog:1900": {
+   "state": "nope",
+   "at": "2026-12-09T10:55:09.412Z"
+  },
+  "lawog:3775": {
+   "state": "nope",
+   "at": "2026-12-09T10:55:09.412Z"
+  },
+  "weekend:OBGC202610291704128375761c5a83e": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "dibeo:2326198": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "immmo:1594978498": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "willhaben:1666099348": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "immoscout24:6afd8bd4c5e0202b0aff3393": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "immowelt:26NJYGAA9C7M": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:04.430Z"
+  },
+  "weekend:OBGC20260609162403477dfc3581eb3": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:25.466Z"
+  },
+  "dibeo:2264587": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:25.466Z"
+  },
+  "willhaben:1035196401": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:25.466Z"
+  },
+  "immoscout24:6a8fe57dbcc5ad5b52a6584f": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:25.466Z"
+  },
+  "immowelt:2685DR8MVLE9": {
+   "state": "nope",
+   "at": "2026-12-09T11:00:25.466Z"
+  },
+  "weekend:OBGC20260915132731289814272f639": {
+   "state": "later",
+   "at": "2026-12-09T11:01:03.438Z"
+  },
+  "willhaben:1529523662": {
+   "state": "later",
+   "at": "2026-12-09T11:01:03.438Z"
+  },
+  "weekend:OBGC202611101027532587d6644f297": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:16.325Z"
+  },
+  "dibeo:2337915": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:16.325Z"
+  },
+  "willhaben:1014317348": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:16.325Z"
+  },
+  "immoscout24:6b1349b1c699f864040fb7ee": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:16.325Z"
+  },
+  "immowelt:2678LHVP517W": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:16.325Z"
+  },
+  "weekend:OBGC20261008170646669293cfb4c52": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:20.442Z"
+  },
+  "willhaben:1771166902": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:20.442Z"
+  },
+  "weekend:OBGC20260827133448546297d1085a1": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "dibeo:2265357": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "immmo:1588152061": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "willhaben:2136443984": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "immoscout24:6ad1fd871b2d47d18b049c99": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "immowelt:268LHY6FGYC9": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:35.784Z"
+  },
+  "weekend:OBGC20260803082721928b9901050d4": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:46.710Z"
+  },
+  "willhaben:1084432385": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:46.710Z"
+  },
+  "weekend:OBGC2026082611213173575744d0b4d": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:51.880Z"
+  },
+  "willhaben:1264316763": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:51.880Z"
+  },
+  "immoscout24:6afc5036909f8343e983e4c3": {
+   "state": "nope",
+   "at": "2026-12-09T11:01:51.880Z"
+  },
+  "immmo:1594901826": {
+   "state": "later",
+   "at": "2026-12-09T11:02:16.982Z"
+  },
+  "immmo:1592260281": {
+   "state": "later",
+   "at": "2026-12-09T11:02:38.918Z"
+  },
+  "weekend:OBGC2026042711030822075df6daf4e": {
+   "state": "later",
+   "at": "2026-12-09T11:02:44.635Z"
+  },
+  "willhaben:1450922577": {
+   "state": "later",
+   "at": "2026-12-09T11:02:44.635Z"
+  },
+  "weekend:OBGC202604270951147204c8c1d9530": {
+   "state": "later",
+   "at": "2026-12-09T11:02:48.754Z"
+  },
+  "weekend:OBGC20260427094426550add30bc628": {
+   "state": "later",
+   "at": "2026-12-09T11:02:48.754Z"
+  },
+  "willhaben:778331123": {
+   "state": "later",
+   "at": "2026-12-09T11:02:48.754Z"
+  },
+  "willhaben:2125821920": {
+   "state": "later",
+   "at": "2026-12-09T11:02:48.754Z"
+  },
+  "weekend:OBGC2026061112030844596c56c93e9": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:05.888Z"
+  },
+  "willhaben:821521815": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:05.888Z"
+  },
+  "dibeo:2078988": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:18.503Z"
+  },
+  "immmo:1587835896": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:18.503Z"
+  },
+  "willhaben:2066905549": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:18.503Z"
+  },
+  "dibeo:2337069": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:23.172Z"
+  },
+  "willhaben:1175121944": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:23.172Z"
+  },
+  "immoscout24:6b1161e3cf7057c6a8d68dd8": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:23.172Z"
+  },
+  "immowelt:26P5ZZI42QJC": {
+   "state": "nope",
+   "at": "2026-12-09T11:03:23.172Z"
+  },
+  "willhaben:919541360": {
+   "state": "later",
+   "at": "2026-12-09T11:03:56.575Z"
+  },
+  "willhaben:1936337666": {
+   "state": "later",
+   "at": "2026-12-09T11:04:23.215Z"
+  },
+  "willhaben:1494578843": {
+   "state": "nope",
+   "at": "2026-12-09T11:05:00.804Z"
+  },
+  "willhaben:1989951772": {
+   "state": "fav",
+   "at": "2026-12-09T11:05:22.316Z"
+  },
+  "willhaben:1856734979": {
+   "state": "fav",
+   "at": "2026-12-09T11:05:22.316Z"
+  },
+  "willhaben:1106363565": {
+   "state": "nope",
+   "at": "2026-12-09T11:06:36.674Z"
+  },
+  "willhaben:1214941684": {
+   "state": "later",
+   "at": "2026-12-09T11:06:57.477Z"
+  },
+  "willhaben:2056738512": {
+   "state": "later",
+   "at": "2026-12-09T11:08:33.831Z"
+  },
+  "immoscout24:6b101bf174af05607cf3e30d": {
+   "state": "later",
+   "at": "2026-12-09T11:08:33.831Z"
+  },
+  "willhaben:1465475594": {
+   "state": "nope",
+   "at": "2026-12-09T11:08:43.182Z"
+  },
+  "willhaben:793517423": {
+   "state": "nope",
+   "at": "2026-12-09T11:09:16.835Z"
+  },
+  "willhaben:1780941968": {
+   "state": "nope",
+   "at": "2026-12-09T11:09:23.003Z"
+  },
+  "willhaben:2046212981": {
+   "state": "nope",
+   "at": "2026-12-09T11:09:34.574Z"
+  },
+  "willhaben:1568374229": {
+   "state": "fav",
+   "at": "2026-12-09T11:10:01.463Z"
+  },
+  "willhaben:1853183842": {
+   "state": "fav",
+   "at": "2026-12-09T11:43:45.886Z"
+  },
+  "willhaben:1770386652": {
+   "state": "nope",
+   "at": "2026-12-09T11:43:55.999Z"
+  },
+  "willhaben:1658742452": {
+   "state": "nope",
+   "at": "2026-12-09T11:43:59.966Z"
+  },
+  "willhaben:845111940": {
+   "state": "fav",
+   "at": "2026-12-09T11:44:30.817Z"
+  },
+  "willhaben:1949136600": {
+   "state": "nope",
+   "at": "2026-12-09T11:44:37.119Z"
+  },
+  "willhaben:1753477012": {
+   "state": "nope",
+   "at": "2026-12-09T11:45:07.875Z"
+  },
+  "willhaben:1350600407": {
+   "state": "fav",
+   "at": "2026-12-09T11:45:48.313Z"
+  },
+  "willhaben:834318756": {
+   "state": "fav",
+   "at": "2026-12-09T11:46:48.165Z"
+  },
+  "willhaben:1155103863": {
+   "state": "nope",
+   "at": "2026-12-09T11:47:15.992Z"
+  },
+  "willhaben:1032578997": {
+   "state": "nope",
+   "at": "2026-12-09T11:47:24.006Z"
+  },
+  "willhaben:1643467252": {
+   "state": "nope",
+   "at": "2026-12-09T11:47:48.513Z"
+  },
+  "willhaben:1195580330": {
+   "state": "nope",
+   "at": "2026-12-09T11:47:51.468Z"
+  },
+  "willhaben:1145586203": {
+   "state": "nope",
+   "at": "2026-12-09T11:47:53.022Z"
+  },
+  "willhaben:1803637964": {
+   "state": "nope",
+   "at": "2026-12-09T11:48:01.820Z"
+  },
+  "willhaben:2113245545": {
+   "state": "nope",
+   "at": "2026-12-09T11:48:05.121Z"
+  },
+  "willhaben:1192216696": {
+   "state": "nope",
+   "at": "2026-12-09T11:48:08.507Z"
+  },
+  "willhaben:1736955162": {
+   "state": "nope",
+   "at": "2026-12-09T11:48:11.142Z"
+  },
+  "willhaben:1355209969": {
+   "state": "nope",
+   "at": "2026-12-09T11:48:40.496Z"
+  },
+  "willhaben:868922719": {
+   "state": "fav",
+   "at": "2026-12-09T11:49:02.062Z"
+  },
+  "willhaben:1398401244": {
+   "state": "nope",
+   "at": "2026-12-09T11:49:04.565Z"
+  },
+  "willhaben:1315255518": {
+   "state": "fav",
+   "at": "2026-12-09T11:49:54.690Z"
+  },
+  "willhaben:1513307158": {
+   "state": "fav",
+   "at": "2026-12-09T11:49:57.725Z"
+  },
+  "willhaben:1658578838": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:00.092Z"
+  },
+  "willhaben:928302713": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:02.108Z"
+  },
+  "willhaben:1606447927": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:03.525Z"
+  },
+  "willhaben:1312191828": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:12.191Z"
+  },
+  "willhaben:1668694631": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:15.796Z"
+  },
+  "willhaben:1541523416": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:19.093Z"
+  },
+  "willhaben:1904159280": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:24.447Z"
+  },
+  "willhaben:941248260": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:29.461Z"
+  },
+  "willhaben:909963990": {
+   "state": "nope",
+   "at": "2026-12-09T11:50:33.046Z"
+  },
+  "immoscout24:6a2003c56e1cc215dcd077d0": {
+   "state": "later",
+   "at": "2026-12-09T11:50:45.020Z"
+  },
+  "immoscout24:6b180026616bb33c4e09d424": {
+   "state": "later",
+   "at": "2026-12-09T11:50:59.964Z"
+  },
+  "immoscout24:6ad0378f950748c68570e7ff": {
+   "state": "later",
+   "at": "2026-12-09T11:51:06.498Z"
+  },
+  "immoscout24:6a5d1542748a5e0dcfae043c": {
+   "state": "nope",
+   "at": "2026-12-09T11:51:10.563Z"
+  },
+  "immoscout24:6afdcaae97b2be59892a13aa": {
+   "state": "nope",
+   "at": "2026-12-09T11:51:18.791Z"
+  },
+  "immoscout24:6a4e9664ad4410cb56f7e2a3": {
+   "state": "nope",
+   "at": "2026-12-09T11:51:22.144Z"
+  }
+ },
+ "seenUntil": "2026-12-09T10:15:50+00:00",
+ "filters": {
+  "values": {
+   "maxRent": 800,
+   "maxDistanceKm": 25,
+   "roomOptions": [
+    "2",
+    "2.5",
+    "3",
+    "unknown"
+   ],
+   "requiredFeatures": [],
+   "sort": "newest"
+  },
+  "at": ""
+ }
+}
