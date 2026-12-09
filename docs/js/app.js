@@ -201,7 +201,7 @@ class App {
 
   #refresh() {
     const visible = applyFilters(this.flats, this.filters, this.markStore);
-    this.filterPanel.render(this.filters, countByCollection(this.flats, this.filters, this.markStore));
+    this.filterPanel.render(this.filters, countByCollection(this.flats, this.filters, this.markStore), this.flats);
     this.listView.update(visible, this.filters);
     this.mapView.update(visible);
     this.swipeView.update(swipeQueue(this.flats, this.filters, this.markStore), this.filters);

@@ -86,6 +86,15 @@ class MatchingTest(unittest.TestCase):
         self.assertFalse(notify.matches(record(warm_rent=690, rooms=3.0), {**filters, "roomOptions": ["2"]}))
         self.assertFalse(notify.matches(record(warm_rent=690), {**filters, "requiredFeatures": ["has_parking"]}))
 
+    def test_empty_district_and_place_lists_allow_everything(self):
+        filters = {**notify.load_filters("missing.json"), "maxRent": 900}
+        flat = record(district="Grieskirchen", place="Bad Schallerbach")
+        self.assertTrue(notify.matches(flat, filters))
+        self.assertTrue(notify.matches(flat, {**filters, "districts": ["Grieskirchen"]}))
+        self.assertFalse(notify.matches(flat, {**filters, "districts": ["Wels"]}))
+        self.assertTrue(notify.matches(flat, {**filters, "places": ["Bad Schallerbach", "Wels"]}))
+        self.assertFalse(notify.matches(flat, {**filters, "places": ["Wels"]}))
+
     def test_reads_filters_from_sync_state(self):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
             json.dump({"filters": {"values": {"maxRent": 650, "sort": "price"}, "at": EARLIER}}, handle)

@@ -5,7 +5,7 @@ import logging
 import sys
 from typing import Callable, Dict, List
 
-from scraper import config, dedup, notify, store
+from scraper import config, dedup, notify, places, store
 from scraper.geo import GeoService
 from scraper.http_client import HttpClient, PageCache
 from scraper.models import Listing
@@ -64,6 +64,7 @@ def run() -> int:
         "sources": source_status,
         "listings": store.merge(previous, scraped, healthy, run_at),
     }
+    places.assign(document["listings"])
     dedup.assign_groups(document["listings"])
     fresh = notify.fresh_flats(document["listings"], run_at)
     notify.save_fresh_flats(run_at, fresh)

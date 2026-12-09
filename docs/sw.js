@@ -1,4 +1,4 @@
-const CACHE_NAME = "wohnung-shell-v17";
+const CACHE_NAME = "wohnung-shell-v18";
 const DATA_PATH = "data/listings.json";
 const SHELL_FILES = [
   "./",
@@ -11,6 +11,7 @@ const SHELL_FILES = [
   "js/celebrate.js",
   "js/data.js",
   "js/dom.js",
+  "js/area-options.js",
   "js/filter-panel.js",
   "js/filters.js",
   "js/format.js",

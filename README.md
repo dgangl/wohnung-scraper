@@ -1,6 +1,6 @@
 # Wohnungen Wels
 
-Sucht alle 15 Minuten (6 bis 23 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
+Sucht alle 15 Minuten (6 bis 23 Uhr) Mietwohnungen in den Bezirken Wels, Wels-Land und Grieskirchen (u. a. Bad Schallerbach) auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App (filterbar nach Bezirk und Ort), die sich am iPhone wie eine App installieren lässt.
 
 - **Kriterien:** 2–3 Zimmer, 30–65 m², gesammelt bis 900 € warm (in der App filterbar, Standard 800 €).
 - **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.

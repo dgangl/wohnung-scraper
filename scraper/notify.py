@@ -67,6 +67,10 @@ def matches(record: dict, filters: dict) -> bool:
         return False
     if _room_option(record.get("rooms")) not in filters["roomOptions"]:
         return False
+    if filters["districts"] and record.get("district") not in filters["districts"]:
+        return False
+    if filters["places"] and record.get("place") not in filters["places"]:
+        return False
     return all(record.get(field) is True for field in filters["requiredFeatures"])
 
 

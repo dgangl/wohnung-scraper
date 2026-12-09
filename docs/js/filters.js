@@ -1,8 +1,9 @@
+import { OTHER_DISTRICT } from "./area-options.js";
 import { MARK } from "./marks.js";
 
 const FILTER_STORAGE_KEY = "wohnung.filters.v1";
 const FILTER_UPDATED_STORAGE_KEY = "wohnung.filtersUpdatedAt.v1";
-const SYNCED_FILTER_FIELDS = ["maxRent", "maxDistanceKm", "roomOptions", "requiredFeatures", "sort"];
+const SYNCED_FILTER_FIELDS = ["maxRent", "maxDistanceKm", "roomOptions", "requiredFeatures", "districts", "places", "sort"];
 
 export const COLLECTION = Object.freeze({
   OPEN: "open",
@@ -34,6 +35,9 @@ export const DEFAULT_FILTERS = Object.freeze({
   maxDistanceKm: 25,
   roomOptions: ["2", "2.5", "3", "unknown"],
   requiredFeatures: [],
+  // Empty means every district and every place.
+  districts: [],
+  places: [],
   sort: "newest",
 });
 
@@ -117,6 +121,8 @@ function matchesCriteria(flat, filters) {
   if (listing.warm_rent != null && listing.warm_rent > filters.maxRent) return false;
   if (listing.distance_km != null && listing.distance_km > filters.maxDistanceKm) return false;
   if (!filters.roomOptions.includes(roomOptionOf(listing.rooms))) return false;
+  if (filters.districts.length && !filters.districts.includes(listing.district || OTHER_DISTRICT)) return false;
+  if (filters.places.length && !filters.places.includes(listing.place)) return false;
   return filters.requiredFeatures.every((field) => listing[field] === true);
 }
 

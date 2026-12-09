@@ -7,7 +7,7 @@ import logging
 import re
 from typing import Dict, Iterator, List, Optional
 
-from scraper import config
+from scraper import config, places
 from scraper.http_client import HttpClient
 from scraper.images import is_plan, set_gallery
 from scraper.models import Listing
@@ -32,7 +32,7 @@ _EQUIPMENT_FEATURES = {"cellar": "has_storage", "parking": "has_parking"}
 
 def scrape(http: HttpClient) -> List[Listing]:
     listings: Dict[str, Listing] = {}
-    for postcode in config.WELS_POSTCODES:
+    for postcode in places.all_postcodes():
         search_url = SEARCH_URL.format(postcode=postcode)
         for page in range(config.MAX_PAGES_PER_SEARCH):
             items = list(search_items(http.get_html(search_url if page == 0 else f"{search_url}?page={page}")))
@@ -77,13 +77,14 @@ def _has_next_page(items: List[dict]) -> bool:
     return len(items) >= 25
 
 
-def _is_in_wels(location: dict) -> bool:
-    return "wels" in (location.get("district") or "").lower()
+def _is_in_search_area(location: dict) -> bool:
+    district = (location.get("district") or "").lower()
+    return any(name.split("-")[0].lower() in district for name in config.DISTRICT_POSTCODES)
 
 
 def from_search_item(item: dict) -> Optional[Listing]:
     location = item.get("location") or {}
-    if item.get("legalForm") != "MIETE" or not _is_in_wels(location):
+    if item.get("legalForm") != "MIETE" or not _is_in_search_area(location):
         return None
     listing = Listing(
         source=SOURCE,
