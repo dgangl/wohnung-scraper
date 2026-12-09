@@ -1,4 +1,4 @@
-const CACHE_NAME = "wohnung-shell-v13";
+const CACHE_NAME = "wohnung-shell-v14";
 const DATA_PATH = "data/listings.json";
 const SHELL_FILES = [
   "./",
@@ -44,7 +44,8 @@ self.addEventListener("activate", (event) => {
 async function networkFirst(request) {
   const cache = await caches.open(CACHE_NAME);
   try {
-    const response = await fetch(request);
+    // GitHub Pages lets browsers reuse files for 10 minutes; revalidate so a new version shows on next open.
+    const response = await fetch(request, { cache: "no-cache" });
     if (response.ok) cache.put(request, response.clone());
     return response;
   } catch (error) {
