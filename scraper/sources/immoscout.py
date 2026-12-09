@@ -91,7 +91,7 @@ def _from_hit(hit: dict) -> Optional[Listing]:
 
 
 def _enrich_from_detail(http: HttpClient, listing: Listing) -> None:
-    html = http.get_html(listing.url)
+    html = http.get_detail_html(listing.url)
     if not html:
         listing.rent_without_heating = listing.warm_rent
         listing.warm_rent = None

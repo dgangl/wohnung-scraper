@@ -3,12 +3,13 @@ import { $, $$ } from "./dom.js";
 import { loadListings } from "./data.js";
 import { FilterPanel } from "./filter-panel.js";
 import { GalleryViewer } from "./gallery.js";
-import { FilterStore, applyFilters, countByCollection, swipeQueue } from "./filters.js";
+import { COLLECTION, FilterStore, applyFilters, countByCollection, swipeQueue } from "./filters.js";
 import * as format from "./format.js";
 import { ListView } from "./list-view.js";
 import { MapView } from "./map-view.js";
 import { MARK, MarkStore } from "./marks.js";
 import { withViewTransition } from "./motion.js";
+import { PUSH_STATUS, PushNotifications } from "./push.js";
 import { SwipeView } from "./swipe-view.js";
 import { GitHubSync } from "./sync.js";
 import { SyncDialog } from "./sync-dialog.js";
@@ -18,6 +19,17 @@ const VIEW_STORAGE_KEY = "wohnung.view.v1";
 const PHONE_QUERY = window.matchMedia("(max-width: 899px)");
 const RELOAD_AFTER_MS = 10 * 60_000;
 const TOAST_MS = 2600;
+
+const LINK_TO_FLAT = "flat=";
+const LINK_TO_NEW = "neu";
+
+const PUSH_LABELS = {
+  [PUSH_STATUS.NEEDS_INSTALL]: "Benachrichtigungen: erst App installieren",
+  [PUSH_STATUS.DENIED]: "Benachrichtigungen blockiert",
+  [PUSH_STATUS.OFF]: "Benachrichtigungen einschalten",
+  [PUSH_STATUS.BUSY]: "Benachrichtigungen werden eingerichtet",
+  [PUSH_STATUS.ON]: "Benachrichtigungen ausschalten",
+};
 
 const MARK_MESSAGES = {
   [MARK.FAVOURITE]: "Gemerkt",
@@ -30,6 +42,7 @@ class App {
     this.markStore = new MarkStore();
     this.filterStore = new FilterStore();
     this.sync = new GitHubSync(this.markStore, this.filterStore);
+    this.push = new PushNotifications(this.sync);
     this.flats = [];
     this.loadedAt = 0;
     this.toastTimer = null;
@@ -37,7 +50,7 @@ class App {
 
   async start() {
     this.#bindStaticControls();
-    new SyncDialog({
+    this.syncDialog = new SyncDialog({
       sync: this.sync,
       dialog: $("#sync-dialog"),
       openButton: $("#open-sync"),
@@ -60,6 +73,80 @@ class App {
     this.#setView(this.#initialView());
     this.sync.pull();
     this.#registerServiceWorker();
+    this.#bindPush();
+    this.#openLink();
+    window.addEventListener("hashchange", () => this.#openLink());
+  }
+
+  #bindPush() {
+    const button = $("#toggle-push");
+    this.push.addEventListener("status", ({ detail }) => {
+      button.hidden = detail.status === PUSH_STATUS.UNSUPPORTED;
+      button.disabled = detail.status === PUSH_STATUS.BUSY;
+      button.dataset.status = detail.status;
+      button.setAttribute("aria-pressed", String(detail.status === PUSH_STATUS.ON));
+      button.title = PUSH_LABELS[detail.status] ?? "";
+      $("#push-label").textContent = button.title;
+    });
+    button.addEventListener("click", () => this.#togglePush());
+    this.push.refresh().catch((error) => this.#toast(`Benachrichtigungen: ${error.message}`));
+  }
+
+  async #togglePush() {
+    switch (this.push.status) {
+      case PUSH_STATUS.NEEDS_INSTALL:
+        this.#toast("Erst über Teilen → „Zum Home-Bildschirm“ installieren, dann dort einschalten.");
+        return;
+      case PUSH_STATUS.DENIED:
+        this.#toast("Benachrichtigungen sind in den iPhone-Einstellungen für diese App ausgeschaltet.");
+        return;
+      case PUSH_STATUS.ON:
+        await this.#runPushAction(() => this.push.disable(), "Benachrichtigungen aus");
+        return;
+      default:
+        if (!this.sync.isConfigured()) {
+          this.#toast("Benachrichtigungen brauchen den GitHub-Sync. Bitte zuerst verbinden.");
+          this.syncDialog.open();
+          return;
+        }
+        await this.#runPushAction(() => this.push.enable(), "Benachrichtigungen an");
+    }
+  }
+
+  async #runPushAction(action, successMessage) {
+    try {
+      const done = await action();
+      if (done !== false) this.#toast(successMessage);
+    } catch (error) {
+      this.#toast(`Benachrichtigungen: ${error.message}`);
+    }
+  }
+
+  /** Links from notifications: #flat=<listing key> opens that flat, #neu the new ones. */
+  #openLink() {
+    const target = decodeURIComponent(window.location.hash.slice(1));
+    if (!target || !this.flats.length) return;
+    history.replaceState(null, "", window.location.pathname + window.location.search);
+    if (target === LINK_TO_NEW) {
+      this.#setView(VIEW.LIST);
+      this.#changeFilters({ ...this.filters, collection: COLLECTION.NEW });
+      return;
+    }
+    if (!target.startsWith(LINK_TO_FLAT)) return;
+    const key = target.slice(LINK_TO_FLAT.length);
+    const flat = this.flats.find((candidate) => candidate.keys.includes(key));
+    if (!flat) {
+      this.#toast("Diese Wohnung ist nicht mehr online.");
+      return;
+    }
+    this.#setView(VIEW.LIST);
+    const collection = flat.active && this.markStore.stateOf(flat) === null ? COLLECTION.OPEN : this.filters.collection;
+    this.#changeFilters({ ...this.filters, collection });
+    if (!applyFilters(this.flats, this.filters, this.markStore).includes(flat)) {
+      this.#toast("Diese Wohnung liegt außerhalb deiner Filter.");
+      return;
+    }
+    requestAnimationFrame(() => this.#select(flat.id));
   }
 
   async #reload() {

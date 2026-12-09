@@ -53,7 +53,7 @@ def scrape(http: HttpClient) -> List[Listing]:
                 break
     log.info("immmo: %d candidates", len(listings))
     for listing in listings.values():
-        html = http.get_html(listing.url) if listing.url.startswith(DETAIL_PREFIX) else None
+        html = http.get_detail_html(listing.url) if listing.url.startswith(DETAIL_PREFIX) else None
         if html:
             apply_detail_page(listing, html)
     return list(listings.values())

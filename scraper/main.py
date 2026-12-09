@@ -1,13 +1,13 @@
 """Entry point: python -m scraper.main"""
 
+import copy
 import logging
-import re
 import sys
 from typing import Callable, Dict, List
 
-from scraper import config, store
+from scraper import config, dedup, notify, store
 from scraper.geo import GeoService
-from scraper.http_client import HttpClient
+from scraper.http_client import HttpClient, PageCache
 from scraper.models import Listing
 from scraper.sources import dibeo, immmo, immoscout, immowelt, lawog, weekend, willhaben
 from scraper.sources.common import discard_implausible_costs, infer_rooms, passes_final_filter
@@ -27,7 +27,7 @@ SOURCES: Dict[str, Callable[[HttpClient], List[Listing]]] = {
 
 def run() -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-    http = HttpClient()
+    http = HttpClient(page_cache=PageCache(config.PAGE_CACHE_DIR, config.DETAIL_PAGE_MAX_AGE_HOURS * 3600))
     geo = GeoService(http)
     run_at = store.now_iso()
 
@@ -50,6 +50,8 @@ def run() -> int:
 
     geo.save()
     previous = store.load()
+    # merge() and assign_groups() update the old records in place; keep the stored state for comparison.
+    stored = copy.deepcopy(previous)
     healthy = {name for name, status in source_status.items() if status["ok"]}
     document = {
         "updated_at": run_at,
@@ -62,9 +64,15 @@ def run() -> int:
         "sources": source_status,
         "listings": store.merge(previous, scraped, healthy, run_at),
     }
-    store.save(document)
+    dedup.assign_groups(document["listings"])
+    fresh = notify.fresh_flats(document["listings"], run_at)
+    notify.save_fresh_flats(run_at, fresh)
     active = sum(1 for item in document["listings"] if item["active"])
-    log.info("saved %d listings (%d active)", len(document["listings"]), active)
+    if store.has_real_changes(stored, document) or store.is_older_than(stored, run_at, config.REFRESH_DATA_AFTER_HOURS):
+        store.save(document)
+        log.info("saved %d listings (%d active, %d new flats)", len(document["listings"]), active, len(fresh))
+    else:
+        log.info("no changes in %d listings, data file kept", len(document["listings"]))
     return 0 if healthy else 1
 
 
@@ -78,15 +86,8 @@ def _to_record(listing: Listing, geo: GeoService) -> dict:
     )
     known_costs = [cost for cost in (listing.deposit, listing.commission) if cost is not None]
     record["upfront_cost"] = round(sum(known_costs), 2) if known_costs else None
-    record["dedup_key"] = _dedup_key(listing)
+    record["dedup_key"] = dedup.title_key(record)
     return record
-
-
-def _dedup_key(listing: Listing) -> str:
-    """Same flat on several portals: same postcode, size and the first title words."""
-    area = round(listing.area_m2) if listing.area_m2 else "?"
-    words = re.findall(r"[a-zäöüß0-9]{3,}", listing.title.lower())[:3]
-    return f"{listing.zip_code or '?'}|{area}|{' '.join(words)}"
 
 
 if __name__ == "__main__":

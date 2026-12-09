@@ -73,7 +73,7 @@ export class SwipeView {
     if (!current) {
       render(this.element, html`<div class="swipe-empty">
         <p class="empty-title">Alles durchgesehen</p>
-        <p>Der nächste Suchlauf ist um 7, 13 oder 19 Uhr. Favoriten findest du in der Merkliste.</p>
+        <p>Die Portale werden alle 15 Minuten durchsucht. Favoriten findest du in der Merkliste.</p>
         ${this.history.length ? html`<button type="button" class="button" data-undo>Letzte Entscheidung zurücknehmen</button>` : ""}
       </div>`);
       return;

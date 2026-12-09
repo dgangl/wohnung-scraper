@@ -53,6 +53,26 @@ MAX_PAGES_PER_SEARCH = 10
 REQUEST_DELAY_SECONDS = 1.0
 
 DATA_FILE = "docs/data/listings.json"
+# The scrape runs every 15 minutes. Detail pages are reused for this long, so a run mostly
+# reads search pages and only opens listings it has not seen recently.
+PAGE_CACHE_DIR = ".cache/pages"
+DETAIL_PAGE_MAX_AGE_HOURS = 6
+# Without real changes (new, gone, price) the data file is rewritten only this often,
+# which keeps the commit history small.
+REFRESH_DATA_AFTER_HOURS = 2
+
+FRESH_FLATS_FILE = ".cache/fresh-flats.json"
+SYNC_STATE_FILE = "state/sync.json"
+PUSH_STATE_FILE = "state/push.json"
+# Same as DEFAULT_FILTERS in docs/js/filters.js; used until the app has synced its filters.
+DEFAULT_NOTIFY_FILTERS = {
+    "maxRent": 800,
+    "maxDistanceKm": 25,
+    "roomOptions": ["2", "2.5", "3", "unknown"],
+    "requiredFeatures": [],
+}
+# More new flats than this in one run are announced as one summary.
+MAX_SINGLE_NOTIFICATIONS = 3
 GEO_CACHE_FILE = "docs/data/geo-cache.json"
 # Listings unseen for this many days are dropped from the data file.
 DROP_INACTIVE_AFTER_DAYS = 45

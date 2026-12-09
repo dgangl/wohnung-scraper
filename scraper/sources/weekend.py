@@ -45,7 +45,7 @@ def scrape(http: HttpClient) -> List[Listing]:
                 break
     log.info("weekend: %d candidates", len(listings))
     for listing in listings.values():
-        html = http.get_html(listing.url)
+        html = http.get_detail_html(listing.url)
         if html:
             apply_detail_page(listing, html)
     return list(listings.values())

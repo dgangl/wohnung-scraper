@@ -97,7 +97,7 @@ def _apply_coordinates(listing: Listing, coordinates: Optional[str], radius: Opt
 
 
 def _enrich_from_detail(http: HttpClient, listing: Listing) -> None:
-    data = _next_data(http.get_html(listing.url))
+    data = _next_data(http.get_detail_html(listing.url))
     if not data:
         finalize_warm_rent(listing)
         return

@@ -298,6 +298,25 @@ svg {
   transform: scale(0.92);
 }
 
+.push-button[aria-pressed="true"] {
+  background: var(--honey-wash);
+  color: var(--honey-ink);
+}
+
+.push-button[aria-pressed="true"] svg path {
+  fill: currentColor;
+  fill-opacity: 0.22;
+}
+
+.push-button[data-status="needs-install"],
+.push-button[data-status="denied"] {
+  color: var(--ink-2);
+}
+
+.push-button:disabled {
+  opacity: 0.6;
+}
+
 #mark-all-seen {
   padding: 0;
 }

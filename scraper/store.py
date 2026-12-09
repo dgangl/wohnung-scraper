@@ -46,6 +46,23 @@ def merge(previous: dict, scraped: Iterable[dict], healthy_sources: Set[str], ru
     return sorted(merged.values(), key=lambda item: item["first_seen"], reverse=True)
 
 
+def has_real_changes(previous: dict, current: dict) -> bool:
+    """True when anything but the run timestamps differs."""
+    return _comparable(previous) != _comparable(current)
+
+
+def is_older_than(document: dict, run_at: str, hours: float) -> bool:
+    updated_at = document.get("updated_at")
+    if not updated_at:
+        return True
+    return datetime.fromisoformat(run_at) - datetime.fromisoformat(updated_at) >= timedelta(hours=hours)
+
+
+def _comparable(document: dict) -> dict:
+    listings = [{key: value for key, value in item.items() if key != "last_seen"} for item in document.get("listings", [])]
+    return {**{key: value for key, value in document.items() if key != "updated_at"}, "listings": listings}
+
+
 def save(document: dict, path: str = config.DATA_FILE) -> None:
     os.makedirs(os.path.dirname(path), exist_ok=True)
     temporary = f"{path}.tmp"

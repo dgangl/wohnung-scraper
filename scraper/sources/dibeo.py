@@ -44,7 +44,7 @@ def scrape(http: HttpClient) -> List[Listing]:
                 break
     log.info("dibeo: %d candidates", len(listings))
     for listing in listings.values():
-        real_estate = detail_real_estate(http.get_html(listing.url))
+        real_estate = detail_real_estate(http.get_detail_html(listing.url))
         if real_estate:
             apply_detail(listing, real_estate)
     return list(listings.values())

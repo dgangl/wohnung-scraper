@@ -2,8 +2,14 @@ name: Wohnungen suchen
 
 on:
   schedule:
-    - cron: "0 6,12,18 * * *"
+    # Every 15 minutes from 6/7 to 23 Uhr Austrian time (cron runs in UTC).
+    - cron: "*/15 5-21 * * *"
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: "Nur eine Test-Benachrichtigung an alle Geräte senden"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -14,6 +20,7 @@ concurrency:
 
 jobs:
   scrape:
+    if: ${{ !inputs.test_push }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -27,6 +34,13 @@ jobs:
       - run: pip install -r requirements.txt
 
       - run: python -m unittest discover -s tests
+
+      - name: Restore detail page cache
+        uses: actions/cache@v5
+        with:
+          path: .cache/pages
+          key: pages-${{ github.run_id }}
+          restore-keys: pages-
 
       - run: python -m scraper.main
 
@@ -42,3 +56,41 @@ jobs:
           git commit -m "Wohnungen aktualisiert $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Send push notifications
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_DECRYPT_KEY: ${{ secrets.PUSH_DECRYPT_KEY }}
+        run: |
+          git pull --quiet origin "${GITHUB_REF_NAME}"
+          python -m scraper.notify
+
+      - name: Forget unsubscribed devices
+        run: |
+          git add state/push.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Abgemeldete Geräte entfernt"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  test-push:
+    if: ${{ inputs.test_push }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Send test notification
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_DECRYPT_KEY: ${{ secrets.PUSH_DECRYPT_KEY }}
+        run: python -m scraper.notify --test

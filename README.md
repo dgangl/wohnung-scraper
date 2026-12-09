@@ -1,6 +1,6 @@
 # Wohnungen Wels
 
-Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
+Sucht alle 15 Minuten (6 bis 23 Uhr) Mietwohnungen in Wels und Wels-Land auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App, die sich am iPhone wie eine App installieren lässt.
 
 - **Kriterien:** 2–3 Zimmer, 30–65 m², gesammelt bis 900 € warm (in der App filterbar, Standard 800 €).
 - **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.
@@ -24,11 +24,13 @@ Sucht dreimal täglich (7, 13 und 19 Uhr) Mietwohnungen in Wels und Wels-Land au
 
 2. **GitHub Pages einschalten:** Repo → Settings → Pages → Source „Deploy from a branch“, Branch `main`, Ordner `/docs`. Die App ist dann unter `https://<dein-name>.github.io/wohnung-scraper/` erreichbar.
 
-3. **Ersten Lauf starten:** Repo → Actions → „Wohnungen suchen“ → „Run workflow“. Danach läuft er automatisch um 6, 12 und 18 Uhr UTC (7, 13, 19 Uhr Winterzeit). GitHub startet geplante Läufe manchmal ein paar Minuten später.
+3. **Ersten Lauf starten:** Repo → Actions → „Wohnungen suchen“ → „Run workflow“. Danach läuft er automatisch alle 15 Minuten von 5 bis 21:45 Uhr UTC. GitHub startet geplante Läufe manchmal ein paar Minuten später. Detailseiten werden 6 Stunden zwischengespeichert, ein Lauf liest also meist nur die Suchseiten.
 
 4. **Aufs iPhone:** die Pages-Adresse in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 
 5. **Sync einschalten (auf jedem Gerät):** in der App oben „Sync aus“ antippen. Einen [fein-granularen Token](https://github.com/settings/personal-access-tokens/new) erstellen: nur dieses Repo, Berechtigung „Contents: Read and write“, und einfügen. Der Token bleibt nur auf dem jeweiligen Gerät.
+
+6. **Push-Benachrichtigungen (optional):** einmalig zwei Schlüssel als Repo-Secrets anlegen (`VAPID_PRIVATE_KEY`, `PUSH_DECRYPT_KEY`; die passenden öffentlichen Schlüssel stehen in `docs/js/push.js`). Dann in der installierten App auf die Glocke tippen (Sync muss verbunden sein). Sobald ein Lauf eine neue Wohnung findet, die zu deinen Filtern passt, kommt eine Nachricht; ab vier neuen gleichzeitig eine Sammelnachricht. Die Geräte-Anmeldung liegt verschlüsselt in `state/push.json`. Testen: Actions → „Wohnungen suchen“ → „Run workflow“ mit „Nur eine Test-Benachrichtigung“.
 
 ## Lokal ausführen
 
