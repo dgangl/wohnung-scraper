@@ -73,13 +73,17 @@
         <li>Auf GitHub einen <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">fein-granularen Token</a> erstellen: nur dieses Repo, Berechtigung „Contents: Read and write“.</li>
         <li>Token unten einfügen. Er bleibt nur auf diesem Gerät gespeichert.</li>
       </ol>
-      <div class="field-row">
-        <label>Besitzer<input name="owner" autocomplete="off" required spellcheck="false"></label>
-        <label>Repo<input name="repo" autocomplete="off" required spellcheck="false"></label>
-        <label>Branch<input name="branch" autocomplete="off" value="main" spellcheck="false"></label>
-      </div>
+      <details class="sync-repository" id="sync-repository">
+        <summary>Repository <span id="sync-repository-summary"></span></summary>
+        <div class="field-row">
+          <label>Besitzer<input name="owner" autocomplete="off" required spellcheck="false"></label>
+          <label>Repo<input name="repo" autocomplete="off" required spellcheck="false"></label>
+          <label>Branch<input name="branch" autocomplete="off" value="main" spellcheck="false"></label>
+        </div>
+      </details>
       <label>Token<input name="token" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" required spellcheck="false" placeholder="github_pat_…"></label>
       <p class="sync-error" id="sync-error" role="alert"></p>
+      <p class="sync-version" id="sync-version"></p>
       <div class="dialog-actions">
         <button type="button" class="button button-quiet" id="sync-disconnect">Trennen</button>
         <span class="spacer"></span>

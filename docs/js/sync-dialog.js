@@ -12,6 +12,9 @@ function tokenProblem(token) {
   return `Der Token ist unvollständig (${token.length} statt ${FINE_GRAINED_TOKEN_LENGTH} Zeichen). Bitte erneut kopieren und einfügen.`;
 }
 
+// Matches CACHE_NAME in sw.js ("wohnung-shell-v14"), whose suffix is the app version.
+const APP_CACHE_PREFIX = "wohnung-shell-";
+
 const STATUS_LABELS = {
   [SYNC_STATUS.OFF]: "Sync aus",
   [SYNC_STATUS.IDLE]: "Synchronisiert",
@@ -44,6 +47,10 @@ export class SyncDialog {
     fields.token.value = "";
     fields.token.required = !this.sync.isConfigured();
     this.errorElement.textContent = this.sync.lastError;
+    const repositoryDetails = this.dialog.querySelector("#sync-repository");
+    repositoryDetails.open = !fields.owner.value || !fields.repo.value;
+    this.dialog.querySelector("#sync-repository-summary").textContent = `${fields.owner.value}/${fields.repo.value}`;
+    this.#showVersion();
     this.dialog.showModal();
   }
 
@@ -69,6 +76,13 @@ export class SyncDialog {
     }
     await this.sync.push();
     this.dialog.close();
+  }
+
+  async #showVersion() {
+    const versionElement = this.dialog.querySelector("#sync-version");
+    if (!("caches" in window)) return;
+    const [cacheName] = (await caches.keys()).filter((name) => name.startsWith(APP_CACHE_PREFIX));
+    versionElement.textContent = cacheName ? `App-Version ${cacheName.slice(APP_CACHE_PREFIX.length)}` : "";
   }
 
   #disconnect() {
