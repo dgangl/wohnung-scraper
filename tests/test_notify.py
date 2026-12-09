@@ -110,6 +110,19 @@ class MessageTest(unittest.TestCase):
         self.assertTrue(message["body"].endswith("und 2 weitere"))
 
 
+class VapidTest(unittest.TestCase):
+    def test_subject_is_accepted_by_py_vapid(self):
+        from cryptography.hazmat.primitives.asymmetric import ec
+        from py_vapid import Vapid02
+
+        subject = notify._vapid_subject("https://dgangl.github.io/wohnung-scraper/")
+        self.assertEqual(subject, "https://dgangl.github.io")
+        vapid = Vapid02()
+        vapid.private_key = ec.generate_private_key(ec.SECP256R1())
+        headers = vapid.sign({"sub": subject, "aud": "https://web.push.apple.com"})
+        self.assertIn("vapid", headers["Authorization"])
+
+
 class SealedSubscriptionTest(unittest.TestCase):
     def test_opens_what_the_app_seals(self):
         private_key = rsa.generate_private_key(public_exponent=65537, key_size=2048)

@@ -13,6 +13,7 @@ import sys
 import time
 from collections import defaultdict
 from typing import Dict, List, Optional, Tuple
+from urllib.parse import urlsplit
 
 import requests
 
@@ -111,7 +112,7 @@ def deliver(messages: List[dict], devices: Dict[str, dict], keys: Tuple[str, str
                     subscription_info=subscription,
                     data=json.dumps(message, ensure_ascii=False),
                     vapid_private_key=vapid_key,
-                    vapid_claims={"sub": site_url.rstrip("/")},
+                    vapid_claims={"sub": _vapid_subject(site_url)},
                     ttl=PUSH_TTL_SECONDS,
                     headers={"Urgency": "high"},
                 )
@@ -172,6 +173,12 @@ def _wait_until_published(site_url: str, run_at: Optional[str]) -> None:
             log.warning("checking GitHub Pages failed: %s", error)
         time.sleep(PAGES_POLL_SECONDS)
     log.warning("GitHub Pages not updated after %d s, sending anyway", PAGES_WAIT_SECONDS)
+
+
+def _vapid_subject(site_url: str) -> str:
+    """Push services want a contact URL; py_vapid only accepts a bare https origin."""
+    parts = urlsplit(site_url)
+    return f"{parts.scheme}://{parts.netloc}"
 
 
 def _site_url() -> Optional[str]:
