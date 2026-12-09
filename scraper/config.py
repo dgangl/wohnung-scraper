@@ -86,6 +86,14 @@ DETAIL_PAGE_MAX_AGE_HOURS = 6
 # which keeps the commit history small.
 REFRESH_DATA_AFTER_HOURS = 2
 
+# Each workflow run starts the next one, because GitHub's own scheduler skips runs for hours.
+SCRAPE_INTERVAL_MINUTES = 15
+SCRAPE_TIMEZONE = "Europe/Vienna"
+SCRAPE_FIRST_HOUR = 6
+SCRAPE_LAST_HOUR = 22
+# A GitHub Actions job may run 6 hours; the night wait is split into hops shorter than that.
+MAX_WAIT_SECONDS = 5 * 3600 + 30 * 60
+
 FRESH_FLATS_FILE = ".cache/fresh-flats.json"
 SYNC_STATE_FILE = "state/sync.json"
 PUSH_STATE_FILE = "state/push.json"

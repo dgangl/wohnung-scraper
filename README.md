@@ -24,7 +24,7 @@ Sucht alle 15 Minuten (6 bis 23 Uhr) Mietwohnungen in den Bezirken Wels, Wels-La
 
 2. **GitHub Pages einschalten:** Repo → Settings → Pages → Source „Deploy from a branch“, Branch `main`, Ordner `/docs`. Die App ist dann unter `https://<dein-name>.github.io/wohnung-scraper/` erreichbar.
 
-3. **Ersten Lauf starten:** Repo → Actions → „Wohnungen suchen“ → „Run workflow“. Danach läuft er automatisch alle 15 Minuten von 5 bis 21:45 Uhr UTC. GitHub startet geplante Läufe manchmal ein paar Minuten später. Detailseiten werden 6 Stunden zwischengespeichert, ein Lauf liest also meist nur die Suchseiten.
+3. **Ersten Lauf starten:** Repo → Actions → „Wohnungen suchen“ → „Run workflow“. Danach startet jeder Lauf selbst den nächsten, 15 Minuten nach seinem Beginn, von 6 bis 23 Uhr österreichischer Zeit; nachts wartet die Kette bis 6 Uhr. GitHubs eigener Zeitplaner lässt Läufe oft stundenlang aus und dient nur als Reserve, falls die Kette einmal reißt. Detailseiten werden 6 Stunden zwischengespeichert, ein Lauf liest also meist nur die Suchseiten.
 
 4. **Aufs iPhone:** die Pages-Adresse in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 

@@ -1,10 +1,10 @@
 name: Wohnungen suchen
 
 on:
+  # Each run starts the next one (job next-run), because GitHub's scheduler skips runs for hours.
+  # The schedule only restarts that chain should it ever break.
   schedule:
-    # Every 15 minutes from 6/7 to 23 Uhr Austrian time (cron runs in UTC). Off the full quarter
-    # hours, because GitHub delays or drops scheduled runs when its scheduler is busiest.
-    - cron: "7,22,37,52 5-21 * * *"
+    - cron: "7,37 5-21 * * *"
   workflow_dispatch:
     inputs:
       test_push:
@@ -20,8 +20,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scrape:
+  plan:
     if: ${{ !inputs.test_push }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      started: ${{ steps.clock.outputs.started }}
+      daytime: ${{ steps.clock.outputs.daytime }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - id: clock
+        run: |
+          echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
+          echo "daytime=$(python3 -m scraper.next_run daytime)" >> "$GITHUB_OUTPUT"
+
+  scrape:
+    needs: plan
+    if: ${{ needs.plan.outputs.daytime == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -75,6 +91,31 @@ jobs:
           git commit -m "Abgemeldete Geräte entfernt"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  next-run:
+    needs: [plan, scrape]
+    if: ${{ always() && needs.plan.result == 'success' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    # Only one waiting run: a newer one (e.g. started by hand) replaces it, so chains never multiply.
+    concurrency:
+      group: next-run
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Wait for the next quarter hour, or for the morning
+        run: |
+          seconds=$(python3 -m scraper.next_run wait "${{ needs.plan.outputs.started }}")
+          echo "Nächster Lauf in ${seconds} s"
+          sleep "${seconds}"
+
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run scrape.yml --repo "${GITHUB_REPOSITORY}" --ref "${GITHUB_REF_NAME}"
 
   test-push:
     if: ${{ inputs.test_push }}
