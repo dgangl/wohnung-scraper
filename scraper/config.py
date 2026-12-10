@@ -6,11 +6,11 @@ OFFICE_LON = 14.0275968
 
 MIN_ROOMS = 2
 MAX_ROOMS = 3
-MAX_AREA_M2 = 65
+# Hard caps for collecting listings. The web app filters further (defaults 30–65 m², 800 €).
+MAX_AREA_M2 = 80
 # Below this a listing is a studio/room, not a 2-room flat.
 MIN_AREA_M2 = 30
-# Hard cap for collecting listings. The web UI filters further (default 800 €).
-MAX_WARM_RENT = 900
+MAX_WARM_RENT = 1100
 
 # Heating costs are often missing; this estimate per m² is used to approximate warm rent.
 ESTIMATED_HEATING_PER_M2 = 1.10
@@ -101,6 +101,8 @@ PUSH_STATE_FILE = "state/push.json"
 DEFAULT_NOTIFY_FILTERS = {
     "maxRent": 800,
     "maxDistanceKm": 25,
+    "minAreaM2": 30,
+    "maxAreaM2": 65,
     "roomOptions": ["2", "2.5", "3", "unknown"],
     "requiredFeatures": [],
     # Empty means every district and place.

@@ -86,6 +86,14 @@ class MatchingTest(unittest.TestCase):
         self.assertFalse(notify.matches(record(warm_rent=690, rooms=3.0), {**filters, "roomOptions": ["2"]}))
         self.assertFalse(notify.matches(record(warm_rent=690), {**filters, "requiredFeatures": ["has_parking"]}))
 
+    def test_area_range(self):
+        filters = {**notify.load_filters("missing.json"), "maxRent": 900}
+        self.assertTrue(notify.matches(record(area_m2=58), filters))
+        self.assertFalse(notify.matches(record(area_m2=72), filters))
+        self.assertTrue(notify.matches(record(area_m2=72), {**filters, "maxAreaM2": 75}))
+        self.assertFalse(notify.matches(record(area_m2=58), {**filters, "minAreaM2": 60}))
+        self.assertTrue(notify.matches(record(area_m2=None), {**filters, "minAreaM2": 60}))
+
     def test_empty_district_and_place_lists_allow_everything(self):
         filters = {**notify.load_filters("missing.json"), "maxRent": 900}
         flat = record(district="Grieskirchen", place="Bad Schallerbach")

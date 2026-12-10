@@ -2,7 +2,7 @@
 
 Sucht alle 15 Minuten (6 bis 23 Uhr) Mietwohnungen in den Bezirken Wels, Wels-Land und Grieskirchen (u. a. Bad Schallerbach) auf **willhaben**, **ImmoScout24**, **immowelt**, **weekend.at** (inkl. Genossenschaften wie WAG und Lebensräume), **dibeo.at** (auch die Quelle von bazar.at), **LAWOG** und über die Meta-Suche **immmo.at** (u. a. wohnnet.at, OÖN-Immobilien) und zeigt sie in einer Web-App (filterbar nach Bezirk und Ort), die sich am iPhone wie eine App installieren lässt.
 
-- **Kriterien:** 2–3 Zimmer, 30–65 m², gesammelt bis 900 € warm (in der App filterbar, Standard 800 €).
+- **Kriterien:** 2–3 Zimmer, gesammelt bis 80 m² und 1.100 € warm. In der App filterbar nach Fläche (Standard 30–65 m²), Warmmiete (Standard 800 €), Entfernung, Bezirk und Ort.
 - **Pro Wohnung:** Warmmiete inkl. Heizung, €/m², Entfernung und Fahrzeit (Rad/Auto) zum Büro Adlerstraße 2, Heizungsart, HWB und fGEE, Erstkosten (Kaution + Provision), Küche, Abstellraum, Parkplatz, E-Ladestation, Balkon.
 - **Ehrliche Daten:** `~` vor der Miete heißt, dass die Heizkosten geschätzt sind (1,10 €/m²). `?` heißt, dass das Inserat dazu nichts sagt.
 - **App:** am Desktop Liste und Karte nebeneinander, am Handy „Durchgehen“ zum Swipen (rechts = merken, links = kein Interesse, hoch = später), dazu Liste, Karte und Merkliste. Neue Funde sind mit „Neu“ markiert.

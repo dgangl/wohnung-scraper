@@ -464,6 +464,24 @@ svg {
   font-size: var(--text-sm);
 }
 
+.area-range {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.area-range legend {
+  margin-bottom: var(--space-1);
+  padding: 0;
+}
+
+.area-thumb {
+  display: grid;
+  grid-template-columns: 2.25em minmax(0, 1fr);
+  align-items: center;
+  color: var(--ink-2);
+}
+
 .range output {
   font-weight: 700;
   font-variant-numeric: tabular-nums;

@@ -26,6 +26,10 @@ function toggle(name, value, label, checked, count, disabled = false) {
   return html`<label class="toggle"><input type="checkbox" name="${name}" value="${value}" ${checked ? "checked" : ""} ${disabled ? "disabled" : ""}><span>${label}${count == null ? "" : html` <small class="toggle-count">${count}</small>`}</span></label>`;
 }
 
+function areaLabel(filters) {
+  return `${filters.minAreaM2}–${filters.maxAreaM2} m²`;
+}
+
 function placeSummary(filters) {
   const { districts, places } = filters;
   if (!places.length) return districts.length ? "nur ganze Bezirke" : "Alle Orte";
@@ -40,8 +44,9 @@ function areaSummary(filters) {
   return `${districts.length} Bezirke + ${places.length} Orte`;
 }
 
-const RENT_RANGE = { min: 500, max: 900, step: 25 };
-const DISTANCE_RANGE = { min: 1, max: 30, step: 1 };
+const RENT_RANGE = { min: 500, max: 1100, step: 25 };
+const DISTANCE_RANGE = { min: 1, max: 40, step: 1 };
+const AREA_RANGE = { min: 30, max: 80, step: 1 };
 
 export class FilterPanel {
   constructor({ collectionsElement, formElement, summaryElement, onChange }) {
@@ -75,6 +80,11 @@ export class FilterPanel {
         <span>Warmmiete bis <output name="maxRentOut">${format.euro(filters.maxRent)}</output></span>
         <input type="range" name="maxRent" min="${RENT_RANGE.min}" max="${RENT_RANGE.max}" step="${RENT_RANGE.step}" value="${filters.maxRent}">
       </label>
+      <fieldset class="range area-range">
+        <legend>Fläche <output name="areaOut">${areaLabel(filters)}</output></legend>
+        <label class="area-thumb"><span>ab</span><input type="range" name="minAreaM2" aria-label="Fläche ab" min="${AREA_RANGE.min}" max="${AREA_RANGE.max}" step="${AREA_RANGE.step}" value="${filters.minAreaM2}"></label>
+        <label class="area-thumb"><span>bis</span><input type="range" name="maxAreaM2" aria-label="Fläche bis" min="${AREA_RANGE.min}" max="${AREA_RANGE.max}" step="${AREA_RANGE.step}" value="${filters.maxAreaM2}"></label>
+      </fieldset>
       <label class="range">
         <span>Entfernung bis <output name="maxDistanceOut">${filters.maxDistanceKm} km</output></span>
         <input type="range" name="maxDistanceKm" min="${DISTANCE_RANGE.min}" max="${DISTANCE_RANGE.max}" step="${DISTANCE_RANGE.step}" value="${filters.maxDistanceKm}">
@@ -122,7 +132,7 @@ export class FilterPanel {
   }
 
   #renderSummary(filters) {
-    const parts = [`≤ ${format.euro(filters.maxRent)}`, `≤ ${filters.maxDistanceKm} km`];
+    const parts = [`≤ ${format.euro(filters.maxRent)}`, `≤ ${filters.maxDistanceKm} km`, areaLabel(filters)];
     if (filters.districts.length || filters.places.length) parts.push(areaSummary(filters));
     if (filters.requiredFeatures.length) parts.push(`${filters.requiredFeatures.length} Muss`);
     this.summaryElement.textContent = parts.join(" · ");
@@ -142,6 +152,7 @@ export class FilterPanel {
       ...this.filters,
       maxRent: Number(form.get("maxRent")),
       maxDistanceKm: Number(form.get("maxDistanceKm")),
+      ...this.#areaBounds(form, changed),
       roomOptions: form.getAll("roomOptions"),
       requiredFeatures: form.getAll("requiredFeatures"),
       districts,
@@ -154,7 +165,19 @@ export class FilterPanel {
     }
     this.formElement.elements.maxRentOut.value = format.euro(filters.maxRent);
     this.formElement.elements.maxDistanceOut.value = `${filters.maxDistanceKm} km`;
+    this.formElement.elements.areaOut.value = areaLabel(filters);
     this.onChange(filters);
+  }
+
+  // The two area sliders push each other instead of crossing.
+  #areaBounds(form, changed) {
+    const min = Number(form.get("minAreaM2"));
+    const max = Number(form.get("maxAreaM2"));
+    if (min <= max) return { minAreaM2: min, maxAreaM2: max };
+    const bounds = changed === "minAreaM2" ? { minAreaM2: min, maxAreaM2: min } : { minAreaM2: max, maxAreaM2: max };
+    this.formElement.elements.minAreaM2.value = bounds.minAreaM2;
+    this.formElement.elements.maxAreaM2.value = bounds.maxAreaM2;
+    return bounds;
   }
 
   // Places inside a chosen district are shown disabled, so the form leaves them out; they stay chosen.

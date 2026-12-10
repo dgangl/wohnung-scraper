@@ -65,6 +65,9 @@ def matches(record: dict, filters: dict) -> bool:
         return False
     if distance is not None and distance > filters["maxDistanceKm"]:
         return False
+    area = record.get("area_m2")
+    if area is not None and not filters["minAreaM2"] <= area <= filters["maxAreaM2"]:
+        return False
     if _room_option(record.get("rooms")) not in filters["roomOptions"]:
         return False
     if not _in_chosen_area(record, filters):

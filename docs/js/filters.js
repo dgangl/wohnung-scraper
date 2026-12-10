@@ -3,7 +3,7 @@ import { MARK } from "./marks.js";
 
 const FILTER_STORAGE_KEY = "wohnung.filters.v1";
 const FILTER_UPDATED_STORAGE_KEY = "wohnung.filtersUpdatedAt.v1";
-const SYNCED_FILTER_FIELDS = ["maxRent", "maxDistanceKm", "roomOptions", "requiredFeatures", "districts", "places", "sort"];
+const SYNCED_FILTER_FIELDS = ["maxRent", "maxDistanceKm", "minAreaM2", "maxAreaM2", "roomOptions", "requiredFeatures", "districts", "places", "sort"];
 
 export const COLLECTION = Object.freeze({
   OPEN: "open",
@@ -33,6 +33,8 @@ export const DEFAULT_FILTERS = Object.freeze({
   collection: COLLECTION.OPEN,
   maxRent: 800,
   maxDistanceKm: 25,
+  minAreaM2: 30,
+  maxAreaM2: 65,
   roomOptions: ["2", "2.5", "3", "unknown"],
   requiredFeatures: [],
   // Empty means every district and every place.
@@ -126,6 +128,7 @@ function matchesCriteria(flat, filters) {
   const listing = flat.primary;
   if (listing.warm_rent != null && listing.warm_rent > filters.maxRent) return false;
   if (listing.distance_km != null && listing.distance_km > filters.maxDistanceKm) return false;
+  if (listing.area_m2 != null && (listing.area_m2 < filters.minAreaM2 || listing.area_m2 > filters.maxAreaM2)) return false;
   if (!filters.roomOptions.includes(roomOptionOf(listing.rooms))) return false;
   if (!inChosenArea(listing, filters)) return false;
   return filters.requiredFeatures.every((field) => listing[field] === true);
