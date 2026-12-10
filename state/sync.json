@@ -659,6 +659,8 @@
   "values": {
    "maxRent": 800,
    "maxDistanceKm": 25,
+   "minAreaM2": 40,
+   "maxAreaM2": 65,
    "roomOptions": [
     "2",
     "2.5",
@@ -670,6 +672,6 @@
    "places": [],
    "sort": "newest"
   },
-  "at": "2026-12-10T07:48:30.683Z"
+  "at": "2026-12-10T08:25:51.115Z"
  }
 }
