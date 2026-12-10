@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T05:00:26+00:00",
+ "updated_at": "2026-12-10T05:15:34+00:00",
  "office": {
   "name": "Büro Adlerstraße 2, 4600 Wels",
   "lat": 48.1590693,
@@ -110,7 +110,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-10T05:00:26+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -180,7 +180,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4701|64|günstige zimmerwohnung bad",
    "first_seen": "2026-12-09T19:18:16+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -247,7 +247,7 @@
    "upfront_cost": 1650.0,
    "dedup_key": "4600|40|thalheim bei wels",
    "first_seen": "2026-12-09T14:29:34+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -312,7 +312,7 @@
    "upfront_cost": null,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -391,7 +391,7 @@
    "upfront_cost": 1937.43,
    "dedup_key": "4720|42|gemütliche wohnung inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -478,7 +478,7 @@
    "upfront_cost": 2300.0,
    "dedup_key": "4730|55|nachmieter gesucht",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -597,7 +597,7 @@
    "upfront_cost": 2578.5,
    "dedup_key": "4701|55|wunderschönes wohnen der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -688,7 +688,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4730|34|attraktive kleinwohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -811,7 +811,7 @@
    "upfront_cost": 2237.1,
    "dedup_key": "4701|42|wunderschönes wohnen der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -906,7 +906,7 @@
    "upfront_cost": null,
    "dedup_key": "4633|52|keller wohnung zum",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1005,7 +1005,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4730|52|helle modernisierte zimmer",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1136,7 +1136,7 @@
    "upfront_cost": 1800.0,
    "dedup_key": "4633|49|ideale starter wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1247,7 +1247,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4710|60|zimmerwohnung pollham inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1354,7 +1354,7 @@
    "upfront_cost": 1770.0,
    "dedup_key": "4712|56|tolle zimmer wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1453,7 +1453,7 @@
    "upfront_cost": 2313.0,
    "dedup_key": "4701|45|moderne zimmer wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1572,7 +1572,7 @@
    "upfront_cost": 1600.0,
    "dedup_key": "4084|52|modern möblierte wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1647,7 +1647,7 @@
    "upfront_cost": 2100.0,
    "dedup_key": "4084|64|panoramawohnung zentrum agatha",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1714,7 +1714,7 @@
    "upfront_cost": 1950.0,
    "dedup_key": "4724|65|mietwohnung marktplatz",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1785,7 +1785,7 @@
    "upfront_cost": null,
    "dedup_key": "4730|43|mietwohnung waizenkirchen",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1856,7 +1856,7 @@
    "upfront_cost": null,
    "dedup_key": "4680|55|wohnung vermieten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -1935,7 +1935,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4676|45|historischer charme trifft",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2004,7 +2004,7 @@
    "upfront_cost": null,
    "dedup_key": "4701|64|günstige zimmerwohnung bad",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2071,7 +2071,7 @@
    "upfront_cost": 3391.64,
    "dedup_key": "4713|64|geförderte raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2178,7 +2178,7 @@
    "upfront_cost": 1100.0,
    "dedup_key": "4713|40|zimmer wohnung betriebskosten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2273,7 +2273,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2354,7 +2354,7 @@
    "upfront_cost": 3044.11,
    "dedup_key": "4713|56|neuwertige raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2441,7 +2441,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4710|57|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2508,7 +2508,7 @@
    "upfront_cost": null,
    "dedup_key": "4716|64|hofkirchen trattnach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2583,7 +2583,7 @@
    "upfront_cost": 2624.05,
    "dedup_key": "4707|56|zimmer erdgeschoss wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2660,7 +2660,7 @@
    "upfront_cost": 3384.11,
    "dedup_key": "4713|64|neuwertige raum wohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2735,7 +2735,7 @@
    "upfront_cost": null,
    "dedup_key": "4675|64|weibern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2810,7 +2810,7 @@
    "upfront_cost": null,
    "dedup_key": "4675|64|weibern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2893,7 +2893,7 @@
    "upfront_cost": 1651.5,
    "dedup_key": "4713|55|erdgeschoss wohnung gallspach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -2980,7 +2980,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4702|60|schöne wohnung wallern",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3055,7 +3055,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4702|60|wohnung wallern der",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3138,7 +3138,7 @@
    "upfront_cost": null,
    "dedup_key": "4710|58|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3265,7 +3265,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4720|47|wohnung von grieskirchen",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3324,7 +3324,7 @@
    "upfront_cost": null,
    "dedup_key": "4713|50|wohnungen gallspach",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3415,7 +3415,7 @@
    "upfront_cost": null,
    "dedup_key": "4713|50|wohnung zum vermieten",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3494,7 +3494,7 @@
    "upfront_cost": 1650.0,
    "dedup_key": "4713|40|aktuell gepfegte kleine",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3575,7 +3575,7 @@
    "upfront_cost": 1937.43,
    "dedup_key": "4720|42|gemütliche wohnung inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3640,7 +3640,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3729,7 +3729,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4710|57|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3826,7 +3826,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -3939,7 +3939,7 @@
    "upfront_cost": null,
    "dedup_key": "4710|60|zimmerwohnung pollham inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4000,7 +4000,7 @@
    "upfront_cost": null,
    "dedup_key": "4084|63|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4061,7 +4061,7 @@
    "upfront_cost": null,
    "dedup_key": "4701|64|günstige zimmerwohnung bad",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4140,7 +4140,7 @@
    "upfront_cost": 1937.43,
    "dedup_key": "4720|42|gemütliche wohnung inkl",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4231,7 +4231,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4730|34|attraktive kleinwohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4326,7 +4326,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4389,7 +4389,7 @@
    "upfront_cost": null,
    "dedup_key": "4084|?|objekt 656 zimmerwohnung",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4484,7 +4484,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4710|59|zimmer wohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4551,7 +4551,7 @@
    "upfront_cost": 1950.0,
    "dedup_key": "4724|65|mietwohnung marktplatz",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4642,7 +4642,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4730|34|attraktive kleinwohnung mit",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -4703,7 +4703,7 @@
    "upfront_cost": null,
    "dedup_key": "4724|65|mietwohnung marktplatz",
    "first_seen": "2026-12-09T13:13:15+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5062,7 +5062,7 @@
    "upfront_cost": 2009.25,
    "dedup_key": "4600|?|apartment top lage",
    "first_seen": "2026-12-09T12:03:20+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5153,7 +5153,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4600|64|wohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5260,7 +5260,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4600|64|wohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5371,7 +5371,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5478,7 +5478,7 @@
    "upfront_cost": 2203.17,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5569,7 +5569,7 @@
    "upfront_cost": 1962.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5678,7 +5678,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5799,7 +5799,7 @@
    "upfront_cost": 2360.0,
    "dedup_key": "4600|59|helle dachgeschoßwohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5900,7 +5900,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -5995,7 +5995,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6094,7 +6094,7 @@
    "upfront_cost": 1944.12,
    "dedup_key": "4600|49|altbau zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6213,7 +6213,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6292,7 +6292,7 @@
    "upfront_cost": 2064.36,
    "dedup_key": "4600|49|charmante altstadtwohnung mit",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6419,7 +6419,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6534,7 +6534,7 @@
    "upfront_cost": 2163.0,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6643,7 +6643,7 @@
    "upfront_cost": 2740.0,
    "dedup_key": "4650|63|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6734,7 +6734,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6813,7 +6813,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|49|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6892,7 +6892,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -6971,7 +6971,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7050,7 +7050,7 @@
    "upfront_cost": 2206.89,
    "dedup_key": "4650|55|interessante etagenwohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7060,133 +7060,6 @@
    ],
    "place": "Lambach",
    "district": "Wels-Land"
-  },
-  {
-   "source": "dibeo",
-   "source_id": "2265357",
-   "url": "https://www.dibeo.at/expose/2265357",
-   "title": "Sonnige 2 Zimmer-Dachgeschosswohnung am Stadtplatz 19 - Top 9",
-   "rooms": 2.0,
-   "area_m2": 56.25,
-   "rent_without_heating": 697.64,
-   "heating_cost": 61.88,
-   "warm_rent": 759.52,
-   "warm_rent_estimated": true,
-   "deposit": 2092.92,
-   "commission": 0.0,
-   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
-   "heating_type": "Gas",
-   "hwb": 119.0,
-   "hwb_class": "C",
-   "fgee": 1.88,
-   "has_kitchen": true,
-   "has_storage": null,
-   "has_parking": null,
-   "has_ev_charging": null,
-   "has_outdoor": true,
-   "address": null,
-   "zip_code": "4600",
-   "city": "Wels",
-   "lat": 48.1565472,
-   "lon": 14.0243752,
-   "coords_exact": false,
-   "image": "https://asset.dibeo.at/286/6fcc9228fc144a398f6fdddfaa0cef91/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-   "images": [
-    {
-     "url": "https://asset.dibeo.at/286/6fcc9228fc144a398f6fdddfaa0cef91/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/221/ee3f686f282c434c94148311d1501f96/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/611/f571273b0f6c4df4b622456bbb875233/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/457/eff197dcdc2746159b7a2a13f688caa3/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/923/29fdf00ad5b54b57a815bcdb4b5b0213/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/736/9146ebe9649047df8d5513572b292eef/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/672/db0a1e36f00e4d3599bf8280d90e3c89/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/262/7bc91e86e268463fafbfdce448befe28/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/058/d75cf5ef09324e96a6e45633a6089d75/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/331/8e45afafd5c5449fafcb9ec4dfc6d0f9/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/453/ee0b0b37b39a46d2a7dae5dc595cc8d7/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/861/e04f17b32a8144a4b50664b17f1a2067/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/806/3c26c8e19324492cbd9077ffb8af428e/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/582/423202baac34430c888add9a895dea97/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/180/a1422ec4c4724870afb94f7fc749b39c/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/540/419c4fb830774045a352bcbb561a582a/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/430/e1466d24edb04f0f9ef1ee4640c3f59d/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    },
-    {
-     "url": "https://asset.dibeo.at/935/24b16d67b60b46e59193577b0b2008ac/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
-     "plan": false
-    }
-   ],
-   "published": null,
-   "available": null,
-   "description": "Diese sonnige 2-Zimmer Dachgeschosswohnung befindet sich im 3. Obergeschoss (OHNE LIFT). Die individuelle Raumgestaltung im Wohn-Essbereich und speziell die Raumhöhe im Wohnbereich bieten besonderes Ambiente und laden zum kreativen Gestalten ein. Die Wohnung ist mit Parkettböden und einer ablösefreien Einbauküche ausgestattet. Heizung und Warmwasseraufbereitung funktionieren über eine moderne Gastherme. Raumaufteilung: Vorraum, WC, Wohn-Esszimmer mit Küche, Schlafzimmer, Badezimmer mit Dusche ==> INTERESSIERT? DANN SCHICKEN SIE UNS BITTE IHRE ANFRAGE DIREKT VON DER WEBSITE ÜBER \"ANBIETER KONTAKTIEREN\" Nach Bestätigung des übermittelten Links können Sie das Exposé öffnen und uns informieren, ob Sie eine Besichtigung wünschen. ** Einrichtungsvorschläge sind KI-generiert ** zuzüglich Heizung, Strom, Kabel-TV, Haushaltsversicherung Wir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Finden Sie noch mehr attraktive Liegenschaften auf www.IMMOcontract.at [http://www.immocontract.at/] IMMO einen Besuch wert. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Klinik <1.000m Krankenhaus <2.000m Kinder & Schulen Schule <500m Kindergarten <500m Universität <500m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <3.000m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Autobahnanschluss <3.500m Bahnhof <1.000m Flughafen <3.000m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
-   "tags": [],
-   "distance_km": 0.4,
-   "bike_min": 3,
-   "car_min": 2,
-   "key": "dibeo:2265357",
-   "price_per_m2": 13.5,
-   "upfront_cost": 2092.92,
-   "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
-   "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
-   "active": true,
-   "price_history": [
-    {
-     "at": "2026-12-09T10:47:23+00:00",
-     "warm_rent": 759.52
-    }
-   ],
-   "place": "Wels",
-   "district": "Wels"
   },
   {
    "source": "dibeo",
@@ -7284,7 +7157,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7391,7 +7264,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7482,7 +7355,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7601,7 +7474,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7702,12 +7575,139 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
      "at": "2026-12-09T10:47:23+00:00",
      "warm_rent": 783.34
+    }
+   ],
+   "place": "Wels",
+   "district": "Wels"
+  },
+  {
+   "source": "dibeo",
+   "source_id": "2265357",
+   "url": "https://www.dibeo.at/expose/2265357",
+   "title": "Sonnige 2 Zimmer-Dachgeschosswohnung am Stadtplatz 19 - Top 9",
+   "rooms": 2.0,
+   "area_m2": 56.25,
+   "rent_without_heating": 697.64,
+   "heating_cost": 61.88,
+   "warm_rent": 759.52,
+   "warm_rent_estimated": true,
+   "deposit": 2092.92,
+   "commission": 0.0,
+   "commission_text": "Gemäß Erstauftraggeberprinzip bezahlt der Abgeber die Provision.",
+   "heating_type": "Gas",
+   "hwb": 119.0,
+   "hwb_class": "C",
+   "fgee": 1.88,
+   "has_kitchen": true,
+   "has_storage": null,
+   "has_parking": null,
+   "has_ev_charging": null,
+   "has_outdoor": true,
+   "address": null,
+   "zip_code": "4600",
+   "city": "Wels",
+   "lat": 48.1565472,
+   "lon": 14.0243752,
+   "coords_exact": false,
+   "image": "https://asset.dibeo.at/286/6fcc9228fc144a398f6fdddfaa0cef91/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+   "images": [
+    {
+     "url": "https://asset.dibeo.at/286/6fcc9228fc144a398f6fdddfaa0cef91/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/221/ee3f686f282c434c94148311d1501f96/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/611/f571273b0f6c4df4b622456bbb875233/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/457/eff197dcdc2746159b7a2a13f688caa3/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/923/29fdf00ad5b54b57a815bcdb4b5b0213/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/736/9146ebe9649047df8d5513572b292eef/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/672/db0a1e36f00e4d3599bf8280d90e3c89/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/262/7bc91e86e268463fafbfdce448befe28/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/058/d75cf5ef09324e96a6e45633a6089d75/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/331/8e45afafd5c5449fafcb9ec4dfc6d0f9/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/453/ee0b0b37b39a46d2a7dae5dc595cc8d7/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/861/e04f17b32a8144a4b50664b17f1a2067/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/806/3c26c8e19324492cbd9077ffb8af428e/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/582/423202baac34430c888add9a895dea97/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/180/a1422ec4c4724870afb94f7fc749b39c/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/540/419c4fb830774045a352bcbb561a582a/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/430/e1466d24edb04f0f9ef1ee4640c3f59d/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    },
+    {
+     "url": "https://asset.dibeo.at/935/24b16d67b60b46e59193577b0b2008ac/big-webp/sonnige-2-zimmerdachgeschosswohnung.webp",
+     "plan": false
+    }
+   ],
+   "published": null,
+   "available": null,
+   "description": "Diese sonnige 2-Zimmer Dachgeschosswohnung befindet sich im 3. Obergeschoss (OHNE LIFT). Die individuelle Raumgestaltung im Wohn-Essbereich und speziell die Raumhöhe im Wohnbereich bieten besonderes Ambiente und laden zum kreativen Gestalten ein. Die Wohnung ist mit Parkettböden und einer ablösefreien Einbauküche ausgestattet. Heizung und Warmwasseraufbereitung funktionieren über eine moderne Gastherme. Raumaufteilung: Vorraum, WC, Wohn-Esszimmer mit Küche, Schlafzimmer, Badezimmer mit Dusche ==> INTERESSIERT? DANN SCHICKEN SIE UNS BITTE IHRE ANFRAGE DIREKT VON DER WEBSITE ÜBER \"ANBIETER KONTAKTIEREN\" Nach Bestätigung des übermittelten Links können Sie das Exposé öffnen und uns informieren, ob Sie eine Besichtigung wünschen. ** Einrichtungsvorschläge sind KI-generiert ** zuzüglich Heizung, Strom, Kabel-TV, Haushaltsversicherung Wir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht. Der Immobilienmakler erklärt, dass er – entgegen dem in der Immobilienwirtschaft üblichen Geschäftsgebrauch des Doppelmaklers – einseitig nur für den Vermieter tätig ist. Finden Sie noch mehr attraktive Liegenschaften auf www.IMMOcontract.at [http://www.immocontract.at/] IMMO einen Besuch wert. Infrastruktur / Entfernungen Gesundheit Arzt <500m Apotheke <500m Klinik <1.000m Krankenhaus <2.000m Kinder & Schulen Schule <500m Kindergarten <500m Universität <500m Nahversorgung Supermarkt <500m Bäckerei <500m Einkaufszentrum <3.000m Sonstige Bank <500m Geldautomat <500m Post <500m Polizei <500m Verkehr Bus <500m Autobahnanschluss <3.500m Bahnhof <1.000m Flughafen <3.000m Angaben Entfernung Luftlinie / Quelle: OpenStreetMap",
+   "tags": [],
+   "distance_km": 0.4,
+   "bike_min": 3,
+   "car_min": 2,
+   "key": "dibeo:2265357",
+   "price_per_m2": 13.5,
+   "upfront_cost": 2092.92,
+   "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
+   "first_seen": "2026-12-09T10:47:23+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
+   "active": true,
+   "price_history": [
+    {
+     "at": "2026-12-09T10:47:23+00:00",
+     "warm_rent": 759.52
     }
    ],
    "place": "Wels",
@@ -7777,7 +7777,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7876,7 +7876,7 @@
    "upfront_cost": 2336.0,
    "dedup_key": "4650|?|gepflegt modern und",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -7951,7 +7951,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8030,7 +8030,7 @@
    "upfront_cost": 2277.0,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8091,7 +8091,7 @@
    "upfront_cost": 2466.0,
    "dedup_key": "4600|60|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8153,7 +8153,7 @@
    "upfront_cost": 1164.28,
    "dedup_key": "4671|59|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8215,7 +8215,7 @@
    "upfront_cost": 1717.44,
    "dedup_key": "4671|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8276,7 +8276,7 @@
    "upfront_cost": 1499.0,
    "dedup_key": "4631|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8338,7 +8338,7 @@
    "upfront_cost": 1950.08,
    "dedup_key": "4632|58|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8399,7 +8399,7 @@
    "upfront_cost": 2016.0,
    "dedup_key": "4651|63|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8460,7 +8460,7 @@
    "upfront_cost": 1827.0,
    "dedup_key": "4651|63|raum lawog wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8522,7 +8522,7 @@
    "upfront_cost": 1019.07,
    "dedup_key": "4616|62|geförderte raum wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8583,7 +8583,7 @@
    "upfront_cost": 1260.0,
    "dedup_key": "4600|55|wohnung vermieten",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8644,7 +8644,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8705,7 +8705,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8766,7 +8766,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8827,7 +8827,7 @@
    "upfront_cost": null,
    "dedup_key": "4611|63|leistbare mietwohnung buchkirchen",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8888,7 +8888,7 @@
    "upfront_cost": null,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -8949,7 +8949,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T10:47:23+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9289,7 +9289,7 @@
    "upfront_cost": 1900.0,
    "dedup_key": "4600|60|megacoole stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9388,7 +9388,7 @@
    "upfront_cost": 1800.0,
    "dedup_key": "4600|50|erstbezug nach sanierung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9467,7 +9467,7 @@
    "upfront_cost": 2064.36,
    "dedup_key": "4600|49|charmante altstadtwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9626,7 +9626,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4600|65|generalsanierte zimmer maisonette",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9713,7 +9713,7 @@
    "upfront_cost": 2100.0,
    "dedup_key": "4600|49|charmante zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9820,7 +9820,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -9939,7 +9939,7 @@
    "upfront_cost": 2285.58,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10054,7 +10054,7 @@
    "upfront_cost": 2163.0,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10157,7 +10157,7 @@
    "upfront_cost": 2025.0,
    "dedup_key": "4600|41|sonnige neue stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10278,7 +10278,7 @@
    "upfront_cost": 2360.0,
    "dedup_key": "4600|59|helle dachgeschoßwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10373,7 +10373,7 @@
    "upfront_cost": 3400.0,
    "dedup_key": "4600|44|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10460,7 +10460,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wiesenstraße wohnen puls",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [],
    "place": "Wels",
@@ -10556,7 +10556,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10667,7 +10667,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10742,7 +10742,7 @@
    "upfront_cost": 2119.83,
    "dedup_key": "4600|60|5219 geräumige zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10869,7 +10869,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10932,7 +10932,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wels oberfelderhof haus",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -10995,7 +10995,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|?|wels oberfelderhof haus",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11058,7 +11058,7 @@
    "upfront_cost": 2471.0,
    "dedup_key": "4600|60|raum lawog wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11133,7 +11133,7 @@
    "upfront_cost": 2765.0,
    "dedup_key": "4600|46|zentrumsnahe zimmerwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11224,7 +11224,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11323,7 +11323,7 @@
    "upfront_cost": 2400.0,
    "dedup_key": "4600|51|moderne zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11422,7 +11422,7 @@
    "upfront_cost": 2240.0,
    "dedup_key": "4600|50|entzückende kleine raumwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11521,7 +11521,7 @@
    "upfront_cost": 2210.0,
    "dedup_key": "4600|57|gemütliche raumwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11596,7 +11596,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|46|schöne zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11703,7 +11703,7 @@
    "upfront_cost": 2354.85,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11800,7 +11800,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|60|raum wohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11887,7 +11887,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|45|nachmieter gesucht zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -11986,7 +11986,7 @@
    "upfront_cost": 3500.0,
    "dedup_key": "4600|51|nachmieter gesucht sofort",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12073,7 +12073,7 @@
    "upfront_cost": 2241.9,
    "dedup_key": "4600|43|wohnung wels noitzmühle",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12132,7 +12132,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|35|klein wohnung zum",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12227,7 +12227,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12326,7 +12326,7 @@
    "upfront_cost": 2104.47,
    "dedup_key": "4600|49|altbau zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12401,7 +12401,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|42|schöne möblierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12480,7 +12480,7 @@
    "upfront_cost": 2475.0,
    "dedup_key": "4600|58|nähe krankenhaus helle",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12607,7 +12607,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4600|44|neu kernsanierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12714,7 +12714,7 @@
    "upfront_cost": 3000.0,
    "dedup_key": "4600|55|neue kernsanierte wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12785,7 +12785,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|55|wunderschöne wohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12878,7 +12878,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|55|wohnung unmittelbare nähe",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -12965,7 +12965,7 @@
    "upfront_cost": 2000.0,
    "dedup_key": "4600|60|helle wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13052,7 +13052,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|43|charmante zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13159,7 +13159,7 @@
    "upfront_cost": 2010.0,
    "dedup_key": "4600|45|wohnung mit blick",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13262,7 +13262,7 @@
    "upfront_cost": 2205.0,
    "dedup_key": "4600|46|moderne zimmer altbauwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13365,7 +13365,7 @@
    "upfront_cost": 2340.0,
    "dedup_key": "4600|53|ruhige sonnige stadtwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13464,7 +13464,7 @@
    "upfront_cost": 2046.0,
    "dedup_key": "4600|41|sonnige stadtwohnung schloss",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13555,7 +13555,7 @@
    "upfront_cost": 1950.0,
    "dedup_key": "4600|50|erstbezug nach kernsanierung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13638,7 +13638,7 @@
    "upfront_cost": 2277.0,
    "dedup_key": "4654|55|mietwohnung zentrumslage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13697,7 +13697,7 @@
    "upfront_cost": 1019.07,
    "dedup_key": "4616|62|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13756,7 +13756,7 @@
    "upfront_cost": 1164.28,
    "dedup_key": "4671|59|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13845,7 +13845,7 @@
    "upfront_cost": 2250.0,
    "dedup_key": "4650|48|wohnen grünen 48m2",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -13940,7 +13940,7 @@
    "upfront_cost": 1500.0,
    "dedup_key": "4632|58|mietwohnung pichl bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14019,7 +14019,7 @@
    "upfront_cost": null,
    "dedup_key": "4653|46|vermiete altbauwohnung zentrumsnähe",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14098,7 +14098,7 @@
    "upfront_cost": 2206.89,
    "dedup_key": "4650|55|interessante etagenwohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14165,7 +14165,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|zentral und naturnah",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14224,7 +14224,7 @@
    "upfront_cost": 1499.0,
    "dedup_key": "4631|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14299,7 +14299,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|52|wohnung thalheim vermieten",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14374,7 +14374,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|49|sattledt zentrum miete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14449,7 +14449,7 @@
    "upfront_cost": 1515.51,
    "dedup_key": "4653|39|gepflegte wohnung eberstalzell",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14530,7 +14530,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|49|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14611,7 +14611,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14686,7 +14686,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14765,7 +14765,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4614|50|heizung inkludiert marchtrenk",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14856,7 +14856,7 @@
    "upfront_cost": 1930.02,
    "dedup_key": "4600|41|5220 sehr schöne",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -14925,7 +14925,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4650|56|raum wohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15016,7 +15016,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15075,7 +15075,7 @@
    "upfront_cost": 1717.44,
    "dedup_key": "4671|63|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15210,7 +15210,7 @@
    "upfront_cost": 2040.0,
    "dedup_key": "4623|52|sonnige wohnung direkt",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15271,7 +15271,7 @@
    "upfront_cost": 1950.08,
    "dedup_key": "4632|58|geförderte raum wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15370,7 +15370,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15451,7 +15451,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|50|edt bei lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15524,7 +15524,7 @@
    "upfront_cost": 2658.06,
    "dedup_key": "4650|48|helle zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15593,7 +15593,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|57|zentral und naturnah",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15656,7 +15656,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|?|ankommen und wohlfühlen",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15719,7 +15719,7 @@
    "upfront_cost": 2670.0,
    "dedup_key": "4611|58|altersgerechter wohnbau",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15828,7 +15828,7 @@
    "upfront_cost": 2740.0,
    "dedup_key": "4650|63|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -15947,7 +15947,7 @@
    "upfront_cost": 1100.0,
    "dedup_key": "4611|45|zimmer wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16022,7 +16022,7 @@
    "upfront_cost": null,
    "dedup_key": "4642|50|sattledt wohnung vermieten",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16113,7 +16113,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|35|gemütliche dachgeschosswohnung sehr",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16196,7 +16196,7 @@
    "upfront_cost": 2160.0,
    "dedup_key": "4600|65|wohnung thalheim bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16291,7 +16291,7 @@
    "upfront_cost": 2500.0,
    "dedup_key": "4614|41|heizung inkludiert marchtrenk",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16384,7 +16384,7 @@
    "upfront_cost": 1962.0,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16485,7 +16485,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16602,7 +16602,7 @@
    "upfront_cost": 2367.0,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16695,7 +16695,7 @@
    "upfront_cost": 2600.0,
    "dedup_key": "4600|45|nachmieter gesucht zimmer",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16805,7 +16805,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|57|ideale zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -16912,7 +16912,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|?|hochwertige mietwohnungen direkt",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [],
    "place": "Wels",
@@ -17016,7 +17016,7 @@
    "upfront_cost": 2354.85,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17121,7 +17121,7 @@
    "upfront_cost": 3500.0,
    "dedup_key": "4600|51|nachmieter gesucht sofort",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17250,7 +17250,7 @@
    "upfront_cost": 2092.92,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17415,7 +17415,7 @@
    "upfront_cost": 2370.0,
    "dedup_key": "4600|65|generalsanierte zimmer maisonette",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17512,7 +17512,7 @@
    "upfront_cost": 2472.3,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17613,7 +17613,7 @@
    "upfront_cost": 2210.0,
    "dedup_key": "4600|57|gemütliche raumwohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17730,7 +17730,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4600|65|wohnung stadtplatz wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17835,7 +17835,7 @@
    "upfront_cost": 2336.0,
    "dedup_key": "4650|61|gepflegt modern und",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -17924,7 +17924,7 @@
    "upfront_cost": 0.0,
    "dedup_key": "4623|?|naturnahes wohnen gunskirchen",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [],
    "place": "Gunskirchen",
@@ -18012,7 +18012,7 @@
    "upfront_cost": 2800.0,
    "dedup_key": "4650|51|großzügige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18093,7 +18093,7 @@
    "upfront_cost": 1260.0,
    "dedup_key": "4600|65|wohnung thalheim bei",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18190,7 +18190,7 @@
    "upfront_cost": 1725.0,
    "dedup_key": "4650|55|gemütliche zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18271,7 +18271,7 @@
    "upfront_cost": 1970.0,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18364,7 +18364,7 @@
    "upfront_cost": 2397.0,
    "dedup_key": "4600|48|sonnige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18461,7 +18461,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|48|carino küche tiefgarage",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18574,7 +18574,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|49|charmante wohnung mit",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18659,7 +18659,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18764,7 +18764,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|46|wohnen mit charme",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18881,7 +18881,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|54|attraktive zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -18974,7 +18974,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|45|ruhige terrassenwohnung wels",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -19103,7 +19103,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|56|sonnige zimmer dachgeschosswohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -19220,7 +19220,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|55|ruhige zimmer wohnung",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -19309,7 +19309,7 @@
    "upfront_cost": null,
    "dedup_key": "4600|52|neuer preis lichtdurchflutete",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -19386,7 +19386,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|48|freundliche zimmerwohnung lambach",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
@@ -19487,7 +19487,7 @@
    "upfront_cost": null,
    "dedup_key": "4650|?|gepflegt modern und",
    "first_seen": "2026-12-09T09:32:50+00:00",
-   "last_seen": "2026-12-10T05:00:26+00:00",
+   "last_seen": "2026-12-10T05:15:34+00:00",
    "active": true,
    "price_history": [
     {
