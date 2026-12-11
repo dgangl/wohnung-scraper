@@ -158,6 +158,10 @@
 "lat": 48.2181486,
 "lon": 13.8721178
 },
+"geo:Schmiedestraße, 4652 Fischlham, 4652 Fischlham": {
+"lat": 48.0877831,
+"lon": 13.9502775
+},
 "geo:Siebenbürgerstr.13/8, 4600 Wels, 4600 Wels": {},
 "geo:St. Agatha, 4084": {
 "lat": 48.3845902,
@@ -280,6 +284,9 @@
 "min": 51
 },
 "route:bike:48.0873,13.9493": {
+"min": 44
+},
+"route:bike:48.0878,13.9503": {
 "min": 44
 },
 "route:bike:48.0882,13.9470": {
@@ -1081,6 +1088,9 @@
 "min": 21
 },
 "route:car:48.0873,13.9493": {
+"min": 14
+},
+"route:car:48.0878,13.9503": {
 "min": 14
 },
 "route:car:48.0882,13.9470": {
