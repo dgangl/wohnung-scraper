@@ -115,7 +115,24 @@ jobs:
       - name: Start the next run
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run scrape.yml --repo "${GITHUB_REPOSITORY}" --ref "${GITHUB_REF_NAME}"
+          MAX_ATTEMPTS: 8
+          FIRST_RETRY_DELAY_SECONDS: 15
+        # GitHub's dispatch API sometimes answers HTTP 500; a single failed call used to end the chain.
+        run: |
+          delay="${FIRST_RETRY_DELAY_SECONDS}"
+          for attempt in $(seq 1 "${MAX_ATTEMPTS}"); do
+            if gh workflow run scrape.yml --repo "${GITHUB_REPOSITORY}" --ref "${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            if [ "${attempt}" -eq "${MAX_ATTEMPTS}" ]; then
+              break
+            fi
+            echo "::warning::Nächster Lauf konnte nicht gestartet werden (Versuch ${attempt}/${MAX_ATTEMPTS}), neuer Versuch in ${delay} s"
+            sleep "${delay}"
+            delay=$((delay * 2))
+          done
+          echo "::error::Nächster Lauf nach ${MAX_ATTEMPTS} Versuchen nicht gestartet; die Kette läuft erst mit dem Zeitplan weiter"
+          exit 1
 
   test-push:
     if: ${{ inputs.test_push }}
